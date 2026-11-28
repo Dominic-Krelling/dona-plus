@@ -1,0 +1,54 @@
+require('dotenv').config()
+
+const express = require('express')
+const cors = require('cors')
+const path = require('path')
+const logger = require('morgan')
+
+const sequelize = require('./config/database')
+require('./config/associations')
+
+const errorHandler = require('./middlewares/errorHandler')
+const { error } = require('./middlewares/apiResponse')
+
+const userRoutes = require('./modules/user/userRoutes')
+const categoryRoutes = require('./modules/category/categoryRoutes')
+const productRoutes = require('./modules/product/productRoutes')
+const favoriteRoutes = require('./modules/favorite/favoriteRoutes')
+const cartRoutes = require('./modules/cart/cartRoutes')
+const orderRoutes = require('./modules/order/orderRoutes')
+const storeRoutes = require('./modules/store/storeRoutes')
+const adminRoutes = require('./modules/admin/adminRoutes')
+
+// garante o registro dos modelos antes do sync
+require('./modules/order/orderModel')
+require('./modules/store/newsletterModel')
+
+const app = express()
+
+app.use(cors({ origin: process.env.CORS_ORIGIN || 'http://localhost:5173' }))
+app.use(logger('dev'))
+app.use(express.json())
+app.use(express.urlencoded({ extended: false }))
+app.use('/uploads', express.static(path.join(__dirname, 'public', 'uploads')))
+
+app.get('/api/health', (req, res) => res.json({ success: true, message: 'Dona Plus API no ar.' }))
+
+app.use('/api/auth', userRoutes)
+app.use('/api/categories', categoryRoutes)
+app.use('/api/products', productRoutes)
+app.use('/api/favorites', favoriteRoutes)
+app.use('/api/cart', cartRoutes)
+app.use('/api/orders', orderRoutes)
+app.use('/api/admin', adminRoutes)
+app.use('/api', storeRoutes)
+
+app.use((req, res) => error(res, 'Rota não encontrada.', 404))
+app.use(errorHandler)
+
+sequelize
+  .sync()
+  .then(() => console.log('Banco de dados sincronizado.'))
+  .catch((err) => console.error('Erro ao sincronizar o banco:', err))
+
+module.exports = app
