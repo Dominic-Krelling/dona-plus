@@ -1,5 +1,6 @@
 <script setup>
 import { onMounted, reactive, ref, watch } from 'vue'
+import AdminNav from '../../components/AdminNav.vue'
 import ConfirmModal from '../../components/ConfirmModal.vue'
 import ProductImage from '../../components/ProductImage.vue'
 import { useAsyncData } from '../../composables/useAsyncData'
@@ -110,6 +111,7 @@ async function confirmDelete() {
 
 <template>
   <div class="container">
+    <AdminNav />
     <header class="page-head head">
       <div><h1>Administração de produtos</h1><p>Cadastre, altere e remova produtos da loja.</p></div>
       <button type="button" class="btn btn-primary" @click="openCreate">Novo produto</button>

@@ -57,13 +57,21 @@ function change(item, delta) {
         <h2>Resumo</h2>
         <dl>
           <div><dt>Subtotal</dt><dd>{{ formatCurrency(cart.totals.subtotal) }}</dd></div>
-          <div><dt>Frete</dt><dd>{{ cart.totals.shipping === 0 ? 'Grátis' : formatCurrency(cart.totals.shipping) }}</dd></div>
-          <div class="total"><dt>Total</dt><dd>{{ formatCurrency(cart.totals.total) }}</dd></div>
+          <div>
+            <dt>Frete</dt>
+            <dd>{{ cart.totals.freeShipping ? 'Grátis' : 'Calculado no checkout' }}</dd>
+          </div>
+          <div class="total"><dt>Total</dt><dd>{{ formatCurrency(cart.totals.total) }}<small v-if="cart.totals.shippingPending"> + frete</small></dd></div>
         </dl>
         <p v-if="cart.totals.missingForFreeShipping > 0" class="hint">
           Faltam {{ formatCurrency(cart.totals.missingForFreeShipping) }} para o frete grátis.
         </p>
-        <p class="hint">ou {{ cart.totals.maxInstallments }}x de {{ formatCurrency(cart.totals.installmentValue) }} sem juros</p>
+        <p class="hint">
+          <template v-if="cart.totals.maxInstallments > 1">
+            ou até {{ cart.totals.maxInstallments }}x de {{ formatCurrency(cart.totals.installmentValue) }} sem juros
+          </template>
+          <template v-else>Parcelamento a partir de {{ formatCurrency(cart.totals.minInstallmentValue * 2) }}</template>
+        </p>
         <RouterLink :to="{ name: 'checkout' }" class="btn btn-primary btn-block">Finalizar compra</RouterLink>
         <RouterLink :to="{ name: 'catalog' }" class="btn btn-outline btn-block" style="margin-top: 8px">Continuar comprando</RouterLink>
       </aside>

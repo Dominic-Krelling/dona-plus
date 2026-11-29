@@ -1,5 +1,6 @@
 <script setup>
 import { onMounted } from 'vue'
+import BannerCarousel from '../components/BannerCarousel.vue'
 import ProductCard from '../components/ProductCard.vue'
 import { useAsyncData } from '../composables/useAsyncData'
 import { getBestSellers, getNewProducts, getStoreInfo } from '../services/catalogService'
@@ -24,14 +25,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <section class="hero">
-    <div class="container hero-inner">
-      <p class="hero-kicker">Nova coleção</p>
-      <h1>Vista a sua <em>melhor versão</em></h1>
-      <p class="hero-text">Moda feminina e plus size com caimento, conforto e a sua cara.</p>
-      <RouterLink :to="{ name: 'catalog', query: { isNew: 'true' } }" class="btn btn-primary">Ver a coleção</RouterLink>
-    </div>
-  </section>
+  <BannerCarousel />
 
   <section class="benefits" aria-label="Benefícios">
     <ul class="container benefits-list">
@@ -100,13 +94,6 @@ onMounted(() => {
 </template>
 
 <style scoped>
-.hero { background: linear-gradient(120deg, var(--navy) 0%, #34436b 100%); color: #fff; padding: clamp(40px, 9vw, 96px) 0; }
-.hero-inner { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
-.hero-kicker { color: var(--gold); text-transform: uppercase; letter-spacing: .18em; font-size: .85rem; margin: 0; font-weight: 700; }
-.hero h1 { color: #fff; font-size: clamp(2rem, 6vw, 3.6rem); margin: 0; max-width: 14ch; }
-.hero h1 em { color: var(--gold); }
-.hero-text { margin: 0 0 8px; max-width: 46ch; opacity: .92; }
-
 .benefits { background: var(--white); border-bottom: 1px solid var(--line); }
 .benefits-list { list-style: none; padding: 14px 0; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
 .benefits-list li { display: flex; flex-direction: column; font-size: .9rem; padding: 4px 8px; border-left: 3px solid var(--gold); }

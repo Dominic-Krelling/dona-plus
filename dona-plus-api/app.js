@@ -19,6 +19,7 @@ const cartRoutes = require('./modules/cart/cartRoutes')
 const orderRoutes = require('./modules/order/orderRoutes')
 const storeRoutes = require('./modules/store/storeRoutes')
 const adminRoutes = require('./modules/admin/adminRoutes')
+const bannerRoutes = require('./modules/banner/bannerRoutes')
 
 // garante o registro dos modelos antes do sync
 require('./modules/order/orderModel')
@@ -40,6 +41,7 @@ app.use('/api/products', productRoutes)
 app.use('/api/favorites', favoriteRoutes)
 app.use('/api/cart', cartRoutes)
 app.use('/api/orders', orderRoutes)
+app.use('/api/banners', bannerRoutes)
 app.use('/api/admin', adminRoutes)
 app.use('/api', storeRoutes)
 

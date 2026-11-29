@@ -6,23 +6,28 @@ const cartService = require('../cart/cartService')
 const { computeTotals } = require('../../utils/pricing')
 const { httpError } = require('../../utils/httpError')
 const { parsePagination } = require('../../utils/pagination')
+const shipping = require('../store/shippingService')
 const { STORE } = require('../../config/constants')
+const { normalizeCep } = require('../../utils/cep')
 
 async function isFirstPurchase(userId, options = {}) {
   return (await Order.count({ where: { userId }, ...options })) === 0
 }
 
 // RF11 – "revisar o pedido": carrinho + totais com cupom, sem gravar nada
-async function summary(userId, couponCode) {
+async function summary(userId, couponCode, cep) {
   const cart = await cartService.getCart(userId)
+  const quote = cep ? shipping.quote(cep) : null
 
   const totals = computeTotals({
     lines: cart.items.map((i) => ({ unitPrice: i.product.price, quantity: i.quantity })),
     couponCode,
-    isFirstPurchase: await isFirstPurchase(userId)
+    isFirstPurchase: await isFirstPurchase(userId),
+    shippingFee: quote ? quote.fee : null
   })
 
   return {
+    shippingQuote: quote,
     items: cart.items,
     itemCount: cart.itemCount,
     totals,
@@ -44,6 +49,9 @@ function toOrderDTO(order, items) {
     installments: order.installments,
     installmentValue: Math.round((Number(order.total) / order.installments) * 100) / 100,
     address: order.address,
+    cep: order.cep,
+    shippingUf: order.shippingUf,
+    shippingRegion: order.shippingRegion,
     createdAt: order.createdAt,
     items: (items || []).map((i) => ({
       id: i.id,
@@ -58,7 +66,18 @@ function toOrderDTO(order, items) {
 
 // RF11 – finalizar compra. Tudo numa transação: ou o pedido inteiro entra
 // (itens, estoque, vendas, carrinho vazio) ou nada entra.
-async function createOrder(userId, { paymentMethod, installments = 1, address, couponCode }) {
+async function createOrder(userId, { paymentMethod, installments = 1, couponCode, ...addressFields }) {
+  // frete e estado vêm do CEP no SERVIDOR (o cliente não escolhe o preço do frete)
+  const quote = shipping.quote(addressFields.cep)
+  const cepDigits = normalizeCep(addressFields.cep)
+  const address = [
+    `${addressFields.street}, ${addressFields.number}`
+      + (addressFields.complement ? ` - ${addressFields.complement}` : ''),
+    addressFields.neighborhood,
+    `${addressFields.city}/${quote.uf}`,
+    `CEP ${cepDigits.slice(0, 5)}-${cepDigits.slice(5)}`
+  ].join(', ')
+
   if (paymentMethod !== 'credit_card' && installments !== 1) {
     throw httpError('Parcelamento disponível apenas no cartão de crédito.', 400)
   }
@@ -86,8 +105,16 @@ async function createOrder(userId, { paymentMethod, installments = 1, address, c
     const totals = computeTotals({
       lines,
       couponCode,
-      isFirstPurchase: await isFirstPurchase(userId, { transaction: t })
+      isFirstPurchase: await isFirstPurchase(userId, { transaction: t }),
+      shippingFee: quote.fee
     })
+
+    if (installments > totals.maxInstallments) {
+      throw httpError(
+        `Para este total, o parcelamento vai até ${totals.maxInstallments}x (parcela mínima de R$ ${STORE.MIN_INSTALLMENT_VALUE},00).`,
+        400
+      )
+    }
 
     const order = await Order.create({
       userId,
@@ -99,6 +126,9 @@ async function createOrder(userId, { paymentMethod, installments = 1, address, c
       paymentMethod,
       installments,
       address,
+      cep: cepDigits,
+      shippingUf: quote.uf,
+      shippingRegion: quote.region,
       status: 'confirmed'
     }, { transaction: t })
 

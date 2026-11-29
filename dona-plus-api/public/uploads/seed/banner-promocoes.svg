@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Promoções imperdíveis">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(20 50% 90%)"/><stop offset="1" stop-color="hsl(20 42% 72%)"/></linearGradient></defs>
+  <rect width="1200" height="760" fill="url(#g)"/>
+  <circle cx="900" cy="200" r="260" fill="#fff" opacity=".25"/>
+  <circle cx="1080" cy="640" r="180" fill="#fff" opacity=".18"/>
+  <g transform="translate(430 20) scale(1.0)">
+    <path d="M245 160 L270 160 Q300 205 330 160 L355 160 L372 330 L228 330 Z" fill="hsl(20 52% 40%)"/>
+    <path d="M228 330 L372 330 L440 740 Q300 765 160 740 Z" fill="hsl(20 52% 40%)"/>
+    <path d="M228 330 L372 330" stroke="hsl(20 55% 24%)" stroke-width="12"/>
+    <path d="M262 340 Q250 560 215 745 M338 340 Q350 560 385 745" stroke="hsl(20 55% 24%)" stroke-width="3" fill="none" opacity=".3"/></g>
+  <g transform="translate(250 90) scale(.85)">
+    <path d="M236 175 Q300 215 364 175 Q440 200 470 270 Q500 330 440 350 L392 320 L392 600 L208 600 L208 320 L160 350 Q100 330 130 270 Q160 200 236 175 Z" fill="hsl(60 50% 52%)"/>
+    <path d="M236 175 Q300 215 364 175" stroke="hsl(20 55% 24%)" stroke-width="8" fill="none"/>
+    <circle cx="450" cy="345" r="10" fill="hsl(20 55% 24%)" opacity=".5"/><circle cx="150" cy="345" r="10" fill="hsl(20 55% 24%)" opacity=".5"/></g>
+  <g transform="translate(560 120) scale(.8)">
+    <path d="M215 200 L385 200 L470 735 L322 735 L300 400 L278 735 L130 735 Z" fill="hsl(20 55% 24%)"/>
+    <path d="M215 200 L385 200" stroke="hsl(20 52% 40%)" stroke-width="14"/>
+    <path d="M300 215 L300 400" stroke="hsl(20 52% 40%)" stroke-width="3" opacity=".6"/>
+    <path d="M130 735 L278 735 M322 735 L470 735" stroke="hsl(20 52% 40%)" stroke-width="6" opacity=".5"/></g>
+</svg>

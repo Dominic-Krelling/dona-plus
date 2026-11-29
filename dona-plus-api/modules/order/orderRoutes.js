@@ -10,13 +10,18 @@ router.use(isAuthenticated)
 
 // POST (e não GET) porque leva o cupom no corpo
 router.post('/summary', couponValidator, asyncHandler(async (req, res) =>
-  success(res, await service.summary(req.user.id, req.body.couponCode))))
+  success(res, await service.summary(req.user.id, req.body.couponCode, req.body.cep))))
 
 router.post('/', checkoutValidator, asyncHandler(async (req, res) => {
   const order = await service.createOrder(req.user.id, {
     paymentMethod: req.body.paymentMethod,
     installments: req.body.installments ?? 1,
-    address: req.body.address,
+    cep: req.body.cep,
+    street: req.body.street,
+    number: req.body.number,
+    complement: req.body.complement,
+    neighborhood: req.body.neighborhood,
+    city: req.body.city,
     couponCode: req.body.couponCode
   })
   return success(res, order, 'Pedido realizado com sucesso!', 201)

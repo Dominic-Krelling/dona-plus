@@ -10,6 +10,9 @@ Vue 3 + Vite + Pinia + Vue Router + Axios. CSS próprio (sem CDN), responsivo e 
 ## Telas
 Início (banner, benefícios, categorias, novidades, mais vendidos) · Catálogo com busca, categorias, promoções, ordenação e paginação · Produto · Favoritos · Carrinho · Checkout (revisão, endereço, pagamento, cupom) · Meus pedidos · Atendimento/FAQ · Institucional · Login/Cadastro · Admin de produtos (`/admin/produtos`) · Newsletter no rodapé.
 
+## Banner da área inicial
+O carrossel do topo da home lê `GET /api/banners`. A administradora cadastra, ordena, ativa/desativa e troca a imagem em `/admin/banners` (imagem recomendada 1200×760 px). Sem nenhum banner ativo, aparece um banner padrão.
+
 ## Logo
 O novo logo aprovado na validação (16/10/2026) não veio no PDF. Substitua `src/assets/logo.svg` e `public/logo.svg` (mesmo nome) e o site inteiro atualiza.
 

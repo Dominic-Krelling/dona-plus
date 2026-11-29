@@ -6,13 +6,19 @@ const { httpError } = require('./httpError')
  * Totais do carrinho/pedido (uma única fonte de verdade: o resumo do checkout e o
  * pedido gravado usam esta mesma função).
  *
- *  - frete grátis a partir de R$ 199 no valor dos produtos (ANTES do cupom);
+ *  - frete: vem da região do CEP (shippingFee). Sem CEP ainda (shippingFee = null) o frete
+ *    fica "pendente" (shippingPending). Grátis a partir de R$ 199 nos produtos (ANTES do cupom);
  *  - cupom BEMVINDA: 5% de desconto, só na primeira compra;
- *  - até 6x sem juros no cartão de crédito.
+ *  - parcelas no cartão: parcela mínima de R$ 50, até 6x sem juros, calculado sobre o TOTAL FINAL.
  *
  * lines: [{ unitPrice, quantity }]
  */
-function computeTotals({ lines, couponCode = null, isFirstPurchase = false }) {
+function installmentsFor(totalCents) {
+  const byMinimum = Math.floor(totalCents / toCents(STORE.MIN_INSTALLMENT_VALUE))
+  return Math.min(STORE.MAX_INSTALLMENTS, Math.max(1, byMinimum))
+}
+
+function computeTotals({ lines, couponCode = null, isFirstPurchase = false, shippingFee = null }) {
   const subtotalCents = lines.reduce((sum, line) => sum + toCents(line.unitPrice) * line.quantity, 0)
 
   let discountCents = 0
@@ -35,8 +41,14 @@ function computeTotals({ lines, couponCode = null, isFirstPurchase = false }) {
 
   const hasItems = lines.length > 0
   const freeShipping = subtotalCents >= toCents(STORE.FREE_SHIPPING_MIN)
-  const shippingCents = !hasItems || freeShipping ? 0 : toCents(STORE.SHIPPING_FEE)
+  const shippingPending = hasItems && !freeShipping && shippingFee === null
+  const shippingCents = !hasItems || freeShipping || shippingFee === null ? 0 : toCents(shippingFee)
   const totalCents = subtotalCents - discountCents + shippingCents
+  const maxInstallments = installmentsFor(totalCents)
+  const installmentOptions = Array.from({ length: maxInstallments }, (_, i) => ({
+    installments: i + 1,
+    value: fromCents(Math.round(totalCents / (i + 1)))
+  }))
 
   return {
     subtotal: fromCents(subtotalCents),
@@ -46,8 +58,11 @@ function computeTotals({ lines, couponCode = null, isFirstPurchase = false }) {
     couponCode: appliedCoupon,
     freeShipping: hasItems && freeShipping,
     missingForFreeShipping: hasItems ? fromCents(Math.max(0, toCents(STORE.FREE_SHIPPING_MIN) - subtotalCents)) : 0,
-    maxInstallments: STORE.MAX_INSTALLMENTS,
-    installmentValue: fromCents(Math.round(totalCents / STORE.MAX_INSTALLMENTS))
+    shippingPending,
+    minInstallmentValue: STORE.MIN_INSTALLMENT_VALUE,
+    maxInstallments,
+    installmentOptions,
+    installmentValue: installmentOptions[maxInstallments - 1].value
   }
 }
 

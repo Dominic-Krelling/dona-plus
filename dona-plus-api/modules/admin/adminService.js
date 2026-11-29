@@ -14,14 +14,14 @@ const { parsePagination } = require('../../utils/pagination')
 const { parseMoney } = require('../../utils/money')
 const { httpError } = require('../../utils/httpError')
 const { VALIDATION, PRODUCT } = require('../../config/constants')
-const { UPLOAD_DIR } = require('./uploadImage')
+const { UPLOAD_ROOT } = require('./uploadImage')
 
 const bool = (v) => v === true || v === 'true' || v === '1' || v === 1
 
 function removeUploadedFile(imagePath) {
   // só apaga arquivos que SÃO uploads nossos (nunca uma URL externa nem caminho fora da pasta)
   if (!imagePath || !imagePath.startsWith('/uploads/products/')) return
-  const file = path.join(UPLOAD_DIR, path.basename(imagePath))
+  const file = path.join(UPLOAD_ROOT, 'products', path.basename(imagePath))
   fs.unlink(file, () => {})
 }
 

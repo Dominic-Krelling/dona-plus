@@ -11,6 +11,6 @@ export const setCartQuantity = (itemId, quantity) => api.patch(`/cart/items/${it
 export const removeCartItem = (itemId) => api.delete(`/cart/items/${itemId}`)
 
 // pedidos (RF11)
-export const getOrderSummary = (couponCode) => api.post('/orders/summary', { couponCode }, { silent: true })
+export const getOrderSummary = (couponCode, cep) => api.post('/orders/summary', { couponCode, cep }, { silent: true })
 export const createOrder = (payload) => api.post('/orders', payload, { silent: true })
 export const getOrders = (params) => api.get('/orders', { params })

@@ -41,10 +41,23 @@ module.exports = {
 
   STORE: {
     FREE_SHIPPING_MIN: 199,
-    SHIPPING_FEE: 19.9,
     MAX_INSTALLMENTS: 6,
+    // Parcela mínima: R$ 50 → 1x; R$ 100 → até 2x; R$ 150 → até 3x ... (limitado a MAX_INSTALLMENTS)
+    MIN_INSTALLMENT_VALUE: 50,
     WELCOME_COUPON: 'BEMVINDA',
     WELCOME_DISCOUNT_PERCENT: 5
+  },
+
+  // Frete por região do CEP de destino (valores de exemplo: ajuste conforme a loja).
+  // Compras a partir de STORE.FREE_SHIPPING_MIN têm frete grátis em qualquer região.
+  SHIPPING: {
+    REGIONS: {
+      Sudeste: { fee: 19.9, minDays: 3, maxDays: 6 },
+      Sul: { fee: 24.9, minDays: 4, maxDays: 8 },
+      Nordeste: { fee: 29.9, minDays: 5, maxDays: 9 },
+      'Centro-Oeste': { fee: 29.9, minDays: 5, maxDays: 9 },
+      Norte: { fee: 39.9, minDays: 7, maxDays: 12 }
+    }
   },
 
   ORDER: {

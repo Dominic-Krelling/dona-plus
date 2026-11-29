@@ -8,29 +8,13 @@ require('../config/associations')
 const Category = require('../modules/category/categoryModel')
 const Product = require('../modules/product/productModel')
 const User = require('../modules/user/userModel')
+const Banner = require('../modules/banner/bannerModel')
 require('../modules/favorite/favoriteModel')
 require('../modules/cart/cartModel')
 require('../modules/order/orderModel')
 require('../modules/store/newsletterModel')
 const { CATEGORIES } = require('../config/constants')
-
-// [nome, categoria(slug), preço, preço anterior|null, plus size, vendidos, "dias desde o cadastro"]
-const PRODUCTS = [
-  ['Vestido Midi Floral', 'vestidos', 159.9, null, false, 4, 2],
-  ['Vestido Longo Elegance', 'vestidos', 189.9, 239.9, false, 41, 60],
-  ['Vestido Plus Wrap', 'vestidos', 179.9, null, true, 12, 5],
-  ['Blusa de Linho Essencial', 'blusas', 89.9, null, false, 3, 1],
-  ['Blusa Manga Bufante', 'blusas', 99.9, 119.9, false, 36, 70],
-  ['Blusa Plus Cetim', 'blusas', 109.9, null, true, 9, 8],
-  ['Camisa Social Feminina', 'blusas', 119.9, null, false, 2, 3],
-  ['Calça Alfaiataria', 'calcas', 149.9, null, false, 5, 4],
-  ['Calça Wide Leg Jeans', 'calcas', 169.9, 199.9, false, 52, 90],
-  ['Calça Plus Flare', 'calcas', 159.9, null, true, 7, 12],
-  ['Bolsa Tiracolo Couro', 'acessorios', 129.9, null, false, 6, 6],
-  ['Lenço de Seda Estampado', 'acessorios', 49.9, null, false, 15, 45],
-  ['Colar Dourado Delicado', 'acessorios', 59.9, 74.9, false, 28, 80],
-  ['Cinto Trançado', 'acessorios', 39.9, null, false, 1, 0]
-]
+const { PRODUCTS, BANNERS } = require('./seedData')
 
 async function main() {
   await sequelize.sync()
@@ -42,19 +26,36 @@ async function main() {
   }
 
   let created = 0
-  for (const [name, slug, price, originalPrice, isPlusSize, soldCount, days] of PRODUCTS) {
-    const createdAt = new Date(Date.now() - days * 24 * 60 * 60 * 1000)
-    const [, isNew] = await Product.findOrCreate({
-      where: { name },
+  let updated = 0
+  for (const p of PRODUCTS) {
+    const createdAt = new Date(Date.now() - p.days * 24 * 60 * 60 * 1000)
+    const [product, isNew] = await Product.findOrCreate({
+      where: { name: p.name },
       defaults: {
-        name, price, originalPrice, isPlusSize, soldCount, createdAt,
-        categoryId: bySlug[slug].id,
-        description: `${name}. Tecido confortável e caimento que valoriza. Peça da coleção Dona Plus.`
+        name: p.name, description: p.description, price: p.price, originalPrice: p.originalPrice,
+        isPlusSize: p.isPlusSize, soldCount: p.soldCount, stock: p.stock, image: p.image, createdAt,
+        categoryId: bySlug[p.category].id
       }
     })
     if (isNew) created++
+    // produto de uma execução anterior (sem foto): só completa a foto; não mexe no que a admin editou
+    else if (!product.image) { await product.update({ image: p.image }); updated++ }
   }
-  console.log(`Categorias: ${CATEGORIES.length}. Produtos novos: ${created}.`)
+  console.log(`Categorias: ${CATEGORIES.length}. Produtos novos: ${created}. Fotos completadas: ${updated}.`)
+
+  let bannersCreated = 0
+  for (const b of BANNERS) {
+    const [banner, isNew] = await Banner.findOrCreate({
+      where: { title: b.title, highlight: b.highlight },
+      defaults: {
+        kicker: b.kicker, title: b.title, highlight: b.highlight, text: b.text,
+        buttonText: b.buttonText, linkUrl: b.linkUrl, image: b.image, position: b.position
+      }
+    })
+    if (isNew) bannersCreated++
+    else if (!banner.image) await banner.update({ image: b.image })
+  }
+  console.log(`Banners novos: ${bannersCreated}.`)
 
   const { SEED_ADMIN_EMAIL: email, SEED_ADMIN_PASSWORD: password } = process.env
   if (email && password) {

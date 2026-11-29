@@ -6,7 +6,7 @@ Back-end do e-commerce Dona Plus (Node.js, Express 5, Sequelize, MariaDB/MySQL, 
 1. Crie o banco no HeidiSQL: `CREATE DATABASE donaplus_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;`
 2. `cp .env.example .env` e ajuste `DB_*` e `JWT_SECRET`.
 3. `npm install`
-4. `npm run seed` (cria tabelas, categorias e 14 produtos de exemplo). Para já criar a administradora:
+4. `npm run seed` (cria tabelas, categorias, 37 produtos de exemplo com ilustrações e 3 banners; pode rodar mais de uma vez sem duplicar). Para já criar a administradora:
    `SEED_ADMIN_EMAIL=admin@donaplus.com SEED_ADMIN_PASSWORD=Admin123 npm run seed`
 5. `npm run dev` → http://localhost:3000/api/health
 
@@ -28,10 +28,11 @@ Promover alguém a admin: `node scripts/setAdmin.js email@exemplo.com` (`off` re
 | RF11 compra | `POST /api/orders/summary`, `POST /api/orders`, `GET /api/orders`, `GET /api/orders/:id` |
 | RF12 admin | `GET/POST /api/admin/products`, `PUT/DELETE /api/admin/products/:id` (só admin) |
 | RF13 newsletter | `POST /api/newsletter` `{email, consent:true}` |
+| Banner da home | `GET /api/banners` (público, só ativos) · admin: `GET/POST /api/admin/banners`, `PUT/DELETE /api/admin/banners/:id` |
 | RF14 atendimento | `GET /api/support`, `GET /api/store-info` |
 
 ## Regras comerciais (config/constants.js)
-Frete grátis ≥ R$ 199 (senão R$ 19,90) · até 6x sem juros no cartão · cupom BEMVINDA = 5% só na 1ª compra.
+Frete por região do CEP (grátis ≥ R$ 199; tabela em config/constants.js) · parcela mínima de R$ 50 (até 6x sem juros) · cupom BEMVINDA = 5% só na 1ª compra.
 
 ## Observações
 - Dinheiro calculado em centavos; pedido guarda cópia de nome/preço dos itens.

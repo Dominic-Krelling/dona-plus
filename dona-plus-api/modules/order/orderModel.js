@@ -12,6 +12,9 @@ const Order = sequelize.define('Order', {
   paymentMethod: { type: DataTypes.ENUM('pix', 'credit_card', 'boleto'), allowNull: false },
   installments: { type: DataTypes.INTEGER, allowNull: false, defaultValue: 1 },
   address: { type: DataTypes.STRING(300), allowNull: false },
+  cep: { type: DataTypes.STRING(8), allowNull: true },
+  shippingUf: { type: DataTypes.STRING(2), allowNull: true },
+  shippingRegion: { type: DataTypes.STRING(20), allowNull: true },
   status: { type: DataTypes.STRING(20), allowNull: false, defaultValue: 'confirmed' }
 }, {
   tableName: 'orders',

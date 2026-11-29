@@ -12,3 +12,9 @@ export const getCategories = () => api.get('/categories')
 export const getStoreInfo = () => api.get('/store-info')
 export const getSupport = () => api.get('/support')
 export const subscribeNewsletter = (payload) => api.post('/newsletter', payload, { silent: true })
+
+// Banners ativos da área inicial (carrossel da home)
+export const getBanners = () => api.get('/banners')
+
+// Cotação de frete pelo CEP de destino
+export const quoteShipping = (cep) => api.post('/shipping/quote', { cep }, { silent: true })

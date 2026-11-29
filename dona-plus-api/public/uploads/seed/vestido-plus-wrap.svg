@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Vestido Plus Wrap">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(20 45% 92%)"/><stop offset="1" stop-color="hsl(20 38% 78%)"/></linearGradient></defs>
+  <rect width="600" height="800" fill="url(#g)"/>
+  <circle cx="470" cy="150" r="120" fill="#fff" opacity=".25"/>
+  <ellipse cx="300" cy="765" rx="170" ry="16" fill="#000" opacity=".12"/>
+  <path d="M300 150 Q300 115 330 115 Q352 115 352 135" stroke="hsl(20 55% 26%)" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>
+  
+    <path d="M235 165 L265 165 L300 300 L335 165 L365 165 L390 345 L210 345 Z" fill="hsl(20 52% 40%)"/>
+    <path d="M210 345 L390 345 L490 705 Q300 740 110 705 Z" fill="hsl(20 52% 40%)"/>
+    <path d="M265 165 L300 300 L335 165" stroke="hsl(20 55% 26%)" stroke-width="6" fill="none"/>
+    <path d="M210 345 L390 345" stroke="hsl(20 55% 26%)" stroke-width="12"/>
+    <path d="M335 345 L360 450" stroke="hsl(20 55% 26%)" stroke-width="3" opacity=".4"/>
+</svg>
