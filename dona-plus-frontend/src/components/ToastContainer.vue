@@ -28,5 +28,5 @@ const { toasts, remove } = useToast()
 .toast--success { border-left-color: var(--ok); }
 .toast--error { border-left-color: var(--danger); }
 .toast-message { flex: 1; overflow-wrap: anywhere; }
-.toast-close { border: 0; background: transparent; font-size: 1.3rem; line-height: 1; color: #777; cursor: pointer; }
+.toast-close { border: 0; background: transparent; font-size: 130%; line-height: 1; color: #777; cursor: pointer; }
 </style>

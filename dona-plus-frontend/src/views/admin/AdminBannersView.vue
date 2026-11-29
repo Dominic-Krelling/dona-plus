@@ -167,8 +167,8 @@ async function confirmDelete() {
 .tablewrap { overflow-x: auto; padding: 12px; }
 .thumb { width: 120px; }
 .thumb img { width: 110px; height: 70px; object-fit: cover; border-radius: 8px; }
-.noimg { color: var(--muted); font-size: .8rem; }
-.muted { color: var(--muted); font-size: .88rem; }
+.noimg { color: var(--muted); font-size: 80%; }
+.muted { color: var(--muted); font-size: 88%; }
 .acts { display: flex; gap: 8px; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 @media (max-width: 520px) { .two { grid-template-columns: 1fr; } }

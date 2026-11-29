@@ -65,7 +65,7 @@ const favorites = useFavoritesStore()
 .pcard-fav svg { fill: none; stroke: var(--navy); stroke-width: 1.8; }
 .pcard-fav.is-on svg { fill: var(--promo); stroke: var(--promo); }
 .pcard-body { padding: 12px 14px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-.pcard-name { font-size: 1rem; margin: 0; font-family: inherit; font-weight: 600; }
+.pcard-name { font-size: 100%; margin: 0; font-family: inherit; font-weight: 600; }
 .pcard-name a { text-decoration: none; }
 .pcard-name a:hover { text-decoration: underline; }
 .pcard-price { margin: 0 0 6px; flex: 1; }

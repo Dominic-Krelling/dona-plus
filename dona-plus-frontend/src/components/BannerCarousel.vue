@@ -114,35 +114,37 @@ function onKey(e) {
 </template>
 
 <style scoped>
-.banner { position: relative; margin: 22px auto; border-radius: 20px; overflow: hidden; background: #eddfd4; }
-.slide { display: grid; grid-template-columns: 1fr 1fr; min-height: clamp(280px, 38vw, 380px); animation: fade .5s ease; }
+.banner { position: relative; margin: 2% auto; border-radius: 20px; overflow: hidden; background: #eddfd4; }
+.slide { display: grid; grid-template-columns: 1fr 1fr; aspect-ratio: 1200 / 440; animation: fade .5s ease; }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 
-.slide-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 12px; padding: clamp(24px, 4vw, 40px) clamp(24px, 5vw, 64px); }
-.kicker { margin: 0; text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; color: var(--muted); }
-.slide-text h1 { margin: 0; font-size: clamp(1.9rem, 4.6vw, 3.4rem); font-family: inherit; font-weight: 800; color: var(--navy); line-height: 1.1; }
+.slide-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 5% 8% 5% 14%; }
+.kicker { margin: 0 0 2%; text-transform: uppercase; letter-spacing: .14em; font-size: 80%; color: var(--muted); }
+.slide-text h1 { margin: 0 0 2%; font-size: 300%; font-family: inherit; font-weight: 800; color: var(--navy); line-height: 1.1; }
 .slide-text h1 em { display: block; font-family: var(--serif); font-weight: 400; color: #e0a400; }
-.lead { margin: 0 0 6px; color: #4b4f60; max-width: 34ch; }
+.lead { margin: 0 0 4%; color: #4b4f60; max-width: 85%; }
 
-.slide-media { position: relative; background: #d8c3b3; min-height: 220px; }
+.slide-media { position: relative; background: #d8c3b3; }
 .slide-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .slide-ph { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(150deg, #e8cdb8, #c9a68e); }
-.slide-ph span { font-family: var(--serif); font-style: italic; font-size: 7rem; color: rgba(31, 42, 68, .35); }
+.slide-ph span { font-family: var(--serif); font-style: italic; font-size: 600%; color: rgba(31, 42, 68, .35); }
 
-.arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.95); box-shadow: var(--shadow); font-size: 1.7rem; line-height: 1; cursor: pointer; color: var(--navy); }
-.arrow-prev { left: 14px; }
-.arrow-next { right: 14px; }
+.arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 4.2%; aspect-ratio: 1 / 1; padding: 0; border-radius: 50%; border: 0; background: rgba(255,255,255,.95); box-shadow: var(--shadow); font-size: 170%; line-height: 1; cursor: pointer; color: var(--navy); }
+.arrow-prev { left: 1.5%; }
+.arrow-next { right: 1.5%; }
 .arrow:hover { background: #fff; }
 
-.controls { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,.75); padding: 6px 12px; border-radius: 999px; }
+.controls { position: absolute; left: 50%; bottom: 3%; transform: translateX(-50%); display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,.75); padding: 6px 12px; border-radius: 999px; }
 .dot { width: 12px; height: 12px; padding: 0; border-radius: 50%; border: 0; background: #b9b3ab; cursor: pointer; transition: width .2s; }
 .dot.on { width: 28px; border-radius: 6px; background: var(--gold); }
-.pause { border: 0; background: transparent; cursor: pointer; font-size: .7rem; color: var(--navy); padding: 4px 6px; margin-left: 4px; }
+.pause { border: 0; background: transparent; cursor: pointer; font-size: 70%; color: var(--navy); padding: 4px 6px; margin-left: 4px; }
 
+@media (max-width: 1100px) { .slide-text h1 { font-size: 230%; } }
 @media (max-width: 760px) {
-  .slide { grid-template-columns: 1fr; }
-  .slide-media { order: -1; min-height: 200px; }
-  .slide-text { padding: 22px 22px 56px; }
-  .arrow { width: 38px; height: 38px; top: 100px; }
+  .slide { grid-template-columns: 1fr; aspect-ratio: auto; }
+  .slide-media { order: -1; aspect-ratio: 16 / 9; }
+  .slide-text { padding: 6% 6% 14%; }
+  .slide-text h1 { font-size: 200%; }
+  .arrow { width: 11%; top: 16%; }
 }
 </style>

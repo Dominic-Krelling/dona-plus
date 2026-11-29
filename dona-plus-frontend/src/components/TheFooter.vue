@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 import { subscribeNewsletter } from '../services/catalogService'
 import { useToast } from '../composables/useToast'
-import logo from '../assets/logo.svg'
+import logo from '../assets/logo.png'
 
 const email = ref('')
 const consent = ref(false)
@@ -48,7 +48,7 @@ const institutional = [
   <footer class="footer">
     <div class="container footer-grid">
       <div>
-        <img :src="logo" alt="Dona Plus" class="footer-logo" width="150" height="44" />
+        <img :src="logo" alt="Dona Plus" class="footer-logo" width="420" height="549" />
         <p class="footer-text">Moda feminina e plus size para você vestir a sua melhor versão.</p>
         <div class="footer-social" aria-label="Redes sociais">
           <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -93,19 +93,21 @@ const institutional = [
 </template>
 
 <style scoped>
-.footer { background: var(--navy); color: #dfe3ee; padding: 40px 0 16px; margin-top: 40px; }
-.footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1.4fr; gap: 28px; }
-.footer h3 { color: var(--gold); font-size: 1.05rem; }
+.footer { background: var(--navy); color: #dfe3ee; padding: 3% 0 1%; margin-top: 0; width: 100%; }
+.footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1.4fr; column-gap: 3%; row-gap: 0; }
+.footer-grid > * { margin-bottom: 2%; }
+.footer-logo { display: block; width: 38%; height: auto; }
+.footer h3 { color: var(--gold); font-size: 105%; }
 .footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .footer a { color: #dfe3ee; text-decoration: none; }
 .footer a:hover { color: var(--gold); text-decoration: underline; }
-.footer-text { margin: 10px 0; font-size: .92rem; }
-.footer-social { display: flex; gap: 14px; flex-wrap: wrap; }
+.footer-text { margin: 4% 0; font-size: 92%; }
+.footer-social { display: flex; gap: 4%; flex-wrap: wrap; }
 .footer-news { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
-.footer-news .input { max-width: 340px; }
-.footer-news .check { color: #dfe3ee; font-size: .85rem; }
-.footer-error { margin: 0; color: #ffb4b4; font-size: .88rem; }
-.footer-copy { text-align: center; font-size: .82rem; margin: 28px 0 0; opacity: .75; }
-@media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
+.footer-news .input { max-width: 100%; }
+.footer-news .check { color: #dfe3ee; font-size: 85%; }
+.footer-error { margin: 0; color: #ffb4b4; font-size: 88%; }
+.footer-copy { text-align: center; font-size: 82%; margin: 2% 0 0; opacity: .75; }
+@media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-logo { width: 22%; } .footer { padding: 6% 0 2%; } .footer-grid > * { margin-bottom: 6%; } }
+@media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } .footer-logo { width: 34%; } }
 </style>

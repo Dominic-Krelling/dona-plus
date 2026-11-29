@@ -94,22 +94,25 @@ onMounted(() => {
 </template>
 
 <style scoped>
-.benefits { background: var(--white); border-bottom: 1px solid var(--line); }
-.benefits-list { list-style: none; padding: 14px 0; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-.benefits-list li { display: flex; flex-direction: column; font-size: .9rem; padding: 4px 8px; border-left: 3px solid var(--gold); }
+.benefits { background: var(--white); border-bottom: 1px solid var(--line); width: 100%; }
+.benefits-list { list-style: none; padding: 1.2% 0; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 1.5%; }
+.benefits-list li { display: flex; flex-direction: column; font-size: 90%; padding: 4px 8px; border-left: 3px solid var(--gold); }
 .benefits-list strong { color: var(--navy); }
-.benefits-list span { color: var(--muted); font-size: .84rem; }
+.benefits-list span { color: var(--muted); font-size: 94%; }
 
-.cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.cat { display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; min-height: 150px; padding: 18px; border-radius: var(--radius); text-decoration: none; color: #fff; background: linear-gradient(160deg, #34436b, var(--navy)); box-shadow: var(--shadow); transition: transform .15s; }
+.cats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 2%; }
+.cat { display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; aspect-ratio: 16 / 9; padding: 5%; border-radius: var(--radius); text-decoration: none; color: #fff; background: linear-gradient(160deg, #34436b, var(--navy)); box-shadow: var(--shadow); transition: transform .15s; }
 .cat:nth-child(2) { background: linear-gradient(160deg, #7a4f6d, #4a2c46); }
 .cat:nth-child(3) { background: linear-gradient(160deg, #3d6b6a, #1f4443); }
 .cat:nth-child(4) { background: linear-gradient(160deg, #b2863a, #7a5718); }
 .cat:hover { transform: translateY(-3px); }
-.cat-name { font-family: var(--serif); font-size: 1.4rem; }
-.cat-text { font-size: .85rem; opacity: .9; }
+.cat-name { font-family: var(--serif); font-size: 140%; }
+.cat-text { font-size: 85%; opacity: .9; }
 
 @media (max-width: 860px) {
-  .benefits-list, .cats { grid-template-columns: repeat(2, 1fr); }
+  .benefits-list, .cats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .benefits-list { row-gap: 0; }
+  .benefits-list li { margin-bottom: 4%; }
+  .cats .cat { margin-bottom: 4%; }
 }
 </style>

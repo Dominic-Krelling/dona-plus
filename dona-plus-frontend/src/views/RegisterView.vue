@@ -58,6 +58,8 @@ async function submit() {
 </template>
 
 <style scoped>
-.auth { max-width: 440px; padding-top: 36px; }
+.auth { width: 36%; padding-top: 3%; }
+@media (max-width: 1100px) { .auth { width: 55%; } }
+@media (max-width: 700px) { .auth { width: 88%; padding-top: 6%; } }
 .alt { text-align: center; margin: 16px 0 0; }
 </style>

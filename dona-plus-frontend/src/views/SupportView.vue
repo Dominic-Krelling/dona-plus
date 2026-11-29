@@ -37,7 +37,8 @@ onMounted(() => support.load())
 </template>
 
 <style scoped>
-.narrow { max-width: 780px; }
+.narrow { width: 66%; }
+@media (max-width: 860px) { .narrow { width: 88%; } }
 .block { margin-bottom: 18px; scroll-margin-top: 140px; }
 .contacts { margin: 0; display: grid; gap: 10px; }
 .contacts div { display: flex; gap: 12px; }

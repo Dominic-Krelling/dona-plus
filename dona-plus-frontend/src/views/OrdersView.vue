@@ -53,6 +53,6 @@ const methodLabel = (value) => PAYMENT_METHODS.find((m) => m.value === value)?.l
 .o-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
 .o-items { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 6px; }
 .o-items li { display: flex; justify-content: space-between; gap: 12px; }
-.muted { color: var(--muted); font-size: .92rem; }
+.muted { color: var(--muted); font-size: 92%; }
 .o-total { margin: 8px 0 0; text-align: right; }
 </style>

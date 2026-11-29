@@ -46,6 +46,6 @@ watch(() => props.modelValue, async (open) => {
 <style scoped>
 .overlay { position: fixed; inset: 0; background: rgba(21, 29, 49, .6); display: grid; place-items: center; z-index: 3000; padding: 16px; overflow-y: auto; }
 .dialog { background: #fff; border-radius: 16px; padding: 24px; width: min(520px, 100%); max-height: 92vh; overflow-y: auto; }
-.dialog h2 { font-size: 1.4rem; }
+.dialog h2 { font-size: 140%; }
 .actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
 </style>

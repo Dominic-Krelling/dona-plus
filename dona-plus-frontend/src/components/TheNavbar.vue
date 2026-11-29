@@ -7,7 +7,7 @@ import { useCartStore } from '../stores/cart'
 import { useFavoritesStore } from '../stores/favorites'
 import { useToast } from '../composables/useToast'
 import { formatCurrency } from '../utils/format'
-import logo from '../assets/logo.svg'
+import logo from '../assets/logo.png'
 
 const route = useRoute()
 const router = useRouter()
@@ -57,7 +57,7 @@ function isActive(item) {
       </button>
 
       <RouterLink :to="{ name: 'home' }" class="nav-logo" aria-label="Dona Plus – página inicial">
-        <img :src="logo" alt="Dona Plus" width="150" height="44" />
+        <img :src="logo" alt="Dona Plus" width="420" height="549" />
       </RouterLink>
 
       <form class="nav-search" role="search" @submit.prevent="submitSearch">
@@ -110,41 +110,42 @@ function isActive(item) {
 </template>
 
 <style scoped>
-.nav { background: var(--navy); color: #fff; position: sticky; top: 0; z-index: 1000; }
-.nav-top { display: flex; align-items: center; gap: 18px; padding: 10px 0; }
-.nav-logo img { height: 44px; width: auto; }
+.nav { background: var(--navy); color: #fff; position: sticky; top: 0; z-index: 1000; width: 100%; }
+.nav-top { display: flex; align-items: center; gap: 2%; padding: 0.8% 0; }
+.nav-logo { flex: 0 0 5.5%; display: block; }
+.nav-logo img { display: block; width: 100%; height: auto; }
 .nav-burger { display: none; background: transparent; border: 0; padding: 8px; cursor: pointer; flex-direction: column; gap: 5px; }
 .nav-burger span { display: block; width: 24px; height: 2px; background: #fff; }
 
-.nav-search { flex: 1; max-width: 460px; position: relative; margin-inline: auto; }
-.nav-search-input { width: 100%; padding: 10px 44px 10px 16px; border-radius: 999px; border: 0; font: inherit; min-height: 42px; }
-.nav-search-btn { position: absolute; right: 4px; top: 4px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--gold); cursor: pointer; display: grid; place-items: center; }
-.nav-search-btn svg { fill: none; stroke: var(--navy); stroke-width: 2; }
+.nav-search { flex: 1 1 auto; max-width: 42%; position: relative; margin-inline: auto; }
+.nav-search-input { width: 100%; padding: 2.6% 12% 2.6% 4.5%; border-radius: 999px; border: 0; font: inherit; }
+.nav-search-btn { position: absolute; right: 1.2%; top: 50%; transform: translateY(-50%); width: 8%; aspect-ratio: 1 / 1; border: 0; border-radius: 50%; background: var(--gold); cursor: pointer; display: grid; place-items: center; padding: 0; }
+.nav-search-btn svg { fill: none; stroke: var(--navy); stroke-width: 2; width: 55%; height: 55%; }
 
-.nav-actions { display: flex; align-items: center; gap: 6px; }
+.nav-actions { display: flex; align-items: center; gap: 1%; margin-left: auto; }
 .nav-action { position: relative; display: flex; align-items: center; gap: 6px; color: #fff; text-decoration: none; background: transparent; border: 0; font: inherit; padding: 8px 10px; border-radius: 10px; cursor: pointer; min-height: 44px; }
 .nav-action:hover { background: rgba(255,255,255,.1); }
 .nav-action svg { fill: none; stroke: currentColor; stroke-width: 1.8; flex-shrink: 0; }
-.nav-label { font-size: .9rem; white-space: nowrap; }
-.nav-count { position: absolute; top: 2px; left: 26px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--gold); color: var(--navy); font-size: .72rem; font-weight: 700; display: grid; place-items: center; }
+.nav-label { font-size: 90%; white-space: nowrap; }
+.nav-count { position: absolute; top: 2px; left: 26px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--gold); color: var(--navy); font-size: 72%; font-weight: 700; display: grid; place-items: center; }
 
 .nav-account { position: relative; }
-.nav-dropdown { position: absolute; right: 0; top: calc(100% + 6px); background: #fff; color: var(--ink); border-radius: 10px; box-shadow: var(--shadow); min-width: 180px; padding: 6px; display: flex; flex-direction: column; z-index: 10; }
+.nav-dropdown { position: absolute; right: 0; top: 100%; margin-top: 2%; background: #fff; color: var(--ink); border-radius: 10px; box-shadow: var(--shadow); min-width: 180px; padding: 6px; display: flex; flex-direction: column; z-index: 10; }
 .nav-dropdown a, .nav-dropdown button { padding: 10px 12px; text-align: left; background: transparent; border: 0; font: inherit; color: inherit; text-decoration: none; border-radius: 8px; cursor: pointer; }
 .nav-dropdown a:hover, .nav-dropdown button:hover { background: var(--cream); }
 
 .nav-menu { background: var(--navy-dark); }
-.nav-menu ul { list-style: none; display: flex; gap: 4px; margin: 0 auto; padding: 0; justify-content: center; }
+.nav-menu ul { list-style: none; display: flex; gap: 0.4%; margin: 0 auto; padding: 0; justify-content: center; }
 .nav-menu a { display: block; padding: 12px 18px; color: #fff; text-decoration: none; font-weight: 500; border-bottom: 3px solid transparent; }
 .nav-menu a:hover { color: var(--gold); }
 .nav-menu a.is-active { border-bottom-color: var(--gold); color: var(--gold); }
 
 @media (max-width: 860px) {
-  .nav-top { flex-wrap: wrap; gap: 8px; }
+  .nav-top { flex-wrap: wrap; gap: 2%; padding: 2% 0; }
   .nav-burger { display: flex; order: 0; }
-  .nav-logo { order: 1; margin-right: auto; }
+  .nav-logo { order: 1; flex-basis: 14%; margin-right: auto; }
   .nav-actions { order: 2; }
-  .nav-search { order: 3; flex-basis: 100%; max-width: none; }
+  .nav-search { order: 3; flex-basis: 100%; max-width: none; margin-top: 2%; }
   .nav-label { display: none; }
   .nav-menu { display: none; }
   .nav-menu.is-open { display: block; }

@@ -3,7 +3,10 @@ import router from '../router'
 import { MESSAGES, STORAGE_KEYS } from '../config/constants'
 import { useToast } from '../composables/useToast'
 
-const api = axios.create({ baseURL: import.meta.env.VITE_API_URL })
+// Sem .env, usa a API local padrão (antes, sem VITE_API_URL o pedido ia para o próprio Vite e falhava).
+export const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api'
+
+const api = axios.create({ baseURL: API_URL })
 
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem(STORAGE_KEYS.TOKEN)

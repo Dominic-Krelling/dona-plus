@@ -101,7 +101,7 @@ function goToPage(page) {
 <style scoped>
 .toolbar { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin: 12px 0 22px; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; }
-.chip { padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--navy); text-decoration: none; font-size: .92rem; font-weight: 600; color: var(--navy); }
+.chip { padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--navy); text-decoration: none; font-size: 92%; font-weight: 600; color: var(--navy); }
 .chip.on, .chip:hover { background: var(--navy); color: #fff; }
 .sort { margin: 0; min-width: 180px; }
 .pager { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 30px; }

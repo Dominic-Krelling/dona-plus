@@ -29,5 +29,5 @@ const hue = computed(() => (props.id * 47 + 330) % 360)
   display: grid; place-items: center;
   background: linear-gradient(160deg, hsl(var(--h) 45% 88%), hsl(var(--h) 40% 74%));
 }
-.pimg--ph span { font-family: var(--serif); font-size: 3.5rem; font-style: italic; color: hsl(var(--h) 35% 30%); opacity: .8; }
+.pimg--ph span { font-family: var(--serif); font-size: 350%; font-style: italic; color: hsl(var(--h) 35% 30%); opacity: .8; }
 </style>

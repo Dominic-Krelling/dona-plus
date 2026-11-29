@@ -264,16 +264,17 @@ async function placeOrder() {
 </template>
 
 <style scoped>
-.layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 24px; align-items: start; }
-.col { display: grid; gap: 18px; }
-h2 { font-size: 1.2rem; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 30%; column-gap: 2.5%; align-items: start; }
+.col { display: block; }
+.col > section { margin-bottom: 3%; }
+h2 { font-size: 120%; }
 .review { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 8px; }
 .review li { display: flex; justify-content: space-between; gap: 12px; }
 .pay { border: 0; padding: 0; margin: 0; display: grid; gap: 10px; }
 .pay-opt { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px; cursor: pointer; font-weight: 600; }
 .pay-opt.on { border-color: var(--navy); background: #f3f1ec; }
-.hint { color: var(--muted); font-size: .85rem; margin: 4px 0 0; }
-.ok { color: var(--ok); font-size: .88rem; }
+.hint { color: var(--muted); font-size: 85%; margin: 4px 0 0; }
+.ok { color: var(--ok); font-size: 88%; }
 .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .row2 .num { max-width: 140px; }
 .row2:has(.num) { grid-template-columns: 1fr 140px; }
@@ -284,12 +285,12 @@ h2 { font-size: 1.2rem; }
 .summary dt { color: var(--muted); }
 .summary dd { margin: 0; font-weight: 600; }
 .summary .disc { color: var(--ok); }
-.summary .total { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 12px; font-size: 1.15rem; }
+.summary .total { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 12px; font-size: 115%; }
 .summary .total dt { color: var(--navy); font-weight: 700; }
 .coupon { margin-bottom: 8px; }
-.coupon label { font-weight: 600; font-size: .9rem; }
+.coupon label { font-weight: 600; font-size: 90%; }
 .coupon-row { display: flex; gap: 8px; margin-top: 6px; }
 .coupon-on { margin: 0; background: #eaf5ea; padding: 8px 12px; border-radius: 8px; }
 .link-btn { background: transparent; border: 0; color: var(--danger); text-decoration: underline; cursor: pointer; font: inherit; margin-left: 6px; }
-@media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .layout { grid-template-columns: 1fr; } .summary { margin-top: 4%; } }
 </style>

@@ -14,7 +14,7 @@ Início (banner, benefícios, categorias, novidades, mais vendidos) · Catálogo
 O carrossel do topo da home lê `GET /api/banners`. A administradora cadastra, ordena, ativa/desativa e troca a imagem em `/admin/banners` (imagem recomendada 1200×760 px). Sem nenhum banner ativo, aparece um banner padrão.
 
 ## Logo
-O novo logo aprovado na validação (16/10/2026) não veio no PDF. Substitua `src/assets/logo.svg` e `public/logo.svg` (mesmo nome) e o site inteiro atualiza.
+O logo oficial (vertical, branco) já está aplicado: `src/assets/logo.png` (usado no cabeçalho e no rodapé) e `public/logo.png`. Para trocar, substitua esses dois arquivos mantendo o nome.
 
 ## Imagens
 Produtos sem foto mostram um bloco colorido com a inicial. Cadastre fotos pelo painel admin.

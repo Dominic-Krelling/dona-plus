@@ -28,4 +28,5 @@ const page = computed(() => PAGES[route.params.page] || null)
   </div>
 </template>
 
-<style scoped>.narrow { max-width: 780px; }</style>
+<style scoped>.narrow { width: 66%; }
+@media (max-width: 860px) { .narrow { width: 88%; } }</style>

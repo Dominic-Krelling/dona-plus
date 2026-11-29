@@ -72,15 +72,15 @@ const maxQty = computed(() => Math.max(1, Math.min(MAX_QUANTITY, product.value?.
 </template>
 
 <style scoped>
-.detail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 36px; padding-top: 28px; }
+.detail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); column-gap: 4%; padding-top: 2.5%; }
 .detail-media { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); align-self: start; }
-.crumb { color: var(--muted); font-size: .9rem; margin: 0 0 8px; }
+.crumb { color: var(--muted); font-size: 90%; margin: 0 0 8px; }
 .detail-price { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.price.big { font-size: 1.8rem; }
+.price.big { font-size: 180%; }
 .detail-desc { color: #444; max-width: 60ch; }
 .stock { color: var(--ok); font-weight: 600; }
 .stock.low { color: var(--promo); }
 .buy { display: flex; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
 .qty { margin: 0; width: 110px; }
-@media (max-width: 760px) { .detail { grid-template-columns: 1fr; gap: 20px; } }
+@media (max-width: 760px) { .detail { grid-template-columns: 1fr; } .detail-media { margin-bottom: 5%; } }
 </style>
