@@ -40,3 +40,52 @@ Frete por região do CEP (grátis ≥ R$ 199; tabela em config/constants.js) · 
 - Papel de admin e bloqueio são lidos do banco a cada requisição (não do token).
 - Imagens: upload (JPG/PNG/WEBP, 5 MB) em `public/uploads/products` ou URL externa.
 - Testada com SQLite de laboratório (76 verificações); **não** testada em MariaDB real.
+
+---
+
+## Pagamentos (Mercado Pago – Checkout Transparente)
+
+Pix, cartão de crédito (até 6x, parcela mínima R$ 50) e boleto, via **Orders API** do Mercado Pago.
+
+### Fluxo
+1. `POST /api/orders` grava o pedido como `pending_payment`, **reserva o estoque** e esvazia o carrinho.
+2. O servidor cria a cobrança no Mercado Pago (`POST /v1/orders`, com `X-Idempotency-Key`).
+3. Cartão aprovado → `paid`. Recusado → HTTP 402 com o motivo, estoque e carrinho voltam. Pix/boleto → `pending_payment` com QR/linha digitável.
+4. O status final chega por **webhook** (`POST /api/payments/webhook`, assinatura validada) e, como reserva, por consulta ao Mercado Pago quando a tela do pedido é aberta (`GET /api/orders/:id`) e por uma varredura a cada 10 min (pedidos vencidos são cancelados e o estoque devolvido).
+5. Status: `pending_payment → paid | failed | canceled`, `paid → refunded`. Pix pago depois de cancelado volta a `paid` e reserva o estoque de novo.
+
+### Configuração (.env da API)
+```
+MP_ACCESS_TOKEN=   # painel Mercado Pago > Suas integrações > Credenciais (SENHA: só no servidor)
+MP_PUBLIC_KEY=     # chave pública (o front a recebe em GET /api/payments/config)
+MP_WEBHOOK_SECRET= # painel > Webhooks > assinatura secreta
+```
+Webhook: em Suas integrações > Webhooks, URL `https://SEU-DOMINIO/api/payments/webhook`, evento **Order**. Em desenvolvimento use um túnel HTTPS (ex.: cloudflared/ngrok).
+Comece com as credenciais de **teste**, depois troque pelas de produção.
+
+### Sem conta (modo simulado)
+`npm run fake-mp` sobe um Mercado Pago falso em :4000. No `.env`: `MP_API_URL=http://localhost:4000`, `MP_ACCESS_TOKEN=fake`, `MP_WEBHOOK_STRICT=false`.
+Pagar um Pix/boleto: `curl -X POST http://localhost:4000/_sim/<id>/pay` (`/expire` para vencer). Cartão terminado em `0000` é recusado.
+
+### Banco (se as tabelas já existem) — ALTER
+```sql
+USE donaplus_db;
+ALTER TABLE orders
+  ADD COLUMN cpf VARCHAR(11) NULL,
+  ADD COLUMN mp_order_id VARCHAR(40) NULL,
+  ADD COLUMN mp_payment_id VARCHAR(40) NULL,
+  ADD COLUMN payment_status_detail VARCHAR(60) NULL,
+  ADD COLUMN pix_qr_code TEXT NULL,
+  ADD COLUMN pix_qr_code_base64 MEDIUMTEXT NULL,
+  ADD COLUMN ticket_url VARCHAR(500) NULL,
+  ADD COLUMN boleto_digitable_line VARCHAR(120) NULL,
+  ADD COLUMN boleto_barcode VARCHAR(120) NULL,
+  ADD COLUMN payment_expires_at DATETIME NULL,
+  ADD COLUMN paid_at DATETIME NULL,
+  ADD COLUMN stock_released TINYINT(1) NOT NULL DEFAULT 0,
+  ADD COLUMN idempotency_key VARCHAR(36) NULL,
+  MODIFY COLUMN status VARCHAR(20) NOT NULL DEFAULT 'pending_payment',
+  ADD INDEX idx_orders_mp (mp_order_id),
+  ADD INDEX idx_orders_status (status);
+```
+(Se faltarem `cep`, `shipping_uf`, `shipping_region`, adicione-as também.) Pedidos antigos com status `confirmed` são tratados como pagos.

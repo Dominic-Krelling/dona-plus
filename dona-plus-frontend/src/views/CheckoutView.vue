@@ -6,6 +6,8 @@ import { useAsyncData } from '../composables/useAsyncData'
 import { useToast } from '../composables/useToast'
 import { quoteShipping } from '../services/catalogService'
 import { createOrder, getOrderSummary } from '../services/shopService'
+import { createCardToken, loadPaymentConfig } from '../composables/useCardToken'
+import { formatCpf, isValidCpf } from '../utils/cpf'
 import { useCartStore } from '../stores/cart'
 import { formatCurrency } from '../utils/format'
 
@@ -14,6 +16,9 @@ const cart = useCartStore()
 const toast = useToast()
 
 const form = reactive({ cep: '', street: '', number: '', complement: '', neighborhood: '', city: '' })
+const cpf = ref('')
+const card = reactive({ number: '', holder: '', expiry: '', cvv: '' })
+const payConfig = ref(null)
 const paymentMethod = ref('pix')
 const installments = ref(1)
 const couponInput = ref('')
@@ -44,7 +49,29 @@ async function loadSummary() {
   }
 }
 
-onMounted(loadSummary)
+onMounted(async () => {
+  loadPaymentConfig().then((c) => { payConfig.value = c }).catch(() => {})
+  await loadSummary()
+})
+
+function onCpfInput(event) {
+  cpf.value = formatCpf(event.target.value)
+  event.target.value = cpf.value
+}
+function onCardNumber(event) {
+  const d = event.target.value.replace(/\D/g, '').slice(0, 16)
+  card.number = d.replace(/(\d{4})(?=\d)/g, '$1 ')
+  event.target.value = card.number
+}
+function onExpiry(event) {
+  const d = event.target.value.replace(/\D/g, '').slice(0, 4)
+  card.expiry = d.length > 2 ? `${d.slice(0, 2)}/${d.slice(2)}` : d
+  event.target.value = card.expiry
+}
+function onCvv(event) {
+  card.cvv = event.target.value.replace(/\D/g, '').slice(0, 4)
+  event.target.value = card.cvv
+}
 
 // máscara 00000-000
 function onCepInput(event) {
@@ -121,6 +148,15 @@ function validate() {
   if (!form.number.trim()) e.number = 'Informe o número.'
   if (form.neighborhood.trim().length < 2) e.neighborhood = 'Informe o bairro.'
   if (form.city.trim().length < 2) e.city = 'Informe a cidade.'
+  if (!isValidCpf(cpf.value)) e.cpf = 'Informe um CPF válido.'
+  if (paymentMethod.value === 'credit_card') {
+    const digits = card.number.replace(/\D/g, '')
+    const m = Number(card.expiry.slice(0, 2))
+    if (digits.length < 13) e.cardNumber = 'Número do cartão inválido.'
+    if (card.holder.trim().length < 3) e.cardHolder = 'Informe o nome impresso no cartão.'
+    if (!/^\d{2}\/\d{2}$/.test(card.expiry) || m < 1 || m > 12) e.cardExpiry = 'Validade inválida (MM/AA).'
+    if (card.cvv.length < 3) e.cardCvv = 'CVV inválido.'
+  }
   return e
 }
 
@@ -131,7 +167,14 @@ async function placeOrder() {
 
   placing.value = true
   try {
-    await createOrder({
+    // cartão: os dados viram um token direto no Mercado Pago; só o token vem para o nosso servidor
+    const token = paymentMethod.value === 'credit_card'
+      ? await createCardToken({ ...card, cpf: cpf.value })
+      : {}
+
+    const res = await createOrder({
+      ...token,
+      cpf: cpf.value.replace(/\D/g, ''),
       paymentMethod: paymentMethod.value,
       installments: installments.value,
       cep: quote.value.cep,
@@ -143,10 +186,10 @@ async function placeOrder() {
       couponCode: appliedCoupon.value || undefined
     })
     await cart.load()
-    toast.success('Pedido realizado com sucesso! Obrigada pela compra.')
-    router.push({ name: 'orders' })
+    router.push({ name: 'payment', params: { id: res.data.id } })
   } catch (err) {
     formError.value = err.message
+    card.cvv = ''
     for (const e of err.errors || []) fieldErrors.value[e.field] = e.message
     await cart.load() // o estoque pode ter mudado
     await loadSummary()
@@ -207,6 +250,11 @@ async function placeOrder() {
 
         <section class="card">
           <h2>3. Pagamento</h2>
+          <div class="field cep">
+            <label for="cpf">CPF do titular</label>
+            <input id="cpf" :value="cpf" class="input" :class="{ 'is-invalid': fieldErrors.cpf }" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00" maxlength="14" @input="onCpfInput" />
+            <span v-if="fieldErrors.cpf" class="field-error">{{ fieldErrors.cpf }}</span>
+          </div>
           <fieldset class="pay">
             <legend class="sr-only">Forma de pagamento</legend>
             <label v-for="m in PAYMENT_METHODS" :key="m.value" class="pay-opt" :class="{ on: paymentMethod === m.value }">
@@ -224,7 +272,19 @@ async function placeOrder() {
             </select>
             <span class="hint">Parcela mínima de {{ formatCurrency(totals.minInstallmentValue) }}: o número de parcelas depende do total do pedido.</span>
           </div>
-          <p class="hint">Este é um ambiente de demonstração: nenhum pagamento real é processado.</p>
+          <div v-if="paymentMethod === 'credit_card'" class="cardbox">
+            <div class="field"><label for="cnum">Número do cartão</label><input id="cnum" :value="card.number" class="input" :class="{ 'is-invalid': fieldErrors.cardNumber }" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000" maxlength="19" @input="onCardNumber" /><span v-if="fieldErrors.cardNumber" class="field-error">{{ fieldErrors.cardNumber }}</span></div>
+            <div class="field"><label for="cnome">Nome impresso no cartão</label><input id="cnome" v-model="card.holder" class="input" :class="{ 'is-invalid': fieldErrors.cardHolder }" autocomplete="cc-name" maxlength="60" /><span v-if="fieldErrors.cardHolder" class="field-error">{{ fieldErrors.cardHolder }}</span></div>
+            <div class="row2">
+              <div class="field"><label for="cval">Validade</label><input id="cval" :value="card.expiry" class="input" :class="{ 'is-invalid': fieldErrors.cardExpiry }" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" maxlength="5" @input="onExpiry" /><span v-if="fieldErrors.cardExpiry" class="field-error">{{ fieldErrors.cardExpiry }}</span></div>
+              <div class="field"><label for="ccvv">CVV</label><input id="ccvv" :value="card.cvv" class="input" :class="{ 'is-invalid': fieldErrors.cardCvv }" inputmode="numeric" autocomplete="cc-csc" maxlength="4" @input="onCvv" /><span v-if="fieldErrors.cardCvv" class="field-error">{{ fieldErrors.cardCvv }}</span></div>
+            </div>
+            <p class="hint">🔒 Os dados do cartão são enviados direto ao Mercado Pago e não passam pelo nosso servidor.</p>
+          </div>
+          <p v-if="paymentMethod === 'pix'" class="hint">O QR Code do Pix aparece na próxima tela. Aprovação em segundos.</p>
+          <p v-if="paymentMethod === 'boleto'" class="hint">O boleto vence em 3 dias e a compensação pode levar até 2 dias úteis.</p>
+          <p v-if="payConfig && !payConfig.enabled" class="form-error" role="alert">O pagamento ainda não foi configurado nesta loja.</p>
+          <p v-if="payConfig?.fake" class="hint">Modo de teste: pagamentos simulados. Cartão terminado em 0000 é recusado.</p>
         </section>
       </div>
 
@@ -257,7 +317,7 @@ async function placeOrder() {
         </dl>
 
         <p v-if="formError" class="form-error" role="alert">{{ formError }}</p>
-        <button type="submit" class="btn btn-primary btn-block" :disabled="placing">{{ placing ? 'Processando…' : 'Confirmar pedido' }}</button>
+        <button type="submit" class="btn btn-primary btn-block" :disabled="placing">{{ placing ? 'Processando…' : 'Finalizar e pagar' }}</button>
       </aside>
     </form>
   </div>
@@ -279,6 +339,7 @@ h2 { font-size: 120%; }
 .row2 .num { max-width: 140px; }
 .row2:has(.num) { grid-template-columns: 1fr 140px; }
 .cep { max-width: 220px; }
+.cardbox { margin-top: 14px; }
 @media (max-width: 520px) { .row2, .row2:has(.num) { grid-template-columns: 1fr; } .row2 .num { max-width: none; } }
 .summary dl { margin: 12px 0; }
 .summary dl div { display: flex; justify-content: space-between; padding: 6px 0; }

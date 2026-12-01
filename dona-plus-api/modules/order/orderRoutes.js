@@ -13,7 +13,7 @@ router.post('/summary', couponValidator, asyncHandler(async (req, res) =>
   success(res, await service.summary(req.user.id, req.body.couponCode, req.body.cep))))
 
 router.post('/', checkoutValidator, asyncHandler(async (req, res) => {
-  const order = await service.createOrder(req.user.id, {
+  const result = await service.createOrder(req.user.id, {
     paymentMethod: req.body.paymentMethod,
     installments: req.body.installments ?? 1,
     cep: req.body.cep,
@@ -22,9 +22,15 @@ router.post('/', checkoutValidator, asyncHandler(async (req, res) => {
     complement: req.body.complement,
     neighborhood: req.body.neighborhood,
     city: req.body.city,
-    couponCode: req.body.couponCode
+    couponCode: req.body.couponCode,
+    cpf: req.body.cpf,
+    cardToken: req.body.cardToken,
+    cardBrand: req.body.cardBrand
   })
-  return success(res, order, 'Pedido realizado com sucesso!', 201)
+  return success(res, result.order,
+    result.uncertain
+      ? 'Pedido registrado. Ainda estamos confirmando o pagamento com o Mercado Pago.'
+      : 'Pedido criado!', 201)
 }))
 
 router.get('/', asyncHandler(async (req, res) =>
@@ -32,5 +38,8 @@ router.get('/', asyncHandler(async (req, res) =>
 
 router.get('/:id', asyncHandler(async (req, res) =>
   success(res, await service.getOrder(req.user.id, parseId(req.params.id, 'pedido')))))
+
+router.post('/:id/cancel', asyncHandler(async (req, res) =>
+  success(res, await service.cancelOrder(req.user.id, parseId(req.params.id, 'pedido')), 'Pedido cancelado.')))
 
 module.exports = router

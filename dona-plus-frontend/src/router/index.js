@@ -17,6 +17,7 @@ const routes = [
   { path: '/favoritos', name: 'favorites', component: () => import('../views/FavoritesView.vue'), meta: { requiresAuth: true } },
   { path: '/carrinho', name: 'cart', component: () => import('../views/CartView.vue'), meta: { requiresAuth: true } },
   { path: '/checkout', name: 'checkout', component: () => import('../views/CheckoutView.vue'), meta: { requiresAuth: true } },
+  { path: '/pedido/:id', name: 'payment', component: () => import('../views/PaymentView.vue'), meta: { requiresAuth: true } },
   { path: '/pedidos', name: 'orders', component: () => import('../views/OrdersView.vue'), meta: { requiresAuth: true } },
   { path: '/atendimento', name: 'support', component: () => import('../views/SupportView.vue') },
   { path: '/institucional/:page', name: 'institutional', component: () => import('../views/InstitutionalView.vue') },

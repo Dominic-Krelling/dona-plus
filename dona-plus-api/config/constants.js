@@ -60,9 +60,32 @@ module.exports = {
     }
   },
 
+  PAYMENT: {
+    // validade da cobrança (ISO 8601): Pix de 30 min a 30 dias; boleto de 1 a 30 dias
+    PIX_EXPIRATION: 'PT2H',
+    PIX_EXPIRATION_MS: 2 * 60 * 60 * 1000,
+    BOLETO_EXPIRATION: 'P3D',
+    BOLETO_EXPIRATION_MS: 3 * 24 * 60 * 60 * 1000,
+    // tolerância antes de a varredura cancelar sozinha um pedido vencido (o Mercado Pago avisa antes)
+    PIX_GRACE_MS: 30 * 60 * 1000,
+    BOLETO_GRACE_MS: 4 * 24 * 60 * 60 * 1000,
+    // cobrança que nunca chegou a ser criada no gateway é encerrada depois deste tempo
+    ORPHAN_AFTER_MS: 15 * 60 * 1000,
+    SWEEP_EVERY_MS: 10 * 60 * 1000,
+    RECONCILE_MIN_INTERVAL_MS: 5000
+  },
+
   ORDER: {
     PAYMENT_METHODS: ['pix', 'credit_card', 'boleto'],
-    STATUS: { CONFIRMED: 'confirmed' }
+    // pending_payment → paid | failed | canceled (expirou/cancelado) ; paid → refunded
+    // ('confirmed' = pedidos antigos de antes da integração: tratados como pagos)
+    STATUS: {
+      PENDING: 'pending_payment',
+      PAID: 'paid',
+      FAILED: 'failed',
+      CANCELED: 'canceled',
+      REFUNDED: 'refunded'
+    }
   },
 
   CATEGORIES: [

@@ -7,7 +7,8 @@
     "start": "node ./bin/www",
     "dev": "nodemon ./bin/www",
     "seed": "node scripts/seed.js",
-    "set-admin": "node scripts/setAdmin.js"
+    "set-admin": "node scripts/setAdmin.js",
+    "fake-mp": "node scripts/fakeMercadoPago.js"
   },
   "license": "ISC",
   "type": "commonjs",

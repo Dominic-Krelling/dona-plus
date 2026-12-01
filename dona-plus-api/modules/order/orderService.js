@@ -7,7 +7,13 @@ const { computeTotals } = require('../../utils/pricing')
 const { httpError } = require('../../utils/httpError')
 const { parsePagination } = require('../../utils/pagination')
 const shipping = require('../store/shippingService')
-const { STORE } = require('../../config/constants')
+const { STORE, ORDER, PAYMENT } = require('../../config/constants')
+const crypto = require('crypto')
+const User = require('../user/userModel')
+const mp = require('../../config/mercadopago')
+const payments = require('../payment/paymentService')
+const { toOrderDTO } = require('./orderDTO')
+const { normalizeCpf } = require('../../utils/cpf')
 const { normalizeCep } = require('../../utils/cep')
 
 async function isFirstPurchase(userId, options = {}) {
@@ -36,37 +42,16 @@ async function summary(userId, couponCode, cep) {
   }
 }
 
-function toOrderDTO(order, items) {
-  return {
-    id: order.id,
-    status: order.status,
-    subtotal: Number(order.subtotal),
-    discount: Number(order.discount),
-    shipping: Number(order.shipping),
-    total: Number(order.total),
-    couponCode: order.couponCode,
-    paymentMethod: order.paymentMethod,
-    installments: order.installments,
-    installmentValue: Math.round((Number(order.total) / order.installments) * 100) / 100,
-    address: order.address,
-    cep: order.cep,
-    shippingUf: order.shippingUf,
-    shippingRegion: order.shippingRegion,
-    createdAt: order.createdAt,
-    items: (items || []).map((i) => ({
-      id: i.id,
-      productId: i.productId,
-      name: i.productName,
-      image: i.productImage,
-      unitPrice: Number(i.unitPrice),
-      quantity: i.quantity
-    }))
-  }
-}
+// RF11 – finalizar compra, agora com pagamento real (Mercado Pago).
+// Passo 1 (transação): valida estoque, grava o pedido "aguardando pagamento", RESERVA o estoque e esvazia o carrinho.
+// Passo 2: cobra no Mercado Pago. Aprovado/pendente segue; recusado devolve estoque e carrinho e responde 402.
+async function createOrder(userId, input) {
+  const { paymentMethod, installments = 1, couponCode, cpf, cardToken, cardBrand, ...addressFields } = input
 
-// RF11 – finalizar compra. Tudo numa transação: ou o pedido inteiro entra
-// (itens, estoque, vendas, carrinho vazio) ou nada entra.
-async function createOrder(userId, { paymentMethod, installments = 1, couponCode, ...addressFields }) {
+  if (!mp.isEnabled()) {
+    throw httpError('O pagamento ainda não está configurado nesta loja.', 503)
+  }
+
   // frete e estado vêm do CEP no SERVIDOR (o cliente não escolhe o preço do frete)
   const quote = shipping.quote(addressFields.cep)
   const cepDigits = normalizeCep(addressFields.cep)
@@ -81,8 +66,13 @@ async function createOrder(userId, { paymentMethod, installments = 1, couponCode
   if (paymentMethod !== 'credit_card' && installments !== 1) {
     throw httpError('Parcelamento disponível apenas no cartão de crédito.', 400)
   }
+  if (paymentMethod === 'credit_card' && (!cardToken || !cardBrand)) {
+    throw httpError('Dados do cartão não recebidos. Preencha o cartão novamente.', 400)
+  }
 
-  return sequelize.transaction(async (t) => {
+  const user = await User.findByPk(userId)
+
+  const created = await sequelize.transaction(async (t) => {
     const cartRows = await CartItem.findAll({ where: { userId }, order: [['id', 'ASC']], transaction: t })
     if (cartRows.length === 0) throw httpError('Seu carrinho está vazio.', 400)
 
@@ -129,10 +119,15 @@ async function createOrder(userId, { paymentMethod, installments = 1, couponCode
       cep: cepDigits,
       shippingUf: quote.uf,
       shippingRegion: quote.region,
-      status: 'confirmed'
+      cpf: normalizeCpf(cpf),
+      status: ORDER.STATUS.PENDING,
+      idempotencyKey: crypto.randomUUID(),
+      paymentExpiresAt: paymentMethod === 'pix'
+        ? new Date(Date.now() + PAYMENT.PIX_EXPIRATION_MS)
+        : paymentMethod === 'boleto' ? new Date(Date.now() + PAYMENT.BOLETO_EXPIRATION_MS) : null
     }, { transaction: t })
 
-    const items = await OrderItem.bulkCreate(lines.map((l) => ({
+    await OrderItem.bulkCreate(lines.map((l) => ({
       orderId: order.id,
       productId: l.product.id,
       productName: l.product.name,
@@ -141,6 +136,7 @@ async function createOrder(userId, { paymentMethod, installments = 1, couponCode
       quantity: l.quantity
     })), { transaction: t })
 
+    // reserva: o estoque sai agora e volta se o pagamento falhar ou vencer
     for (const l of lines) {
       await l.product.update({
         stock: l.product.stock - l.quantity,
@@ -150,8 +146,25 @@ async function createOrder(userId, { paymentMethod, installments = 1, couponCode
 
     await cartService.clear(userId, { transaction: t })
 
-    return toOrderDTO(order, items)
+    return order
   })
+
+  const result = await payments.charge(created, user, {
+    cardToken,
+    cardBrand,
+    addr: {
+      street: addressFields.street,
+      number: addressFields.number,
+      neighborhood: addressFields.neighborhood,
+      city: addressFields.city
+    }
+  })
+
+  if (result.declined) throw httpError(result.declined, 402)
+  if (result.unavailable) throw httpError(result.unavailable, 503)
+
+  const dto = await getOrder(userId, created.id, { reconcile: false })
+  return { order: dto, uncertain: Boolean(result.uncertain) }
 }
 
 async function listOrders(userId, query) {
@@ -174,12 +187,31 @@ async function listOrders(userId, query) {
   }
 }
 
-async function getOrder(userId, orderId) {
+async function getOrder(userId, orderId, { reconcile = true } = {}) {
   // pedido de outro usuário = 404 (não confirma que o id existe)
-  const order = await Order.findOne({ where: { id: orderId, userId } })
+  let order = await Order.findOne({ where: { id: orderId, userId } })
   if (!order) throw httpError('Pedido não encontrado.', 404)
+
+  // a tela de pagamento consulta este endpoint: aproveitamos para conferir com o Mercado Pago
+  if (reconcile) order = await payments.reconcile(order)
+
   const items = await OrderItem.findAll({ where: { orderId: order.id } })
   return toOrderDTO(order, items)
 }
 
-module.exports = { summary, createOrder, listOrders, getOrder, STORE }
+// Cliente desiste de um Pix/boleto pendente: cancela no gateway e devolve o estoque.
+async function cancelOrder(userId, orderId) {
+  const order = await Order.findOne({ where: { id: orderId, userId } })
+  if (!order) throw httpError('Pedido não encontrado.', 404)
+  if (order.status !== ORDER.STATUS.PENDING) throw httpError('Este pedido não pode mais ser cancelado.', 409)
+
+  // se o gateway já recebeu o pagamento, o cancelamento falha e o status real prevalece
+  const fresh = await payments.reconcile(order, { force: true })
+  if (fresh.status !== ORDER.STATUS.PENDING) throw httpError('Este pedido já foi atualizado. Veja o status atual.', 409)
+
+  await payments.cancelRemote(fresh)
+  await payments.applyOutcome(order.id, 'canceled', { paymentStatusDetail: 'canceled_by_customer' })
+  return getOrder(userId, orderId, { reconcile: false })
+}
+
+module.exports = { summary, createOrder, cancelOrder, listOrders, getOrder, STORE }
