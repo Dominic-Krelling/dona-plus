@@ -92,6 +92,12 @@ module.exports = {
     { name: 'Vestidos', slug: 'vestidos', description: 'Beleza para todas as ocasiões.' },
     { name: 'Blusas', slug: 'blusas', description: 'Conforto e estilo no seu dia a dia.' },
     { name: 'Calças', slug: 'calcas', description: 'Modelagens que valorizam você.' },
-    { name: 'Acessórios', slug: 'acessorios', description: 'Detalhes que completam o look.' }
+    { name: 'Acessórios', slug: 'acessorios', description: 'Detalhes que completam o look.' },
+    { name: 'Conjuntos', slug: 'conjuntos', description: 'Peças que combinam entre si.' },
+    { name: 'Macacões', slug: 'macacoes', description: 'Macacões e macaquinhos.' },
+    { name: 'Saias', slug: 'saias', description: 'Do midi ao mini, para cada ocasião.' },
+    { name: 'Shorts e Bermudas', slug: 'shorts-bermudas', description: 'Frescor e conforto.' },
+    { name: 'Casacos e Jaquetas', slug: 'casacos-jaquetas', description: 'Blazers, jaquetas e casacos.' },
+    { name: 'Outros', slug: 'outros', description: 'Outras peças.' }
   ]
 }

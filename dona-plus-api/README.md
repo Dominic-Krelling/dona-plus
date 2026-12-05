@@ -89,3 +89,25 @@ ALTER TABLE orders
   ADD INDEX idx_orders_status (status);
 ```
 (Se faltarem `cep`, `shipping_uf`, `shipping_region`, adicione-as também.) Pedidos antigos com status `confirmed` são tratados como pagos.
+
+---
+
+## Importar a listagem de estoque da loja
+
+O arquivo `scripts/data/estoque.json` vem da listagem de estoque em PDF (código, nome, tamanho, estoque, custo e preço de venda).
+
+```
+npm run import-estoque                 # publica só o que tem estoque > 0
+npm run import-estoque -- --todos      # publica todos (sem estoque aparece "Esgotado")
+npm run import-estoque -- --sem-demo   # oculta os produtos de demonstração
+npm run import-estoque -- --simular    # só mostra o resumo
+```
+- Cada item é identificado pelo código (`sku`), então pode rodar de novo: em produtos existentes só **estoque e preço** são atualizados.
+- Estoque negativo no sistema da loja vira 0. O custo não é gravado.
+- Categorias são deduzidas pelo nome (Vestidos, Blusas, Calças, Conjuntos, Macacões, Saias, Shorts e Bermudas, Casacos e Jaquetas, Acessórios).
+- Produtos entram sem foto (aparece a inicial colorida). Envie as fotos pelo painel `/admin/produtos`.
+- Antes da primeira importação, rode no banco:
+```sql
+USE donaplus_db;
+ALTER TABLE products ADD COLUMN IF NOT EXISTS sku VARCHAR(30) NULL, ADD UNIQUE INDEX IF NOT EXISTS sku (sku);
+```

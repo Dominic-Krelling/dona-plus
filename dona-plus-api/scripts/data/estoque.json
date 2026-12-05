@@ -1,0 +1,8146 @@
+[
+ {
+  "code": "20990",
+  "name": "BERM FEM MEIA COXA CINTURA ALTA LINHO",
+  "size": "",
+  "stock": 0,
+  "cost": 94.9,
+  "price": 179.9
+ },
+ {
+  "code": "340",
+  "name": "BERMUDA CICLISTA MONICA",
+  "size": "44/50",
+  "stock": -2,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "222",
+  "name": "BERMUDA CLASSICA EM LINHO",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 127.99,
+  "price": 255.4
+ },
+ {
+  "code": "344",
+  "name": "BERMUDA F CICLISTA JEANA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "355",
+  "name": "BERMUDA FEM LIGHT CINTURA ALTA",
+  "size": "36/48",
+  "stock": 0,
+  "cost": 95.0,
+  "price": 189.9
+ },
+ {
+  "code": "298",
+  "name": "BERMUDA FEM MEIA COXA ALFAIATARIA CINTURA",
+  "size": "",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "293",
+  "name": "BERMUDA FEM MEIA COXA ALL SIZE SEMI HOT",
+  "size": "",
+  "stock": -1,
+  "cost": 100.0,
+  "price": 199.9
+ },
+ {
+  "code": "297",
+  "name": "BERMUDA FEM MEIA COXA ALL SIZE SEMI HOT",
+  "size": "",
+  "stock": -1,
+  "cost": 100.0,
+  "price": 199.9
+ },
+ {
+  "code": "299",
+  "name": "BERMUDA FEM MEIA COXA CINTURA ALTA JEANS",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "354",
+  "name": "BERMUDA FEM MEIA COXA CINTURA ALTA LINHO",
+  "size": "36/46",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "124",
+  "name": "BERMUDA INVERNO B.U",
+  "size": "42/44",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 120.0
+ },
+ {
+  "code": "336",
+  "name": "BERMUDA LINHO MEIA COXA ZAIA",
+  "size": "36/50",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "4480816",
+  "name": "BERMUDA LISAMOUR",
+  "size": "",
+  "stock": -1,
+  "cost": 14.9,
+  "price": 34.9
+ },
+ {
+  "code": "105465",
+  "name": "BERMUDA LISTRAS",
+  "size": "",
+  "stock": 0,
+  "cost": 96.9,
+  "price": 229.9
+ },
+ {
+  "code": "334",
+  "name": "BERMUDA MEIA COXA JENS CAMILE",
+  "size": "36/50",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "338",
+  "name": "BERMUDA MEIA COXA JENS ZANA",
+  "size": "44/50",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "333",
+  "name": "BERMUDA MEIA COXA JOGGER MAISA",
+  "size": "42/50",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "20989",
+  "name": "BERMUDA MEIA COXA LINHO",
+  "size": "",
+  "stock": -2,
+  "cost": 95.0,
+  "price": 189.9
+ },
+ {
+  "code": "339",
+  "name": "BERMUDA MEIA COXA TERMICA SASHA",
+  "size": "44/50",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 179.9
+ },
+ {
+  "code": "105605",
+  "name": "BERMUDA OFF WHITE",
+  "size": "",
+  "stock": 0,
+  "cost": 126.0,
+  "price": 259.9
+ },
+ {
+  "code": "687",
+  "name": "BERMUDA PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 124.9,
+  "price": 249.9
+ },
+ {
+  "code": "42654",
+  "name": "BERMUDA SARJA",
+  "size": "",
+  "stock": -1,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "70012",
+  "name": "BERMUDA VISCOLYCRA",
+  "size": "",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 59.9
+ },
+ {
+  "code": "69077",
+  "name": "BIKER KALI",
+  "size": "",
+  "stock": -1,
+  "cost": 149.9,
+  "price": 299.9
+ },
+ {
+  "code": "127",
+  "name": "BLAZER ALFAIATARIA",
+  "size": "M/G2",
+  "stock": -1,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "6419",
+  "name": "BLAZER BOUCLE",
+  "size": "",
+  "stock": 0,
+  "cost": 49.9,
+  "price": 119.9
+ },
+ {
+  "code": "73359",
+  "name": "BLAZER CIRRE TEXTU",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 72.84,
+  "price": 179.9
+ },
+ {
+  "code": "132",
+  "name": "BLAZER COMPACT MONTARIA",
+  "size": "M",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 155.9
+ },
+ {
+  "code": "41801",
+  "name": "BLAZER JANAINA TANARA",
+  "size": "",
+  "stock": -1,
+  "cost": 139.9,
+  "price": 279.9
+ },
+ {
+  "code": "4086",
+  "name": "BLAZER LINHO NOEMI",
+  "size": "",
+  "stock": -2,
+  "cost": 139.9,
+  "price": 279.9
+ },
+ {
+  "code": "69099",
+  "name": "BLAZER OVER",
+  "size": "",
+  "stock": 0,
+  "cost": 189.9,
+  "price": 379.9
+ },
+ {
+  "code": "37656",
+  "name": "BLÇUSA CROPPED LINHO",
+  "size": "",
+  "stock": 0,
+  "cost": 49.89,
+  "price": 129.9
+ },
+ {
+  "code": "103",
+  "name": "BLUSA 1",
+  "size": "",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "4480822",
+  "name": "BLUSA 4G",
+  "size": "",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "290",
+  "name": "BLUSA AMPLA KELLEN",
+  "size": "",
+  "stock": -2,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "289",
+  "name": "BLUSA ASSIMETRICA KELLEN",
+  "size": "",
+  "stock": 0,
+  "cost": 55.0,
+  "price": 109.9
+ },
+ {
+  "code": "104797",
+  "name": "BLUSA AZALEIA",
+  "size": "",
+  "stock": 0,
+  "cost": 38.7,
+  "price": 89.9
+ },
+ {
+  "code": "152",
+  "name": "BLUSA AZUL",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "91",
+  "name": "BLUSA BASICA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 15.0,
+  "price": 29.9
+ },
+ {
+  "code": "151",
+  "name": "BLUSA BASICA",
+  "size": "P/G3",
+  "stock": 0,
+  "cost": 15.0,
+  "price": 29.9
+ },
+ {
+  "code": "201974",
+  "name": "BLUSA BASICA BONJOUR",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 55.0,
+  "price": 109.9
+ },
+ {
+  "code": "69159",
+  "name": "BLUSA BÁSICA LISTRAS",
+  "size": "",
+  "stock": 0,
+  "cost": 15.0,
+  "price": 44.9
+ },
+ {
+  "code": "105660",
+  "name": "BLUSA BOHO",
+  "size": "",
+  "stock": 0,
+  "cost": 74.59,
+  "price": 179.9
+ },
+ {
+  "code": "105556",
+  "name": "BLUSA CAFÉ ORGANIC",
+  "size": "",
+  "stock": -1,
+  "cost": 65.86,
+  "price": 149.9
+ },
+ {
+  "code": "109",
+  "name": "BLUSA CANELADA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "42404",
+  "name": "BLUSA CANELADA PELUCIADA",
+  "size": "",
+  "stock": -4,
+  "cost": 90.1,
+  "price": 119.9
+ },
+ {
+  "code": "105384",
+  "name": "BLUSA CETIM BOHO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 189.9
+ },
+ {
+  "code": "427",
+  "name": "BLUSA COTTON CANELADA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "73324",
+  "name": "BLUSA COTTON CANELADO",
+  "size": "P/GG",
+  "stock": -2,
+  "cost": 31.28,
+  "price": 64.9
+ },
+ {
+  "code": "403",
+  "name": "BLUSA CREPE FAVO SUBLIMADO PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "241",
+  "name": "BLUSA CREPE FOUR WAY",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "142",
+  "name": "BLUSA CREPE KAMANTINI",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "69142109",
+  "name": "BLUSA CROPPED",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 84.9
+ },
+ {
+  "code": "324",
+  "name": "BLUSA CROPPED TP VISCOLINHO",
+  "size": "P/G",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 94.9
+ },
+ {
+  "code": "325",
+  "name": "BLUSA CROPPED TP VISCOSE ESTAMPADA",
+  "size": "P/G",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "129",
+  "name": "BLUSA DE LÃ COM PELINHOS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "69165",
+  "name": "BLUSA DE RENDA",
+  "size": "",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 179.9
+ },
+ {
+  "code": "42669",
+  "name": "BLUSA DEC V C/ MANGA",
+  "size": "",
+  "stock": 1,
+  "cost": 25.0,
+  "price": 59.9
+ },
+ {
+  "code": "105610",
+  "name": "BLUSA DEC V LISAMOUR",
+  "size": "",
+  "stock": -1,
+  "cost": 67.8,
+  "price": 159.9
+ },
+ {
+  "code": "42657",
+  "name": "BLUSA DEC. CANOA VISCOLYCRA",
+  "size": "",
+  "stock": 1,
+  "cost": 27.0,
+  "price": 69.9
+ },
+ {
+  "code": "103956",
+  "name": "BLUSA DEC. V DOCE TRAMA",
+  "size": "",
+  "stock": 0,
+  "cost": 38.7,
+  "price": 89.9
+ },
+ {
+  "code": "105",
+  "name": "BLUSA DECOTE V TRANSPASSADA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "251",
+  "name": "BLUSA EM CETIM LISAMOR",
+  "size": "PP/GG",
+  "stock": 0,
+  "cost": 79.9,
+  "price": 154.9
+ },
+ {
+  "code": "145",
+  "name": "BLUSA EM VISCOLYCRA",
+  "size": "M",
+  "stock": 0,
+  "cost": 17.5,
+  "price": 35.0
+ },
+ {
+  "code": "38603",
+  "name": "BLUSA EM VISCOSE",
+  "size": "",
+  "stock": 0,
+  "cost": 36.35,
+  "price": 74.9
+ },
+ {
+  "code": "9759",
+  "name": "BLUSA EM VISCOSE INGRID",
+  "size": "",
+  "stock": 0,
+  "cost": 79.9,
+  "price": 169.9
+ },
+ {
+  "code": "37614",
+  "name": "BLUSA EM VISCOSE TRICO",
+  "size": "",
+  "stock": -3,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "73",
+  "name": "BLUSA FEM ML RIB DE PUNHO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.99
+ },
+ {
+  "code": "68",
+  "name": "BLUSA FEM ML RIB DEC REDONDO",
+  "size": "P-GG",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 57.97
+ },
+ {
+  "code": "66",
+  "name": "BLUSA FEM ML RIBANA DECOTE V",
+  "size": "P-GG",
+  "stock": -2,
+  "cost": 30.0,
+  "price": 59.95
+ },
+ {
+  "code": "252",
+  "name": "BLUSA FENDI BOTANICO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "41804",
+  "name": "BLUSA FIO",
+  "size": "",
+  "stock": -1,
+  "cost": 69.9,
+  "price": 139.9
+ },
+ {
+  "code": "41806",
+  "name": "BLUSA FIO FANG",
+  "size": "",
+  "stock": 0,
+  "cost": 44.0,
+  "price": 89.9
+ },
+ {
+  "code": "4803",
+  "name": "BLUSA FIO LONGA",
+  "size": "",
+  "stock": -2,
+  "cost": 59.9,
+  "price": 119.9
+ },
+ {
+  "code": "202025",
+  "name": "BLUSA FIO TRICOT LISAMOUR",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "105399",
+  "name": "BLUSA GIZ",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 55.9,
+  "price": 109.9
+ },
+ {
+  "code": "202133",
+  "name": "BLUSA GIZ LISAMOUR",
+  "size": "",
+  "stock": 0,
+  "cost": 64.89,
+  "price": 144.8
+ },
+ {
+  "code": "4480823",
+  "name": "BLUSA GOLA",
+  "size": "",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 139.9
+ },
+ {
+  "code": "69195",
+  "name": "BLUSA GOLA BOBA",
+  "size": "",
+  "stock": 0,
+  "cost": 129.9,
+  "price": 259.9
+ },
+ {
+  "code": "42610",
+  "name": "BLUSA GOLA BOBA VISCOLYCRA",
+  "size": "",
+  "stock": -2,
+  "cost": 33.0,
+  "price": 89.9
+ },
+ {
+  "code": "495",
+  "name": "BLUSA GOLA REDONDA",
+  "size": "M/GG",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "69142245",
+  "name": "BLUSA GOPA BOBA",
+  "size": "",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 79.9
+ },
+ {
+  "code": "69197",
+  "name": "BLUSA JANAINA",
+  "size": "",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 199.9
+ },
+ {
+  "code": "71007",
+  "name": "BLUSA LESE PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 25.0,
+  "price": 69.9
+ },
+ {
+  "code": "58",
+  "name": "BLUSA LINHO LISTRADO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "69142108",
+  "name": "BLUSA LISTRAS",
+  "size": "",
+  "stock": 0,
+  "cost": 25.0,
+  "price": 74.9
+ },
+ {
+  "code": "150",
+  "name": "BLUSA LISTRAS VISCOLYCRA",
+  "size": "UNICO",
+  "stock": -1,
+  "cost": 20.0,
+  "price": 39.9
+ },
+ {
+  "code": "85621",
+  "name": "BLUSA LONGA CANELADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 73.35,
+  "price": 146.9
+ },
+ {
+  "code": "69111",
+  "name": "BLUSA LUIZA",
+  "size": "",
+  "stock": 0,
+  "cost": 85.9,
+  "price": 179.9
+ },
+ {
+  "code": "105204",
+  "name": "BLUSA LYCRA",
+  "size": "",
+  "stock": 0,
+  "cost": 34.83,
+  "price": 0.0
+ },
+ {
+  "code": "421",
+  "name": "BLUSA M MALHA CEREJA ROSA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "202076",
+  "name": "BLUSA M MORCEGO LISAMOUR",
+  "size": "",
+  "stock": 0,
+  "cost": 53.25,
+  "price": 119.9
+ },
+ {
+  "code": "398",
+  "name": "BLUSA MALHA ESTAMPA GOLD",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "406",
+  "name": "BLUSA MALHA ONÇA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 28.0,
+  "price": 53.9
+ },
+ {
+  "code": "146",
+  "name": "BLUSA MALHA PARIS SCHINE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "73350",
+  "name": "BLUSA MALHA SKIN",
+  "size": "P/G",
+  "stock": 0,
+  "cost": 36.93,
+  "price": 74.9
+ },
+ {
+  "code": "37609",
+  "name": "BLUSA MANGA ELASTICO 3/4",
+  "size": "",
+  "stock": -1,
+  "cost": 55.0,
+  "price": 109.9
+ },
+ {
+  "code": "69142248",
+  "name": "BLUSA MANGA MORCEGO",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 99.9
+ },
+ {
+  "code": "161",
+  "name": "BLUSA MAY",
+  "size": "PLUS",
+  "stock": -3,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "426",
+  "name": "BLUSA MEIA MALHA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 37.5,
+  "price": 64.9
+ },
+ {
+  "code": "434",
+  "name": "BLUSA MEIA MALHA CEREJA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 33.45,
+  "price": 66.9
+ },
+ {
+  "code": "4480814",
+  "name": "BLUSA MEIA MALHA CEREJA ROSA",
+  "size": "",
+  "stock": 0,
+  "cost": 19.9,
+  "price": 39.9
+ },
+ {
+  "code": "425",
+  "name": "BLUSA MEIA MALHA CEREJA ROSA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 29.0,
+  "price": 54.9
+ },
+ {
+  "code": "435",
+  "name": "BLUSA MEIA MALHA CEREJA ROSA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 37.5,
+  "price": 74.9
+ },
+ {
+  "code": "70",
+  "name": "BLUSA ML RIB BOTOES PUNHO",
+  "size": "P-GG",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 72.9
+ },
+ {
+  "code": "75",
+  "name": "BLUSA ML RIB DECOTE V",
+  "size": "G2",
+  "stock": 0,
+  "cost": 36.0,
+  "price": 70.9
+ },
+ {
+  "code": "42663",
+  "name": "BLUSA MODAL LISTRAS POLO",
+  "size": "",
+  "stock": 2,
+  "cost": 45.0,
+  "price": 119.9
+ },
+ {
+  "code": "481",
+  "name": "BLUSA MODAL PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "1975",
+  "name": "BLUSA MODAL PLUS CROPPED",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "483",
+  "name": "BLUSA MODAL SLIM",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "149",
+  "name": "BLUSA MORCEGO VISCOSE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "144",
+  "name": "BLUSA MULA MANCA CREPE",
+  "size": "M/G2",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "69142247",
+  "name": "BLUSA MULA MANCA TECIDO",
+  "size": "",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 59.9
+ },
+ {
+  "code": "176",
+  "name": "BLUSA NATURAL LISAMOR",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 129.9
+ },
+ {
+  "code": "179",
+  "name": "BLUSA NATURAL LISAMOR",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 169.9
+ },
+ {
+  "code": "42611",
+  "name": "BLUSA NÓ FRENTE",
+  "size": "",
+  "stock": 0,
+  "cost": 33.0,
+  "price": 89.9
+ },
+ {
+  "code": "69178",
+  "name": "BLUSA NULA MANGA",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 84.9
+ },
+ {
+  "code": "42671",
+  "name": "BLUSA OMBRO A OMBRO",
+  "size": "",
+  "stock": 2,
+  "cost": 49.9,
+  "price": 99.9
+ },
+ {
+  "code": "141",
+  "name": "BLUSA PAETE ESTAMPADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "71",
+  "name": "BLUSA PLUS CANELADA",
+  "size": "G2",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 75.9
+ },
+ {
+  "code": "120",
+  "name": "BLUSA PLUS COM BOTÕES NO DECOTE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "306",
+  "name": "BLUSA PLUS DECOTE V CANELADA",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "76",
+  "name": "BLUSA PLUS RIB DEC REDONDO",
+  "size": "G1",
+  "stock": -1,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "419",
+  "name": "BLUSA PLUS VISCOLYCRA DET BOTÃO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "69142302",
+  "name": "BLUSA POLO RIBANA",
+  "size": "",
+  "stock": 3,
+  "cost": 28.0,
+  "price": 59.9
+ },
+ {
+  "code": "139",
+  "name": "BLUSA PONTAS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 35.0
+ },
+ {
+  "code": "140",
+  "name": "BLUSA PONTAS 39,90",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 39.9
+ },
+ {
+  "code": "69142107",
+  "name": "BLUSA PONTAS VISCO",
+  "size": "",
+  "stock": -2,
+  "cost": 25.0,
+  "price": 79.9
+ },
+ {
+  "code": "42609",
+  "name": "BLUSA PONTAS VISCOLYCRA",
+  "size": "",
+  "stock": -17,
+  "cost": 29.0,
+  "price": 79.9
+ },
+ {
+  "code": "105255",
+  "name": "BLUSA PRETO BOHEME",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "304",
+  "name": "BLUSA PROMOÇÃO 20,00",
+  "size": "",
+  "stock": 0,
+  "cost": 10.0,
+  "price": 20.0
+ },
+ {
+  "code": "1331",
+  "name": "BLUSA PS ML FEM RIB BOTÕES PUNHO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 70.5,
+  "price": 89.9
+ },
+ {
+  "code": "1508",
+  "name": "BLUSA PS ML RIBANA DEC V",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 53.99,
+  "price": 69.9
+ },
+ {
+  "code": "42620",
+  "name": "BLUSA RENDA",
+  "size": "",
+  "stock": -2,
+  "cost": 50.0,
+  "price": 129.9
+ },
+ {
+  "code": "491",
+  "name": "BLUSA RENDA NO BRAÇO",
+  "size": "M/GG",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "72",
+  "name": "BLUSA RIB DEC REDONDO",
+  "size": "G1-G3",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "74",
+  "name": "BLUSA RIB ML GOLA ALTA",
+  "size": "M",
+  "stock": -1,
+  "cost": 30.0,
+  "price": 59.95
+ },
+ {
+  "code": "173",
+  "name": "BLUSA RIBANA CANELADA DOCE PLUS TRAMA",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "105478",
+  "name": "BLUSA RIBANA DOCE TRAMA",
+  "size": "",
+  "stock": 0,
+  "cost": 44.52,
+  "price": 89.9
+ },
+ {
+  "code": "42633",
+  "name": "BLUSA RIBANA FLANELADA",
+  "size": "",
+  "stock": -20,
+  "cost": 25.0,
+  "price": 59.9
+ },
+ {
+  "code": "104768",
+  "name": "BLUSA RIBANA GOLA ALTA MC",
+  "size": "",
+  "stock": 0,
+  "cost": 41.61,
+  "price": 89.9
+ },
+ {
+  "code": "19199",
+  "name": "BLUSA RIBANA MANGA PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 25.0,
+  "price": 74.9
+ },
+ {
+  "code": "42695",
+  "name": "BLUSA ROSANA ML",
+  "size": "",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 89.9
+ },
+ {
+  "code": "143",
+  "name": "BLUSA SALINA TWIL LISO",
+  "size": "P/G3",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 124.9
+ },
+ {
+  "code": "393",
+  "name": "BLUSA SALINA TWIL LISO",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 124.9
+ },
+ {
+  "code": "42672",
+  "name": "BLUSA TECIDO C/ MANGA",
+  "size": "",
+  "stock": 0,
+  "cost": 42.0,
+  "price": 89.9
+ },
+ {
+  "code": "42673",
+  "name": "BLUSA TECIDO/VISCO MC",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 69.9
+ },
+ {
+  "code": "6482",
+  "name": "BLUSA TERMICA CONFORT",
+  "size": "",
+  "stock": -1,
+  "cost": 35.6,
+  "price": 79.9
+ },
+ {
+  "code": "6102",
+  "name": "BLUSA TERMICA PLUS",
+  "size": "",
+  "stock": -2,
+  "cost": 42.42,
+  "price": 89.9
+ },
+ {
+  "code": "1835",
+  "name": "BLUSA TERMICA PLUS SIZE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 55.5,
+  "price": 79.9
+ },
+ {
+  "code": "1636",
+  "name": "BLUSA TERMICA SLIM",
+  "size": "P/GG",
+  "stock": -7,
+  "cost": 46.5,
+  "price": 59.9
+ },
+ {
+  "code": "61",
+  "name": "BLUSA TOMARA QUE CAIA COMPACT MONTARIA",
+  "size": "P-GG",
+  "stock": 0,
+  "cost": 33.0,
+  "price": 65.9
+ },
+ {
+  "code": "423",
+  "name": "BLUSA TP RESORT COM ELASTANO E VIC CEREJA ROSA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "402",
+  "name": "BLUSA TP RESORT VISCOSE CREPE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "147",
+  "name": "BLUSA TP RESORT VISCOSE E CREPE",
+  "size": "M",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "319",
+  "name": "BLUSA TP VISCOSE ESTAMPADA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 98.0
+ },
+ {
+  "code": "314",
+  "name": "BLUSA TP VISCOSE LINHO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "68298",
+  "name": "BLUSA TRICO CAPUZ",
+  "size": "",
+  "stock": -1,
+  "cost": 89.9,
+  "price": 179.9
+ },
+ {
+  "code": "42670",
+  "name": "BLUSA TULE",
+  "size": "",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 49.9
+ },
+ {
+  "code": "68942",
+  "name": "BLUSA TULE",
+  "size": "",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 199.9
+ },
+ {
+  "code": "1423",
+  "name": "BLUSA TULE 2 PEÇAS",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "71014",
+  "name": "BLUSA TULE COM TOP",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 79.9
+ },
+ {
+  "code": "42622",
+  "name": "BLUSA TULE ML C/ TOP",
+  "size": "",
+  "stock": -3,
+  "cost": 40.0,
+  "price": 109.9
+ },
+ {
+  "code": "105177",
+  "name": "BLUSA VERDE SALVIA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "105496",
+  "name": "BLUSA VERDE/GIZ LENÇO",
+  "size": "",
+  "stock": -2,
+  "cost": 139.9,
+  "price": 279.9
+ },
+ {
+  "code": "422",
+  "name": "BLUSA VIC CREPE E TP RES CEREJA ROSA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "157",
+  "name": "BLUSA VICOSE",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 29.9,
+  "price": 59.9
+ },
+ {
+  "code": "73328",
+  "name": "BLUSA VISC CREPE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 61.55,
+  "price": 94.9
+ },
+ {
+  "code": "73347",
+  "name": "BLUSA VISC CREPE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 43.08,
+  "price": 89.9
+ },
+ {
+  "code": "85613",
+  "name": "BLUSA VISC CREPE",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 44.62,
+  "price": 89.9
+ },
+ {
+  "code": "12060",
+  "name": "BLUSA VISC LIGHT",
+  "size": "P/GG",
+  "stock": -2,
+  "cost": 33.85,
+  "price": 69.9
+ },
+ {
+  "code": "69142124",
+  "name": "BLUSA VISCO BICOLOR",
+  "size": "",
+  "stock": -1,
+  "cost": 30.0,
+  "price": 89.9
+ },
+ {
+  "code": "4480811",
+  "name": "BLUSA VISCO CEREJA ROSA",
+  "size": "",
+  "stock": -1,
+  "cost": 20.0,
+  "price": 39.9
+ },
+ {
+  "code": "4480812",
+  "name": "BLUSA VISCO CEREJA ROSA",
+  "size": "",
+  "stock": 0,
+  "cost": 29.9,
+  "price": 59.9
+ },
+ {
+  "code": "42655",
+  "name": "BLUSA VISCO DEC CANOA",
+  "size": "",
+  "stock": 0,
+  "cost": 18.0,
+  "price": 49.9
+ },
+ {
+  "code": "4480815",
+  "name": "BLUSA VISCO TRABALHADA",
+  "size": "",
+  "stock": 0,
+  "cost": 19.9,
+  "price": 39.9
+ },
+ {
+  "code": "38690",
+  "name": "BLUSA VISCOLINHO",
+  "size": "",
+  "stock": -2,
+  "cost": 47.87,
+  "price": 129.9
+ },
+ {
+  "code": "160",
+  "name": "BLUSA VISCOLYCRA COM CREPE PLUS",
+  "size": "",
+  "stock": -1,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "156",
+  "name": "BLUSA VISCOLYCRA LISTRAS",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 23.0,
+  "price": 44.9
+ },
+ {
+  "code": "42659",
+  "name": "BLUSA VISCOLYCRA LISTRAS PONTAS",
+  "size": "",
+  "stock": 1,
+  "cost": 29.0,
+  "price": 69.9
+ },
+ {
+  "code": "70010",
+  "name": "BLUSA VISCOLYCRA PLUS",
+  "size": "",
+  "stock": -2,
+  "cost": 25.0,
+  "price": 74.9
+ },
+ {
+  "code": "42634",
+  "name": "BLUSA VISCOLYCRA PONTA RENDA",
+  "size": "",
+  "stock": 2,
+  "cost": 35.0,
+  "price": 99.9
+ },
+ {
+  "code": "69142293",
+  "name": "BLUSA VISCOLYCRA/BRILHO",
+  "size": "",
+  "stock": 1,
+  "cost": 45.0,
+  "price": 119.9
+ },
+ {
+  "code": "38594",
+  "name": "BLUSA VISCOSE",
+  "size": "",
+  "stock": -2,
+  "cost": 77.95,
+  "price": 154.9
+ },
+ {
+  "code": "73368",
+  "name": "BLUSA VISCOSE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 57.45,
+  "price": 114.9
+ },
+ {
+  "code": "488",
+  "name": "BLUSA VISCOSE BOTOES PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "307",
+  "name": "BLUSA VISCOSE CREPE",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 29.9,
+  "price": 54.9
+ },
+ {
+  "code": "1871",
+  "name": "BLUSA VISCOSE CREPE",
+  "size": "G",
+  "stock": -1,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "73349",
+  "name": "BLUSA VISCOSE CREPE",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 31.28,
+  "price": 64.9
+ },
+ {
+  "code": "308",
+  "name": "BLUSA VISCOSE CREPE PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 32.5,
+  "price": 64.9
+ },
+ {
+  "code": "38596",
+  "name": "BLUSA VISCOSE DIGITAL",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 90.0,
+  "price": 155.9
+ },
+ {
+  "code": "73390",
+  "name": "BLUSA VISCOSE ESTAMPADA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 61.55,
+  "price": 124.9
+ },
+ {
+  "code": "85617",
+  "name": "BLUSA VISCOSE ESTAMPADA",
+  "size": "",
+  "stock": -1,
+  "cost": 77.45,
+  "price": 154.9
+ },
+ {
+  "code": "148",
+  "name": "BLUSA VISCOSE LUX LISO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 125.9
+ },
+ {
+  "code": "312",
+  "name": "BLUSA VISCOSE TRABALHADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "317",
+  "name": "BLUSA VISCOSE TRABALHADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 42.5,
+  "price": 84.9
+ },
+ {
+  "code": "85608",
+  "name": "BLUSA VISCOSE TWILL",
+  "size": "",
+  "stock": -2,
+  "cost": 73.35,
+  "price": 146.9
+ },
+ {
+  "code": "38586",
+  "name": "BLUSA VISCOSE VOHER",
+  "size": "",
+  "stock": -3,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "38587",
+  "name": "BLUSA VISCOSE VOHER",
+  "size": "",
+  "stock": -1,
+  "cost": 62.35,
+  "price": 124.9
+ },
+ {
+  "code": "37625",
+  "name": "BLUSA VOHER",
+  "size": "",
+  "stock": -11,
+  "cost": 72.5,
+  "price": 144.9
+ },
+ {
+  "code": "10093",
+  "name": "BLUSÃO MICKEY",
+  "size": "",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 199.9
+ },
+ {
+  "code": "37618",
+  "name": "BLUSAO VISCO TRICO",
+  "size": "",
+  "stock": -2,
+  "cost": 59.9,
+  "price": 119.9
+ },
+ {
+  "code": "38602",
+  "name": "BLUSAO VISCOSE",
+  "size": "",
+  "stock": -3,
+  "cost": 46.23,
+  "price": 94.9
+ },
+ {
+  "code": "302",
+  "name": "BODY MULA MANCA",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "71006",
+  "name": "BODY NULA MANGA",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 79.9
+ },
+ {
+  "code": "154",
+  "name": "BODY TULE",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "94",
+  "name": "BOLSA SATCHEL GRANDE CROCO COM ALCAS DET",
+  "size": "",
+  "stock": 0,
+  "cost": 250.0,
+  "price": 428.9
+ },
+ {
+  "code": "98",
+  "name": "BOLSA 39,90",
+  "size": "",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 39.9
+ },
+ {
+  "code": "230",
+  "name": "BOLSA BAGUETE MONOCOLOR COM METAL RESINA",
+  "size": "",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.0
+ },
+ {
+  "code": "96",
+  "name": "BOLSA BEIGE",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.0
+ },
+ {
+  "code": "101",
+  "name": "BOLSA BORBOLETA AZUL",
+  "size": "",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 168.0
+ },
+ {
+  "code": "97",
+  "name": "BOLSA FESTA",
+  "size": "",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "46118",
+  "name": "BOLSA GRANDE BOHO G ALÇA GRANDE ROELTE",
+  "size": "",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.0
+ },
+ {
+  "code": "480624",
+  "name": "BOLSA GRANDE BOLSOS",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "367",
+  "name": "BOLSA GRANDE BORBOLETA AZUL",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 229.9
+ },
+ {
+  "code": "227",
+  "name": "BOLSA KELLEN",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "480628",
+  "name": "BOLSA MEDIA BOLSOS",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 129.9
+ },
+ {
+  "code": "369",
+  "name": "BOLSA MEDIA BORBOLETA AZUL UNICO",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "480625",
+  "name": "BOLSA MEDIA SOCIAL",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "99",
+  "name": "BOLSA MONOCROMATICA",
+  "size": "",
+  "stock": 0,
+  "cost": 95.0,
+  "price": 189.9
+ },
+ {
+  "code": "370",
+  "name": "BOLSA PEQ BORBOLETA AZUL",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 175.0
+ },
+ {
+  "code": "480626",
+  "name": "BOLSA PEQUENA METALASSE",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "233",
+  "name": "BOLSA SATCHEL GRANDE COM ALCAS ROLETE",
+  "size": "",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.0
+ },
+ {
+  "code": "95",
+  "name": "BOLSA SATCHEL GRANDE COM CHAVEIRO PERSONALIZADO",
+  "size": "",
+  "stock": 0,
+  "cost": 250.0,
+  "price": 436.0
+ },
+ {
+  "code": "102",
+  "name": "BOLSA SATCHEL GRANDE COM ZIPER FRONTAL",
+  "size": "",
+  "stock": 0,
+  "cost": 180.0,
+  "price": 359.0
+ },
+ {
+  "code": "232",
+  "name": "BOLSA SATCHEL GRANDE COM ZIPER FRONTAL",
+  "size": "",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.0
+ },
+ {
+  "code": "46172",
+  "name": "BOLSA SATCHEL GRANDE EM GRANDE METALASSE",
+  "size": "",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.0
+ },
+ {
+  "code": "226",
+  "name": "BOLSA SATCHEL GRANDE TRESSE COM LOGO",
+  "size": "",
+  "stock": 0,
+  "cost": 230.0,
+  "price": 459.0
+ },
+ {
+  "code": "240",
+  "name": "BOLSA TRANSVERSAL ESTRUTURADA BASICA",
+  "size": "",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.0
+ },
+ {
+  "code": "228",
+  "name": "BOLSA TRANSVERSAL GRADE COM ALÇA DETALHE",
+  "size": "",
+  "stock": 0,
+  "cost": 190.0,
+  "price": 379.0
+ },
+ {
+  "code": "46133",
+  "name": "BOLSA TRANSVERSAL GRANDEGRANDE",
+  "size": "",
+  "stock": 0,
+  "cost": 185.0,
+  "price": 369.0
+ },
+ {
+  "code": "234",
+  "name": "BOLSA TRANSVERSAL GRANDE COM COMPARTIMENTO",
+  "size": "",
+  "stock": 0,
+  "cost": 190.0,
+  "price": 379.0
+ },
+ {
+  "code": "229",
+  "name": "BOLSA TRANSVERSAL MEDIA PALHA COM METAIS",
+  "size": "",
+  "stock": 0,
+  "cost": 190.0,
+  "price": 379.0
+ },
+ {
+  "code": "231",
+  "name": "BOLSA TRANSVERSAL MEDIA TRESSE COM LOGO",
+  "size": "",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.0
+ },
+ {
+  "code": "100",
+  "name": "BOLSA V&V FINDER",
+  "size": "",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 199.5
+ },
+ {
+  "code": "368",
+  "name": "BOLSA V&V FINDER MEDIA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "371",
+  "name": "BOLSA V&V FINDER MEDIA",
+  "size": "UNICA",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "45895",
+  "name": "BOLSA WJ",
+  "size": "",
+  "stock": 0,
+  "cost": 189.9,
+  "price": 379.0
+ },
+ {
+  "code": "69189",
+  "name": "BOMBER PELE",
+  "size": "",
+  "stock": -1,
+  "cost": 189.9,
+  "price": 379.9
+ },
+ {
+  "code": "69191",
+  "name": "BOMBER RAFA",
+  "size": "",
+  "stock": 0,
+  "cost": 139.9,
+  "price": 279.9
+ },
+ {
+  "code": "9732",
+  "name": "BOOT CUT LARA",
+  "size": "",
+  "stock": 0,
+  "cost": 159.9,
+  "price": 319.9
+ },
+ {
+  "code": "69142257",
+  "name": "BRINCO",
+  "size": "",
+  "stock": 0,
+  "cost": 7.0,
+  "price": 24.9
+ },
+ {
+  "code": "390",
+  "name": "BRINCO 15,00",
+  "size": "UNICO",
+  "stock": -8,
+  "cost": 7.5,
+  "price": 15.0
+ },
+ {
+  "code": "391",
+  "name": "BRINCO 20,00",
+  "size": "UNICO",
+  "stock": -3,
+  "cost": 10.0,
+  "price": 20.0
+ },
+ {
+  "code": "392",
+  "name": "BRINCO 25,00",
+  "size": "",
+  "stock": -3,
+  "cost": 12.5,
+  "price": 25.0
+ },
+ {
+  "code": "69142253",
+  "name": "BRINCO LUXO",
+  "size": "",
+  "stock": 1,
+  "cost": 20.0,
+  "price": 79.9
+ },
+ {
+  "code": "69142128",
+  "name": "BRINCO LUXOR",
+  "size": "",
+  "stock": 0,
+  "cost": 13.0,
+  "price": 39.9
+ },
+ {
+  "code": "500",
+  "name": "CACHECOL",
+  "size": "",
+  "stock": -5,
+  "cost": 34.9,
+  "price": 79.9
+ },
+ {
+  "code": "68906",
+  "name": "CALÇ RAYON ARUBA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 140.0,
+  "price": 279.9
+ },
+ {
+  "code": "186",
+  "name": "CALÇA ALFAIATARIA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "21002",
+  "name": "CALÇA ALFAIATARIA",
+  "size": "",
+  "stock": -1,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "73403",
+  "name": "CALÇA ALFAIATARIA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 110.8,
+  "price": 229.9
+ },
+ {
+  "code": "21000",
+  "name": "CALÇA ALFAIATARIA CINTURA ALTA",
+  "size": "",
+  "stock": -1,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "9543",
+  "name": "CALÇA ALFAIATARIA CROPPED",
+  "size": "",
+  "stock": -1,
+  "cost": 99.9,
+  "price": 199.9
+ },
+ {
+  "code": "9766",
+  "name": "CALÇA ALFAIATARIA CROPPED",
+  "size": "",
+  "stock": 0,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "205",
+  "name": "CALÇA ALFAIATARIA CROPPED TCCS",
+  "size": "36",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "182",
+  "name": "CALÇA AMARELA",
+  "size": "G",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 250.0
+ },
+ {
+  "code": "197",
+  "name": "CALÇA CAPRI ALL SIZE SEMI HOT PLUS PANTS BASICA",
+  "size": "",
+  "stock": -1,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "203",
+  "name": "CALÇA CAPRI CINTURA ALTA PRETO INTENSO",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 105.0,
+  "price": 209.9
+ },
+ {
+  "code": "215",
+  "name": "CALÇA CAPRI FEM CINTURA ALTA LINHO",
+  "size": "36/48",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "217",
+  "name": "CALÇA CAPRI FEM CINTURA ALTA LINHO",
+  "size": "36/48",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "198",
+  "name": "CALÇA CAPRI FEM HOT PANTS BASICA",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 120.0,
+  "price": 229.9
+ },
+ {
+  "code": "68966",
+  "name": "CALÇA CAROL",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 140.0,
+  "price": 279.9
+ },
+ {
+  "code": "4480825",
+  "name": "CALÇA CEREJA ROSA",
+  "size": "",
+  "stock": 0,
+  "cost": 49.9,
+  "price": 99.9
+ },
+ {
+  "code": "10594",
+  "name": "CALÇA CETIM BOHO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "415",
+  "name": "CALÇA CIG ALL SIZE FEM HOT PANTS",
+  "size": "54",
+  "stock": 0,
+  "cost": 122.5,
+  "price": 225.9
+ },
+ {
+  "code": "20999",
+  "name": "CALÇA CINTURA ALTA",
+  "size": "",
+  "stock": -1,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "85611",
+  "name": "CALÇA CIRRE PELUCIADA",
+  "size": "",
+  "stock": 0,
+  "cost": 68.73,
+  "price": 159.9
+ },
+ {
+  "code": "195",
+  "name": "CALÇA CLOCHARD COMFY ESCURA",
+  "size": "36/48",
+  "stock": -1,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "206",
+  "name": "CALÇA CLOCHARD LINHO COM ELASTANO OFF",
+  "size": "36/48",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "105464",
+  "name": "CALÇA CLOCHARD LISTRAS",
+  "size": "",
+  "stock": 0,
+  "cost": 145.4,
+  "price": 339.9
+ },
+ {
+  "code": "20949",
+  "name": "CALÇA CLOCHARD MOLETON",
+  "size": "",
+  "stock": -2,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "192",
+  "name": "CALÇA COMPACT MONTARIA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 134.9
+ },
+ {
+  "code": "20987",
+  "name": "CALÇA COURO FAKE",
+  "size": "",
+  "stock": -3,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "42665",
+  "name": "CALÇA ELANCA TRABALHADA",
+  "size": "",
+  "stock": 1,
+  "cost": 35.0,
+  "price": 89.9
+ },
+ {
+  "code": "37631",
+  "name": "CALÇA EM ALFAIATARIA",
+  "size": "",
+  "stock": 0,
+  "cost": 88.35,
+  "price": 174.9
+ },
+ {
+  "code": "4480809",
+  "name": "CALÇA ESPANDEX JANAINA TANARA",
+  "size": "",
+  "stock": 0,
+  "cost": 118.9,
+  "price": 249.9
+ },
+ {
+  "code": "21010",
+  "name": "CALÇA FEM ALFAIATARIA ALL SIZE PRETO",
+  "size": "",
+  "stock": -2,
+  "cost": 129.9,
+  "price": 249.9
+ },
+ {
+  "code": "20911",
+  "name": "CALÇA FEM ALFAIATARIA BOLSO EMBUTIDO",
+  "size": "",
+  "stock": -2,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "20922",
+  "name": "CALÇA FEM ALFAIATARIA CINTURA ALTA PRETO INTENSO",
+  "size": "",
+  "stock": -1,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "20908",
+  "name": "CALÇA FEM ALFAIATARIA COS ELASTICO PRETO",
+  "size": "",
+  "stock": -1,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "211",
+  "name": "CALÇA FEM BOOT CUT FEM HOT PANTS",
+  "size": "36/48",
+  "stock": -1,
+  "cost": 99.9,
+  "price": 199.89
+ },
+ {
+  "code": "200",
+  "name": "CALÇA FEM CROPPED SEMI HOT PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "196",
+  "name": "CALÇA FEM LIPO CLARA",
+  "size": "PLUS",
+  "stock": -3,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "199",
+  "name": "CALÇA FEM LIPO ESCURA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 115.0,
+  "price": 229.9
+ },
+ {
+  "code": "296",
+  "name": "CALÇA FEM LIPO PRETO INTENSO",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "21012",
+  "name": "CALÇA FEM MOM FIT ALL SIZE CINTURA ALTA",
+  "size": "",
+  "stock": -1,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "213",
+  "name": "CALÇA FEM MOM FIT CINTURA ALTA",
+  "size": "36/48",
+  "stock": -1,
+  "cost": 105.0,
+  "price": 209.9
+ },
+ {
+  "code": "20917",
+  "name": "CALÇA FEM MOM FIT CINTURA ALTA ESCURA",
+  "size": "",
+  "stock": 0,
+  "cost": 109.9,
+  "price": 219.9
+ },
+ {
+  "code": "37637",
+  "name": "CALÇA FEM MOM FIT CINTURA ALTA ESCURA",
+  "size": "",
+  "stock": 0,
+  "cost": 109.9,
+  "price": 219.9
+ },
+ {
+  "code": "20926",
+  "name": "CALÇA FEM PANTALONA CONFY ESCURA",
+  "size": "",
+  "stock": -1,
+  "cost": 102.9,
+  "price": 229.9
+ },
+ {
+  "code": "202",
+  "name": "CALÇA FEM RETA ALL SIZE HOT PANTS BAINHA CORTE 239",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.91
+ },
+ {
+  "code": "201",
+  "name": "CALÇA FEM RETA SEMI HOT PANTS BAINHA CORTE A FIO",
+  "size": "40/50",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "21013",
+  "name": "CALÇA FEM STRAIGHT",
+  "size": "",
+  "stock": -1,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "20907",
+  "name": "CALÇA FEM STRAIGHT CINTURA ALTA CLOCHARD",
+  "size": "",
+  "stock": -1,
+  "cost": 116.9,
+  "price": 239.9
+ },
+ {
+  "code": "20967",
+  "name": "CALÇA FEM STRAIGHT CINTURA ALTA CLOCHARD CONFY ESC",
+  "size": "",
+  "stock": -3,
+  "cost": 116.9,
+  "price": 239.9
+ },
+ {
+  "code": "21007",
+  "name": "CALÇA FEM SUPER SKINNY ALL SIZE",
+  "size": "",
+  "stock": -1,
+  "cost": 139.9,
+  "price": 279.9
+ },
+ {
+  "code": "21006",
+  "name": "CALÇA FEM SUPER SKINNY ALL SIZE SEMI HOT",
+  "size": "",
+  "stock": -2,
+  "cost": 122.9,
+  "price": 245.9
+ },
+ {
+  "code": "20901",
+  "name": "CALÇA FEM SUPER SKINNY SEMIHOT PANTS CHAPA BARRIGA",
+  "size": "",
+  "stock": 0,
+  "cost": 109.9,
+  "price": 219.9
+ },
+ {
+  "code": "193",
+  "name": "CALÇA FEM WIDE LEG LIGHT SEMI HOT PANTS",
+  "size": "36-48",
+  "stock": -2,
+  "cost": 120.0,
+  "price": 239.91
+ },
+ {
+  "code": "214",
+  "name": "CALÇA FEM WIDE LEG LIGHT SEMI HOT PANTS",
+  "size": "36/48",
+  "stock": -1,
+  "cost": 99.99,
+  "price": 199.89
+ },
+ {
+  "code": "194",
+  "name": "CALÇA FLARE BOOT CUT SUPER SUL",
+  "size": "36/48",
+  "stock": -4,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "4480810",
+  "name": "CALÇA GEOVANA JEANS LEI ATUAL",
+  "size": "",
+  "stock": 0,
+  "cost": 106.9,
+  "price": 249.9
+ },
+ {
+  "code": "250",
+  "name": "CALÇA JEANS WIDE LEG THASSIA",
+  "size": "40-50",
+  "stock": -1,
+  "cost": 115.0,
+  "price": 229.9
+ },
+ {
+  "code": "190",
+  "name": "CALÇA JOGGER EM VISCOLYCRA M/GG",
+  "size": "",
+  "stock": 0,
+  "cost": 39.9,
+  "price": 69.9
+ },
+ {
+  "code": "207",
+  "name": "CALÇA JOGGER LINHO COM ELASTANO",
+  "size": "36/48",
+  "stock": 0,
+  "cost": 130.0,
+  "price": 269.8
+ },
+ {
+  "code": "191",
+  "name": "CALÇA JOGGER MOLETINHO SARJADO RUSTICO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 145.9
+ },
+ {
+  "code": "69122",
+  "name": "CALÇA LA RENATA",
+  "size": "",
+  "stock": 0,
+  "cost": 139.9,
+  "price": 279.9
+ },
+ {
+  "code": "42408",
+  "name": "CALÇA LEG PELUCIADA COM CIRRÊ",
+  "size": "",
+  "stock": 0,
+  "cost": 78.1,
+  "price": 109.9
+ },
+ {
+  "code": "204",
+  "name": "CALÇA LIPO PRETO INTENSO",
+  "size": "36/48",
+  "stock": -1,
+  "cost": 115.0,
+  "price": 230.0
+ },
+ {
+  "code": "185",
+  "name": "CALÇA MOLETOM DORA",
+  "size": "M/GG",
+  "stock": 0,
+  "cost": 25.0,
+  "price": 49.9
+ },
+ {
+  "code": "184",
+  "name": "CALÇA MOLETOM UNISEX 79,90",
+  "size": "M/G1",
+  "stock": -1,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "9692",
+  "name": "CALÇA MOM",
+  "size": "",
+  "stock": -1,
+  "cost": 109.9,
+  "price": 219.9
+ },
+ {
+  "code": "9719",
+  "name": "CALÇA MOM",
+  "size": "",
+  "stock": -1,
+  "cost": 129.9,
+  "price": 259.9
+ },
+ {
+  "code": "9755",
+  "name": "CALÇA MOM CARGO",
+  "size": "",
+  "stock": 0,
+  "cost": 144.9,
+  "price": 289.9
+ },
+ {
+  "code": "73402",
+  "name": "CALÇA MONTARIA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 114.9,
+  "price": 229.8
+ },
+ {
+  "code": "73354",
+  "name": "CALÇA MONTARIA AVE",
+  "size": "",
+  "stock": -2,
+  "cost": 49.75,
+  "price": 124.9
+ },
+ {
+  "code": "73345",
+  "name": "CALÇA MONTARIA CIRRE",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 36.93,
+  "price": 159.9
+ },
+ {
+  "code": "209",
+  "name": "CALÇA MULTIPLEX FITNESS COM ÚNICA CIRRE",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 129.9
+ },
+ {
+  "code": "4480817",
+  "name": "CALÇA PANTACOURT",
+  "size": "",
+  "stock": 0,
+  "cost": 39.9,
+  "price": 79.9
+ },
+ {
+  "code": "212",
+  "name": "CALÇA PANTACOURT FEM CINTURA ALTA LINHO",
+  "size": "36/48",
+  "stock": -1,
+  "cost": 120.0,
+  "price": 224.9
+ },
+ {
+  "code": "450",
+  "name": "CALÇA PANTACURT VISCOSE COM LINHO SP",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "183",
+  "name": "CALÇA PANTALONA COM CORRENTE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "20927",
+  "name": "CALÇA PANTALONA CONFY",
+  "size": "",
+  "stock": -10,
+  "cost": 130.0,
+  "price": 259.9
+ },
+ {
+  "code": "20925",
+  "name": "CALÇA PANTALONA CONFY JENS",
+  "size": "",
+  "stock": 0,
+  "cost": 106.9,
+  "price": 219.9
+ },
+ {
+  "code": "492",
+  "name": "CALÇA PANTALONA COS ALTO ELASTICO PLUS",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "181",
+  "name": "CALÇA PANTALONA DUNA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "487",
+  "name": "CALÇA PANTALONA DUNA P AO GG",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 129.9
+ },
+ {
+  "code": "486",
+  "name": "CALÇA PANTALONA DUNA PLUS",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "69200",
+  "name": "CALÇA PANTALONA ELEMENTOS",
+  "size": "",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 129.9
+ },
+ {
+  "code": "187",
+  "name": "CALÇA PANTALONA GATA OUSADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "341",
+  "name": "CALÇA PANTALONA LISAMOUR",
+  "size": "PP/GG",
+  "stock": -1,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "42608",
+  "name": "CALÇA PANTALONA PLUS",
+  "size": "",
+  "stock": -10,
+  "cost": 43.0,
+  "price": 119.9
+ },
+ {
+  "code": "62684",
+  "name": "CALÇA PANTALONA TIANI (LINHO)",
+  "size": "",
+  "stock": 2,
+  "cost": 60.0,
+  "price": 139.9
+ },
+ {
+  "code": "42683",
+  "name": "CALÇA PANTALONA TIANI (MOLETINHO)",
+  "size": "",
+  "stock": 7,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "188",
+  "name": "CALÇA PANTALONA TP VISCOSE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 235.9
+ },
+ {
+  "code": "323",
+  "name": "CALÇA PANTALONA TP VISCOSE COM ELASTANO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "389",
+  "name": "CALÇA PANTALONA UYTI",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "480618",
+  "name": "CALÇA PANTALONA UYTI",
+  "size": "M",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "345",
+  "name": "CALÇA PANTALONA VISCOLYCRA P/GG",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "320",
+  "name": "CALÇA PANTALONA VISCOSE ESTAMPADA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "71008",
+  "name": "CALÇA PANTALONA VISCOSE SARJADA",
+  "size": "",
+  "stock": -4,
+  "cost": 55.0,
+  "price": 149.9
+ },
+ {
+  "code": "441",
+  "name": "CALÇA PANTALONA VISCOSE VANTON",
+  "size": "",
+  "stock": -2,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "68612",
+  "name": "CALÇA RETA DETALHE",
+  "size": "M/G3",
+  "stock": 0,
+  "cost": 140.0,
+  "price": 279.9
+ },
+ {
+  "code": "68912",
+  "name": "CALÇA RETA DETALHE",
+  "size": "G3",
+  "stock": 0,
+  "cost": 139.9,
+  "price": 279.9
+ },
+ {
+  "code": "4021",
+  "name": "CALÇA RETA LINHO DUDA",
+  "size": "",
+  "stock": 0,
+  "cost": 109.7,
+  "price": 219.9
+ },
+ {
+  "code": "42115",
+  "name": "CALÇA RIBANA PELUCIADA",
+  "size": "",
+  "stock": -3,
+  "cost": 67.5,
+  "price": 89.9
+ },
+ {
+  "code": "412",
+  "name": "CALÇA SANTO PANO",
+  "size": "G",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 250.0
+ },
+ {
+  "code": "189",
+  "name": "CALÇA SARJA CINTURA ALTA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 44.95,
+  "price": 89.9
+ },
+ {
+  "code": "21009",
+  "name": "CALÇA SKINNY JEANS",
+  "size": "",
+  "stock": -2,
+  "cost": 124.9,
+  "price": 249.9
+ },
+ {
+  "code": "210",
+  "name": "CALÇA SUPLEX PELUCIADA",
+  "size": "GG",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "321",
+  "name": "CALÇA TP VISCOSE LINHO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 159.9
+ },
+ {
+  "code": "322",
+  "name": "CALÇA TP VISCOSE LINHO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "105504",
+  "name": "CALÇA VERDE/ GIZ LENÇO",
+  "size": "",
+  "stock": -1,
+  "cost": 124.9,
+  "price": 259.9
+ },
+ {
+  "code": "41803",
+  "name": "CALÇA VISCOSE JANAINA TANARA",
+  "size": "",
+  "stock": -1,
+  "cost": 129.9,
+  "price": 259.9
+ },
+ {
+  "code": "202029",
+  "name": "CALÇA VISCOSE SARJEADA PLUS",
+  "size": "PLUS",
+  "stock": -3,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "4480685",
+  "name": "CALÇA VISCOSE SARJEADA PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "85610",
+  "name": "CALÇA VISCOSE TWILL",
+  "size": "",
+  "stock": -10,
+  "cost": 89.77,
+  "price": 179.9
+ },
+ {
+  "code": "20933",
+  "name": "CALÇA WID LEG LINHO",
+  "size": "",
+  "stock": -4,
+  "cost": 126.9,
+  "price": 259.9
+ },
+ {
+  "code": "20934",
+  "name": "CALÇA WID LEG LINHO",
+  "size": "",
+  "stock": -2,
+  "cost": 126.9,
+  "price": 259.9
+ },
+ {
+  "code": "208",
+  "name": "CALÇA WIDE LEG LIGHT CINTURA 36/48 ALTA",
+  "size": "",
+  "stock": 0,
+  "cost": 145.0,
+  "price": 289.9
+ },
+ {
+  "code": "247",
+  "name": "CALÇA WIDE LEG LINHO NINA",
+  "size": "36-50",
+  "stock": 0,
+  "cost": 115.0,
+  "price": 229.9
+ },
+ {
+  "code": "73332",
+  "name": "CALÇAVISC WILL",
+  "size": "P/GG",
+  "stock": -2,
+  "cost": 86.17,
+  "price": 174.9
+ },
+ {
+  "code": "159",
+  "name": "CAMISA AIR FLOW",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 69.9,
+  "price": 119.9
+ },
+ {
+  "code": "69022",
+  "name": "CAMISA ALONGADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 159.9,
+  "price": 289.9
+ },
+ {
+  "code": "69142252",
+  "name": "CAMISA ALONGADA",
+  "size": "",
+  "stock": 1,
+  "cost": 149.9,
+  "price": 319.9
+ },
+ {
+  "code": "68710006",
+  "name": "CAMISA ALONGADA LAISE",
+  "size": "",
+  "stock": 1,
+  "cost": 159.9,
+  "price": 319.9
+ },
+ {
+  "code": "7174",
+  "name": "CAMISA ALONGADO",
+  "size": "",
+  "stock": -1,
+  "cost": 139.9,
+  "price": 279.9
+ },
+ {
+  "code": "201973",
+  "name": "CAMISA BOTOES NO LISAMOR",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 118.0,
+  "price": 234.9
+ },
+ {
+  "code": "138",
+  "name": "CAMISA CREPE SERVILHA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 125.9
+ },
+ {
+  "code": "122",
+  "name": "CAMISA CREPE VERSACI",
+  "size": "M/G3",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "123",
+  "name": "CAMISA CROPPED ANIMAL PRINT M/G3",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "37624",
+  "name": "CAMISA EM VISCOSE VOHER",
+  "size": "",
+  "stock": -3,
+  "cost": 93.55,
+  "price": 184.9
+ },
+ {
+  "code": "37663",
+  "name": "CAMISA FEM VISCOLINHO",
+  "size": "",
+  "stock": -1,
+  "cost": 74.1,
+  "price": 179.9
+ },
+ {
+  "code": "38698",
+  "name": "CAMISA FEM VISCOLINHO",
+  "size": "",
+  "stock": 0,
+  "cost": 64.51,
+  "price": 159.9
+ },
+ {
+  "code": "4094",
+  "name": "CAMISA LINHO LUCIA",
+  "size": "",
+  "stock": 0,
+  "cost": 109.9,
+  "price": 219.9
+ },
+ {
+  "code": "244",
+  "name": "CAMISA LINHO TAMARA",
+  "size": "G1-G2",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "245",
+  "name": "CAMISA LINHO TAMARA",
+  "size": "P-GG",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "9856",
+  "name": "CAMISA LISTRA RISORT",
+  "size": "",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 199.9
+ },
+ {
+  "code": "318",
+  "name": "CAMISA LONGA VISCOSE LINHO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "69194",
+  "name": "CAMISA M.C. LISTRAS",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 84.9
+ },
+ {
+  "code": "104",
+  "name": "CAMISA MOLETINHO LISO",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "7150",
+  "name": "CAMISA OVERSIZED",
+  "size": "",
+  "stock": 0,
+  "cost": 169.9,
+  "price": 339.9
+ },
+ {
+  "code": "248",
+  "name": "CAMISA SARJA VERANA",
+  "size": "P-GG",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "249",
+  "name": "CAMISA SARJA VERANA",
+  "size": "G1-G2",
+  "stock": -2,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "37622",
+  "name": "CAMISA VISCOSE KYARA",
+  "size": "",
+  "stock": -1,
+  "cost": 70.0,
+  "price": 129.9
+ },
+ {
+  "code": "4091",
+  "name": "CAMISA VISCOSE LUANA",
+  "size": "",
+  "stock": 0,
+  "cost": 109.9,
+  "price": 219.9
+ },
+ {
+  "code": "40910",
+  "name": "CAMISA VISCOSE LUANA PLUS",
+  "size": "PLUS",
+  "stock": -2,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "73330",
+  "name": "CAMISA VISCOSE TWILL",
+  "size": "P/GG",
+  "stock": -3,
+  "cost": 77.97,
+  "price": 154.9
+ },
+ {
+  "code": "38584",
+  "name": "CAMISA VISCOSE VOCHER",
+  "size": "",
+  "stock": -6,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "37626",
+  "name": "CAMISA VISCOSE VOHER",
+  "size": "",
+  "stock": -5,
+  "cost": 79.9,
+  "price": 159.9
+ },
+ {
+  "code": "42664",
+  "name": "CAMISAS PLUS",
+  "size": "",
+  "stock": -40,
+  "cost": 35.0,
+  "price": 89.9
+ },
+ {
+  "code": "1377",
+  "name": "CAMISETA MEIA MALHA",
+  "size": "GG PLUS",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "476",
+  "name": "CAMISETE PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "38601",
+  "name": "CARDIGA VISCOSE TRICO",
+  "size": "",
+  "stock": -8,
+  "cost": 46.45,
+  "price": 92.9
+ },
+ {
+  "code": "41810",
+  "name": "CARDIGAN",
+  "size": "",
+  "stock": -1,
+  "cost": 69.9,
+  "price": 139.9
+ },
+ {
+  "code": "85601",
+  "name": "CARDIGAN CANELADO",
+  "size": "",
+  "stock": -6,
+  "cost": 77.45,
+  "price": 154.9
+ },
+ {
+  "code": "73315",
+  "name": "CARDIGAN CANELADO DE VISCOSE",
+  "size": "",
+  "stock": -4,
+  "cost": 65.65,
+  "price": 131.9
+ },
+ {
+  "code": "1807",
+  "name": "CARDIGAN RIBANA",
+  "size": "P",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "128",
+  "name": "CARDIGAN RIBANA COM BOLSO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "42407",
+  "name": "CARDIGAN RIBANA DELAYO",
+  "size": "",
+  "stock": -5,
+  "cost": 90.1,
+  "price": 119.9
+ },
+ {
+  "code": "373",
+  "name": "CARTEIRA BORBOLETA AZUL",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 32.5,
+  "price": 64.9
+ },
+ {
+  "code": "372",
+  "name": "CARTEIRA GRANDE BORBOLET AZUL",
+  "size": "1",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "235",
+  "name": "CARTEIRA GRANDE COM COMPARTIMENTO",
+  "size": "",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 199.0
+ },
+ {
+  "code": "237",
+  "name": "CARTEIRA MEDIA MONOCOLOR COM COMPARTIMENTO",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.0
+ },
+ {
+  "code": "239",
+  "name": "CARTEIRA PEQUENA MONOCOLOR COM DOIS ZIPE",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.0
+ },
+ {
+  "code": "236",
+  "name": "CARTEIRA PEQUENA PALHA COM COMPARTIMENTO",
+  "size": "",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 199.0
+ },
+ {
+  "code": "136",
+  "name": "CASACO DORA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "2009",
+  "name": "CASACO DORA",
+  "size": "",
+  "stock": 0,
+  "cost": 39.9,
+  "price": 89.9
+ },
+ {
+  "code": "73401",
+  "name": "CASACO LÃ BATIDA",
+  "size": "P/GG",
+  "stock": 1,
+  "cost": 152.86,
+  "price": 319.9
+ },
+ {
+  "code": "68511",
+  "name": "CASACO LONGO",
+  "size": "",
+  "stock": 0,
+  "cost": 179.9,
+  "price": 359.9
+ },
+ {
+  "code": "73374",
+  "name": "CASACO MONTARIA AVELUDO",
+  "size": "P/GG",
+  "stock": -2,
+  "cost": 55.39,
+  "price": 119.9
+ },
+ {
+  "code": "69193",
+  "name": "CASACO PELE",
+  "size": "",
+  "stock": 0,
+  "cost": 249.9,
+  "price": 499.9
+ },
+ {
+  "code": "133",
+  "name": "CASACO SOFT",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "125",
+  "name": "CASACO TEDDY",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "65294",
+  "name": "CASACO TEDDY",
+  "size": "",
+  "stock": 0,
+  "cost": 149.9,
+  "price": 299.9
+ },
+ {
+  "code": "6014",
+  "name": "CASACOM 7/8 CAPUZ",
+  "size": "",
+  "stock": 0,
+  "cost": 49.9,
+  "price": 129.9
+ },
+ {
+  "code": "7163",
+  "name": "CASAQUETO PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 149.9,
+  "price": 299.9
+ },
+ {
+  "code": "69142298",
+  "name": "CHAMISE HECELY PLUS",
+  "size": "",
+  "stock": -5,
+  "cost": 59.9,
+  "price": 139.9
+ },
+ {
+  "code": "4098",
+  "name": "CHEMISE JEANS ANA",
+  "size": "",
+  "stock": 0,
+  "cost": 134.9,
+  "price": 269.9
+ },
+ {
+  "code": "42613",
+  "name": "CHEMISE C/ RECORTE",
+  "size": "",
+  "stock": -3,
+  "cost": 80.0,
+  "price": 219.9
+ },
+ {
+  "code": "98965",
+  "name": "CHEMISE CAROL",
+  "size": "M/G2",
+  "stock": 0,
+  "cost": 159.9,
+  "price": 279.9
+ },
+ {
+  "code": "69142274",
+  "name": "CHEMISE CHITA DI LUXO",
+  "size": "",
+  "stock": 1,
+  "cost": 90.0,
+  "price": 199.9
+ },
+ {
+  "code": "480617",
+  "name": "CHEMISE CROPPED",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "254",
+  "name": "CHEMISE CURTA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 159.9
+ },
+ {
+  "code": "260",
+  "name": "CHEMISE CURTA",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "69142111",
+  "name": "CHEMISE CURTA 2025",
+  "size": "",
+  "stock": 0,
+  "cost": 55.0,
+  "price": 169.9
+ },
+ {
+  "code": "69152",
+  "name": "CHEMISE CURTA PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 159.9
+ },
+ {
+  "code": "32",
+  "name": "CHEMISE CURTA VISCOSE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "4480616",
+  "name": "CHEMISE CURTO UYTI",
+  "size": "",
+  "stock": 0,
+  "cost": 95.0,
+  "price": 189.9
+ },
+ {
+  "code": "71000",
+  "name": "CHEMISE ELEGANTE",
+  "size": "",
+  "stock": 0,
+  "cost": 95.0,
+  "price": 249.9
+ },
+ {
+  "code": "4095",
+  "name": "CHEMISE JEANS AGATHA",
+  "size": "",
+  "stock": 0,
+  "cost": 149.9,
+  "price": 299.9
+ },
+ {
+  "code": "69179",
+  "name": "CHEMISE LINHO G2/G3",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 239.9
+ },
+ {
+  "code": "480602",
+  "name": "CHEMISE LISE",
+  "size": "G1/G2",
+  "stock": -9,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "259",
+  "name": "CHEMISE LONGA",
+  "size": "",
+  "stock": -5,
+  "cost": 100.0,
+  "price": 199.9
+ },
+ {
+  "code": "925",
+  "name": "CHEMISE LONGA ESTAMPADO",
+  "size": "G1/G2",
+  "stock": -10,
+  "cost": 100.0,
+  "price": 199.9
+ },
+ {
+  "code": "69142110",
+  "name": "CHEMISE MIDI 2025",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 189.9
+ },
+ {
+  "code": "4097",
+  "name": "CHEMISE MIDI MAELIA",
+  "size": "",
+  "stock": -2,
+  "cost": 149.9,
+  "price": 299.9
+ },
+ {
+  "code": "271",
+  "name": "CHEMISE PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "69188",
+  "name": "CHEMISE REGATA LONGA",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 229.9
+ },
+ {
+  "code": "42689",
+  "name": "CHEMISE SARAH MARRANT",
+  "size": "",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 249.0
+ },
+ {
+  "code": "41000",
+  "name": "CHEMISE SARJA GLÓRIA",
+  "size": "",
+  "stock": -1,
+  "cost": 129.9,
+  "price": 259.9
+ },
+ {
+  "code": "480615",
+  "name": "CHEMISE UYTI",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "480616",
+  "name": "CHEMISE UYTI",
+  "size": "",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 189.9
+ },
+ {
+  "code": "171",
+  "name": "CHEMISE UYTI MIDI",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "6914",
+  "name": "CHOKER LUX",
+  "size": "",
+  "stock": 0,
+  "cost": 13.0,
+  "price": 79.9
+ },
+ {
+  "code": "480603",
+  "name": "CINTO",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 120.0
+ },
+ {
+  "code": "480604",
+  "name": "CINTO",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 150.0
+ },
+ {
+  "code": "480606",
+  "name": "CINTO",
+  "size": "",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 199.9
+ },
+ {
+  "code": "93",
+  "name": "CINTOS",
+  "size": "UNICO",
+  "stock": -16,
+  "cost": 25.0,
+  "price": 49.9
+ },
+ {
+  "code": "69142112",
+  "name": "CJTO CALÇA/COLETE 2025",
+  "size": "",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 279.9
+ },
+ {
+  "code": "69202",
+  "name": "CJTO KIMONO C/ SHORTS SAIA",
+  "size": "",
+  "stock": -2,
+  "cost": 80.0,
+  "price": 219.9
+ },
+ {
+  "code": "69142122",
+  "name": "CJTO KIMONO PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 179.9
+ },
+ {
+  "code": "42614",
+  "name": "CJTO PANTALONA/CHEMISE",
+  "size": "",
+  "stock": -1,
+  "cost": 110.0,
+  "price": 269.9
+ },
+ {
+  "code": "69142118",
+  "name": "CJTO SAIA E CROPPED",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 239.9
+ },
+ {
+  "code": "69149",
+  "name": "CJTO SAIA LONGO CROPPED PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 239.9
+ },
+ {
+  "code": "69700",
+  "name": "CJTO SHORTS+COLETE MARRANTE",
+  "size": "",
+  "stock": 4,
+  "cost": 90.0,
+  "price": 239.9
+ },
+ {
+  "code": "69187",
+  "name": "CJTO SHORTS/BLUSA VISCOLYCRA",
+  "size": "",
+  "stock": 0,
+  "cost": 55.0,
+  "price": 155.0
+ },
+ {
+  "code": "69208",
+  "name": "CLUTCH BASIC",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 149.9
+ },
+ {
+  "code": "69207",
+  "name": "CLUTCH CARTEIRA",
+  "size": "",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 119.9
+ },
+ {
+  "code": "69177",
+  "name": "CLUTCH LAÇO",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 194.9
+ },
+ {
+  "code": "69209",
+  "name": "CLUTCH LUXO",
+  "size": "",
+  "stock": -1,
+  "cost": 60.0,
+  "price": 179.9
+ },
+ {
+  "code": "69176",
+  "name": "CLUTCH QUADRADA",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 149.9
+ },
+ {
+  "code": "242",
+  "name": "COLAR",
+  "size": "",
+  "stock": -21,
+  "cost": 15.0,
+  "price": 29.9
+ },
+ {
+  "code": "484",
+  "name": "COLAR 39,90",
+  "size": "UNICO",
+  "stock": -11,
+  "cost": 20.0,
+  "price": 39.9
+ },
+ {
+  "code": "69142129",
+  "name": "COLAR PEDRAS LUXO",
+  "size": "",
+  "stock": 0,
+  "cost": 13.0,
+  "price": 69.9
+ },
+ {
+  "code": "155",
+  "name": "COLETE FEM ALFAIATARIA LINHO P/GG",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "14",
+  "name": "CONJUNTO 3 PEÇAS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "180",
+  "name": "CONJUNTO AIR FLOW LISO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 159.9
+ },
+ {
+  "code": "42697",
+  "name": "CONJUNTO ALESSANDRA PLUS",
+  "size": "",
+  "stock": -3,
+  "cost": 100.0,
+  "price": 259.9
+ },
+ {
+  "code": "42696",
+  "name": "CONJUNTO ALESSANDRA SLIM",
+  "size": "",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 259.9
+ },
+ {
+  "code": "42630",
+  "name": "CONJUNTO BEATRIZ",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 229.9
+ },
+ {
+  "code": "42691",
+  "name": "CONJUNTO CATARINA MARRANT",
+  "size": "",
+  "stock": -3,
+  "cost": 100.0,
+  "price": 259.9
+ },
+ {
+  "code": "3",
+  "name": "CONJUNTO CINDERELA",
+  "size": "P-G",
+  "stock": 0,
+  "cost": 240.0,
+  "price": 479.9
+ },
+ {
+  "code": "442",
+  "name": "CONJUNTO CLAU",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 290.0,
+  "price": 560.0
+ },
+ {
+  "code": "42682",
+  "name": "CONJUNTO COTELE AMANDA",
+  "size": "",
+  "stock": 0,
+  "cost": 130.0,
+  "price": 299.9
+ },
+ {
+  "code": "12",
+  "name": "CONJUNTO DE AGASALHO CREPE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "482",
+  "name": "CONJUNTO DE FIO SAIA E CROPPED",
+  "size": "P/M",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.9
+ },
+ {
+  "code": "469",
+  "name": "CONJUNTO DE KIMONO M/G",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "42617",
+  "name": "CONJUNTO DE MOLETINHO SIMONE",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 199.9
+ },
+ {
+  "code": "42650",
+  "name": "CONJUNTO DE PLUSH G/G3",
+  "size": "",
+  "stock": 2,
+  "cost": 98.0,
+  "price": 259.9
+ },
+ {
+  "code": "42651",
+  "name": "CONJUNTO DE PLUSH G4/G5",
+  "size": "",
+  "stock": 0,
+  "cost": 115.0,
+  "price": 299.9
+ },
+ {
+  "code": "13",
+  "name": "CONJUNTO DE SAIA E CROPPED",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "42653",
+  "name": "CONJUNTO ELANCA TRABALHADA",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 129.9
+ },
+ {
+  "code": "71003",
+  "name": "CONJUNTO ELEGANCE CALÇA/CROPPED",
+  "size": "",
+  "stock": -1,
+  "cost": 90.0,
+  "price": 239.9
+ },
+ {
+  "code": "71002",
+  "name": "CONJUNTO ELEGANCE ONÇA",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 239.9
+ },
+ {
+  "code": "71004",
+  "name": "CONJUNTO ELEGANCE SAIA/CROPPED",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 239.9
+ },
+ {
+  "code": "346",
+  "name": "CONJUNTO EM MOLETINHO SAIA PLUS E BLUSA",
+  "size": "",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 179.9
+ },
+ {
+  "code": "42687",
+  "name": "CONJUNTO GOLA ALTA TAY",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 219.9
+ },
+ {
+  "code": "69142242",
+  "name": "CONJUNTO GOLA INVERNO",
+  "size": "",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 259.9
+ },
+ {
+  "code": "4",
+  "name": "CONJUNTO HELENA",
+  "size": "P-G",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.9
+ },
+ {
+  "code": "18",
+  "name": "CONJUNTO JULIA",
+  "size": "P-G",
+  "stock": 0,
+  "cost": 190.0,
+  "price": 359.9
+ },
+ {
+  "code": "69145",
+  "name": "CONJUNTO KIMONO + SHORTS SAIA",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 209.9
+ },
+ {
+  "code": "5",
+  "name": "CONJUNTO MANUELA",
+  "size": "P-G",
+  "stock": 0,
+  "cost": 225.0,
+  "price": 449.9
+ },
+ {
+  "code": "480621",
+  "name": "CONJUNTO MIA SANTO PANO",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.9
+ },
+ {
+  "code": "4480826",
+  "name": "CONJUNTO MOLETIN MARIA DONDOCA",
+  "size": "",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 199.9
+ },
+ {
+  "code": "1",
+  "name": "CONJUNTO MOLETINHO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "475",
+  "name": "CONJUNTO MOLETINHO",
+  "size": "",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 220.0
+ },
+ {
+  "code": "60",
+  "name": "CONJUNTO MOLETINHO FLAME",
+  "size": "P-GG",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 135.9
+ },
+ {
+  "code": "71001",
+  "name": "CONJUNTO MOLETINHO LISTA LATERAL",
+  "size": "",
+  "stock": -1,
+  "cost": 65.0,
+  "price": 179.9
+ },
+ {
+  "code": "8",
+  "name": "CONJUNTO MOLETINHO LISTRAS",
+  "size": "M",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "42631",
+  "name": "CONJUNTO MOLETINHO MC",
+  "size": "",
+  "stock": 3,
+  "cost": 69.9,
+  "price": 179.9
+ },
+ {
+  "code": "42632",
+  "name": "CONJUNTO MOLETINHO ML",
+  "size": "",
+  "stock": -10,
+  "cost": 79.9,
+  "price": 199.9
+ },
+ {
+  "code": "4800",
+  "name": "CONJUNTO MOLETINHO PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 189.9
+ },
+ {
+  "code": "42615",
+  "name": "CONJUNTO MOLETINHO PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "7",
+  "name": "CONJUNTO MOLETINHO REGATA",
+  "size": "M",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "11",
+  "name": "CONJUNTO MOLETOM CEREJA ROSA",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "3002",
+  "name": "CONJUNTO PANTALONA ELIS",
+  "size": "",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "42694",
+  "name": "CONJUNTO PILAR",
+  "size": "",
+  "stock": -2,
+  "cost": 80.0,
+  "price": 219.9
+ },
+ {
+  "code": "69142246",
+  "name": "CONJUNTO PITTA PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 199.9
+ },
+ {
+  "code": "69142243",
+  "name": "CONJUNTO PLUS INVERNO",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 179.9
+ },
+ {
+  "code": "6",
+  "name": "CONJUNTO POLY",
+  "size": "P-G",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "42605",
+  "name": "CONJUNTO PONTAS",
+  "size": "",
+  "stock": -1,
+  "cost": 65.0,
+  "price": 169.9
+ },
+ {
+  "code": "42636",
+  "name": "CONJUNTO PONTAS ANA RUGA",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 139.9
+ },
+ {
+  "code": "218",
+  "name": "CONJUNTO RIBANA CANELADA",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 75.0,
+  "price": 124.9
+ },
+ {
+  "code": "42692",
+  "name": "CONJUNTO ROBERTA",
+  "size": "",
+  "stock": 1,
+  "cost": 69.0,
+  "price": 179.9
+ },
+ {
+  "code": "2",
+  "name": "CONJUNTO SAMIRA",
+  "size": "P-G",
+  "stock": 0,
+  "cost": 250.0,
+  "price": 499.9
+ },
+ {
+  "code": "281",
+  "name": "CONJUNTO SANTO PANO COM BATA",
+  "size": "",
+  "stock": 0,
+  "cost": 180.0,
+  "price": 359.9
+ },
+ {
+  "code": "9",
+  "name": "CONJUNTO SARJA PANTALONA E CROPPED",
+  "size": "M",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "348",
+  "name": "CONJUNTO SARJA PANTALONA E CROPPED",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "69210",
+  "name": "CONJUNTO SHORTS E CAMISA",
+  "size": "",
+  "stock": 0,
+  "cost": 0.0,
+  "price": 439.9
+ },
+ {
+  "code": "364",
+  "name": "CONJUNTO SHORTS E KIMONO PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "358",
+  "name": "CONJUNTO SHORTS SAIA CROPPED",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "42688",
+  "name": "CONJUNTO VICENZA",
+  "size": "",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 229.9
+ },
+ {
+  "code": "10",
+  "name": "CONJUNTO VITORIA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "112",
+  "name": "CROPPED CANELADO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "114",
+  "name": "CROPPED CANELADO LISTRADO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "116",
+  "name": "CROPPED CANELADO LISTRADO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 54.9
+ },
+ {
+  "code": "69142250",
+  "name": "CROPPED CROCHE",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 79.9
+ },
+ {
+  "code": "69142249",
+  "name": "CROPPED DOCE TRAMA",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 119.9
+ },
+ {
+  "code": "69144",
+  "name": "CROPPED INSP FARM",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 169.9
+ },
+ {
+  "code": "52",
+  "name": "CROPPED LINHA LISTRADO",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 69.9
+ },
+ {
+  "code": "494",
+  "name": "CROPPED LISTRAS PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "158",
+  "name": "CROPPED MONTARIA",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 15.0,
+  "price": 29.9
+ },
+ {
+  "code": "105621",
+  "name": "CROPPED TECIDO",
+  "size": "",
+  "stock": -1,
+  "cost": 79.9,
+  "price": 159.9
+ },
+ {
+  "code": "92",
+  "name": "CROPPED VISCOLYCRA",
+  "size": "UNICA",
+  "stock": 0,
+  "cost": 25.0,
+  "price": 49.9
+ },
+ {
+  "code": "276",
+  "name": "CROPPED VISCOSE SARJEADA",
+  "size": "",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "7173",
+  "name": "JAQUETA",
+  "size": "",
+  "stock": -2,
+  "cost": 159.9,
+  "price": 319.9
+ },
+ {
+  "code": "37630",
+  "name": "JAQUETA ALFAIATARIA SAVILE",
+  "size": "",
+  "stock": -5,
+  "cost": 88.35,
+  "price": 174.9
+ },
+ {
+  "code": "7161",
+  "name": "JAQUETA BIKER",
+  "size": "",
+  "stock": 0,
+  "cost": 199.9,
+  "price": 399.9
+ },
+ {
+  "code": "20861",
+  "name": "JAQUETA BOMBER TOQUE PESSEGO",
+  "size": "",
+  "stock": -7,
+  "cost": 130.0,
+  "price": 259.9
+ },
+ {
+  "code": "132001",
+  "name": "JAQUETA CAPUZ DET LATERAL",
+  "size": "",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "132002",
+  "name": "JAQUETA CAPUZ DUPLA FACE",
+  "size": "",
+  "stock": 0,
+  "cost": 175.0,
+  "price": 319.9
+ },
+ {
+  "code": "73400",
+  "name": "JAQUETA COURO SINTETICO",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 160.56,
+  "price": 339.9
+ },
+ {
+  "code": "143001",
+  "name": "JAQUETA COURO SINTETICO",
+  "size": "",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "132003",
+  "name": "JAQUETA DUPLA FACE",
+  "size": "",
+  "stock": -1,
+  "cost": 190.0,
+  "price": 339.9
+ },
+ {
+  "code": "149002",
+  "name": "JAQUETA DUPLA FACE",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "149901",
+  "name": "JAQUETA DUPLA FACE",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "134",
+  "name": "JAQUETA FEM MEDIA CLARA",
+  "size": "P/XG",
+  "stock": 0,
+  "cost": 134.0,
+  "price": 268.0
+ },
+ {
+  "code": "219",
+  "name": "JAQUETA FEM MEDIA COURO FAKE",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 175.0,
+  "price": 349.9
+ },
+ {
+  "code": "224",
+  "name": "JAQUETA FEM MEDIA COURO FAKE",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 175.0,
+  "price": 349.9
+ },
+ {
+  "code": "137",
+  "name": "JAQUETA FEM MEDIA JENS",
+  "size": "XG",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "20855",
+  "name": "JAQUETA JEANS PRETA INTENSE",
+  "size": "",
+  "stock": -1,
+  "cost": 129.9,
+  "price": 259.9
+ },
+ {
+  "code": "135",
+  "name": "JAQUETA JENS ELASTANO",
+  "size": "PLUS",
+  "stock": -2,
+  "cost": 140.0,
+  "price": 269.9
+ },
+ {
+  "code": "20988",
+  "name": "JAQUETA JENS FORRADA",
+  "size": "",
+  "stock": 0,
+  "cost": 175.0,
+  "price": 329.9
+ },
+ {
+  "code": "20862",
+  "name": "JAQUETA LINHO DENSO",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "20857",
+  "name": "JAQUETA MEDIA BASICA",
+  "size": "",
+  "stock": -1,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "209670",
+  "name": "JAQUETA OURO FAKE",
+  "size": "",
+  "stock": -2,
+  "cost": 159.9,
+  "price": 319.9
+ },
+ {
+  "code": "73404",
+  "name": "JAQUETA PUFFER",
+  "size": "P/GG",
+  "stock": -2,
+  "cost": 137.47,
+  "price": 299.9
+ },
+ {
+  "code": "85630",
+  "name": "JAQUETA PUFFER",
+  "size": "PLUS",
+  "stock": -4,
+  "cost": 149.27,
+  "price": 299.9
+ },
+ {
+  "code": "301",
+  "name": "JORTS FEM LIGHT CINTURA ALTA",
+  "size": "",
+  "stock": 0,
+  "cost": 95.0,
+  "price": 189.9
+ },
+ {
+  "code": "90986",
+  "name": "KIMONO CHARLOTTE",
+  "size": "",
+  "stock": 0,
+  "cost": 189.9,
+  "price": 379.9
+ },
+ {
+  "code": "1823",
+  "name": "LEGGING PLUS PELUCIADA",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 68.99,
+  "price": 89.9
+ },
+ {
+  "code": "1822",
+  "name": "LEGGING SLIM PELUCIADA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 59.9,
+  "price": 79.9
+ },
+ {
+  "code": "2237",
+  "name": "LENÇO",
+  "size": "ÚNICO",
+  "stock": -9,
+  "cost": 20.0,
+  "price": 39.9
+ },
+ {
+  "code": "69142104",
+  "name": "LENÇOS 2025",
+  "size": "",
+  "stock": -4,
+  "cost": 8.0,
+  "price": 39.9
+ },
+ {
+  "code": "37",
+  "name": "MACACÃO AIR FLOW LISO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "35",
+  "name": "MACACÃO AIR FLOW LISO FUXIA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 199.9
+ },
+ {
+  "code": "39",
+  "name": "MACACÃO ALFAIATARIA",
+  "size": "G-G3",
+  "stock": 0,
+  "cost": 140.0,
+  "price": 279.9
+ },
+ {
+  "code": "994",
+  "name": "MACACÃO ARUBA",
+  "size": "",
+  "stock": 0,
+  "cost": 189.9,
+  "price": 379.9
+ },
+ {
+  "code": "42",
+  "name": "MACACÃO B FIRST",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 151.0,
+  "price": 282.0
+ },
+ {
+  "code": "279",
+  "name": "MACACÃO C TOP",
+  "size": "",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "42661",
+  "name": "MACACÃO DEC V C/ MANGA",
+  "size": "",
+  "stock": -1,
+  "cost": 70.0,
+  "price": 219.9
+ },
+ {
+  "code": "493",
+  "name": "MACACÃO DIANA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "64",
+  "name": "MACACÃO DUNA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "454",
+  "name": "MACACÃO ESTAMPADO ESTILO UNICO FARM",
+  "size": "",
+  "stock": 0,
+  "cost": 159.9,
+  "price": 279.9
+ },
+ {
+  "code": "417",
+  "name": "MACACÃO FESTAS 2024",
+  "size": "P/M",
+  "stock": 0,
+  "cost": 179.9,
+  "price": 319.9
+ },
+ {
+  "code": "69211",
+  "name": "MACACÃO LINHO SANTHO PANO",
+  "size": "",
+  "stock": 0,
+  "cost": 219.9,
+  "price": 449.9
+ },
+ {
+  "code": "313",
+  "name": "MACACÃO LONGO MALHA CREPE PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 199.9
+ },
+ {
+  "code": "21",
+  "name": "MACACÃO MALHA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "9801",
+  "name": "MACACÃO MARRANT",
+  "size": "",
+  "stock": 0,
+  "cost": 199.9,
+  "price": 399.9
+ },
+ {
+  "code": "38",
+  "name": "MACACÃO MORCEGO VISCOSE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 140.0,
+  "price": 279.9
+ },
+ {
+  "code": "445",
+  "name": "MACACÃO PANTACOURT LINHO UNICO",
+  "size": "",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.94
+ },
+ {
+  "code": "89",
+  "name": "MACACÃO PANTACURT",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "277",
+  "name": "MACACÃO PANTACURT VISCOSE SARJEADA",
+  "size": "",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "20",
+  "name": "MACACÃO PANTALONA SANTO PANO",
+  "size": "P/G",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "69142116",
+  "name": "MACACÃO PLUS 2025",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 239.9
+ },
+ {
+  "code": "3030",
+  "name": "MACACÃO PLUS CIGANINHA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "3003",
+  "name": "MACACÃO REGATA DUNA 2025",
+  "size": "",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "446",
+  "name": "MACACÃO SANTO PANO",
+  "size": "G",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.9
+ },
+ {
+  "code": "265",
+  "name": "MACACÃO TECIDO NOBRE",
+  "size": "",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "269",
+  "name": "MACACÃO TULE",
+  "size": "",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "69190",
+  "name": "MACACÃO TULE M.R",
+  "size": "",
+  "stock": -10,
+  "cost": 95.0,
+  "price": 284.9
+ },
+ {
+  "code": "69142120",
+  "name": "MACACÃO TULE M/G",
+  "size": "",
+  "stock": -3,
+  "cost": 75.0,
+  "price": 249.9
+ },
+ {
+  "code": "69142119",
+  "name": "MACACÃO TULE PLUS",
+  "size": "",
+  "stock": -18,
+  "cost": 75.0,
+  "price": 284.9
+ },
+ {
+  "code": "19",
+  "name": "MACACÃO VALENTINA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 140.0,
+  "price": 279.9
+ },
+ {
+  "code": "26",
+  "name": "MACACÃO VISCOSE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "255",
+  "name": "MACACÃO VISCOSE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 155.74
+ },
+ {
+  "code": "63",
+  "name": "MACAQUINHO ALFAIATARIA",
+  "size": "G2",
+  "stock": 0,
+  "cost": 145.0,
+  "price": 279.9
+ },
+ {
+  "code": "117",
+  "name": "MACAQUINHO CANELADO",
+  "size": "P/PLUS",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "9815",
+  "name": "MACAQUINHO CURTO JEANS",
+  "size": "",
+  "stock": 0,
+  "cost": 159.9,
+  "price": 339.9
+ },
+ {
+  "code": "474",
+  "name": "MACAQUINHO EM VISVOSE BOTÕES",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "498",
+  "name": "MACAQUINHO SAIA DUPLA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "456",
+  "name": "MACAQUINHO VISCOLYCRA",
+  "size": "GG",
+  "stock": -1,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "34",
+  "name": "MACAQUINHOS FOUR WAYS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "41807",
+  "name": "MAX CASACO",
+  "size": "",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 179.9
+ },
+ {
+  "code": "20963",
+  "name": "MAXI SAIA LONGA LINHO COM ELASTANO",
+  "size": "",
+  "stock": -1,
+  "cost": 124.9,
+  "price": 249.9
+ },
+ {
+  "code": "20964",
+  "name": "MAXI SAIA LONGA LINHO COM ELASTANO",
+  "size": "",
+  "stock": -1,
+  "cost": 124.9,
+  "price": 249.9
+ },
+ {
+  "code": "126",
+  "name": "MINI BLAZER",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "46125",
+  "name": "MOCHILA G TRESSE C/ BOLSO GRANDE FRONTAL",
+  "size": "",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.0
+ },
+ {
+  "code": "216",
+  "name": "PANTACOURT FEM CINTURA ALTA LINHO",
+  "size": "36/48",
+  "stock": -3,
+  "cost": 115.0,
+  "price": 224.9
+ },
+ {
+  "code": "9659",
+  "name": "PANTALONA CARGO",
+  "size": "",
+  "stock": 0,
+  "cost": 124.9,
+  "price": 249.9
+ },
+ {
+  "code": "480609",
+  "name": "PANTALONA VIS SARJA",
+  "size": "G",
+  "stock": 0,
+  "cost": 79.9,
+  "price": 159.9
+ },
+ {
+  "code": "480610",
+  "name": "PANTALONA VIS SARJEADA",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "7177",
+  "name": "PARKA",
+  "size": "",
+  "stock": 0,
+  "cost": 159.9,
+  "price": 319.9
+ },
+ {
+  "code": "131",
+  "name": "PARKA ALONGADA COURO FAKE COM FAIXA",
+  "size": "P",
+  "stock": 0,
+  "cost": 199.9,
+  "price": 339.9
+ },
+ {
+  "code": "85603",
+  "name": "PARKA MOLETOM",
+  "size": "P/GG",
+  "stock": -4,
+  "cost": 85.66,
+  "price": 174.9
+ },
+ {
+  "code": "73321",
+  "name": "PARKA PELO AVELUDADO",
+  "size": "",
+  "stock": -5,
+  "cost": 61.04,
+  "price": 139.9
+ },
+ {
+  "code": "4802",
+  "name": "PONCHO LISO",
+  "size": "",
+  "stock": -2,
+  "cost": 89.9,
+  "price": 179.9
+ },
+ {
+  "code": "41805",
+  "name": "PONCHO MOUSSE",
+  "size": "",
+  "stock": -1,
+  "cost": 79.9,
+  "price": 159.9
+ },
+ {
+  "code": "490",
+  "name": "REGATA ALÇA TIRAS",
+  "size": "M/GG",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "59",
+  "name": "REGATA ALFAIATARIA",
+  "size": "P-G3",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "220",
+  "name": "REGATA CLASSICA EM LINHO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 105.0,
+  "price": 209.9
+ },
+ {
+  "code": "27102",
+  "name": "REGATA DEQ QUADRADO EM SUPLEX",
+  "size": "",
+  "stock": 9,
+  "cost": 18.0,
+  "price": 49.9
+ },
+ {
+  "code": "27103",
+  "name": "REGATA DUPLO VIÉS RIBANA",
+  "size": "",
+  "stock": 6,
+  "cost": 22.0,
+  "price": 49.9
+ },
+ {
+  "code": "221",
+  "name": "REGATA EM VISCOSE SARGEADA PLUS PRIME",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "42668",
+  "name": "REGATA ENCORPADA LISTRAS",
+  "size": "",
+  "stock": 1,
+  "cost": 20.0,
+  "price": 49.9
+ },
+ {
+  "code": "37651",
+  "name": "REGATA ESTAMPADA",
+  "size": "",
+  "stock": 0,
+  "cost": 42.32,
+  "price": 99.9
+ },
+ {
+  "code": "42607",
+  "name": "REGATA GRIFE C/ DETALHE",
+  "size": "",
+  "stock": -1,
+  "cost": 25.0,
+  "price": 69.9
+ },
+ {
+  "code": "174",
+  "name": "REGATA LUX CETIM PRETA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "175",
+  "name": "REGATA NATURAL DETALHES OURO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "110",
+  "name": "REGATA PLUS CANELADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "111",
+  "name": "REGATA PLUS RIBANA CANELADA",
+  "size": "PLUS",
+  "stock": -2,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "305",
+  "name": "REGATA PLUS RIBANA CANELADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "70002",
+  "name": "REGATA POLIESTER",
+  "size": "",
+  "stock": 0,
+  "cost": 15.0,
+  "price": 49.9
+ },
+ {
+  "code": "489",
+  "name": "REGATA POLO GOLA PADRE",
+  "size": "M/GG",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "119",
+  "name": "REGATA RENDA DECOTE CAVA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "104798",
+  "name": "REGATA RIBANA",
+  "size": "",
+  "stock": -1,
+  "cost": 35.79,
+  "price": 89.9
+ },
+ {
+  "code": "42606",
+  "name": "REGATA RIBANA GRIFE",
+  "size": "",
+  "stock": -3,
+  "cost": 20.0,
+  "price": 59.9
+ },
+ {
+  "code": "253",
+  "name": "REGATA RIBANA LISTRADA LISAMOR",
+  "size": "PP/GG",
+  "stock": 0,
+  "cost": 49.9,
+  "price": 89.9
+ },
+ {
+  "code": "328",
+  "name": "REGATA RIBANA LISTRAS LISAMOR",
+  "size": "PP/GG",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "69184",
+  "name": "REGATA RIBANA PEDRAS",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 89.9
+ },
+ {
+  "code": "69183",
+  "name": "REGATA RIBANA PLUS",
+  "size": "",
+  "stock": -5,
+  "cost": 25.0,
+  "price": 74.9
+ },
+ {
+  "code": "291",
+  "name": "REGATA SEDA",
+  "size": "",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 64.9
+ },
+ {
+  "code": "420",
+  "name": "REGATA SLIM ALÇA RENDA",
+  "size": "P/GG",
+  "stock": -3,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "107",
+  "name": "REGATA SLIM BASICA CANELADA P/GG",
+  "size": "",
+  "stock": 0,
+  "cost": 22.5,
+  "price": 44.9
+ },
+ {
+  "code": "108",
+  "name": "REGATA SLIM BASICA CANELADA P/GG",
+  "size": "",
+  "stock": 0,
+  "cost": 22.5,
+  "price": 44.9
+ },
+ {
+  "code": "118",
+  "name": "REGATA SLIM GOLA MEDIA CANELADA",
+  "size": "P/GG",
+  "stock": -4,
+  "cost": 22.5,
+  "price": 44.9
+ },
+ {
+  "code": "458",
+  "name": "REGATA TECIDO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 25.0,
+  "price": 49.9
+ },
+ {
+  "code": "459",
+  "name": "REGATA TECIDO PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 59.9
+ },
+ {
+  "code": "71010",
+  "name": "REGATA TULE",
+  "size": "",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 59.9
+ },
+ {
+  "code": "70006",
+  "name": "REGATA VISCOLYCRA",
+  "size": "",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 49.9
+ },
+ {
+  "code": "153",
+  "name": "REGATA VISCOSE",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 39.9
+ },
+ {
+  "code": "69182",
+  "name": "REGATA VISCOSE PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 0.0,
+  "price": 74.9
+ },
+ {
+  "code": "27101",
+  "name": "REGATA ZARA EM SUPLEX",
+  "size": "",
+  "stock": 0,
+  "cost": 18.0,
+  "price": 49.9
+ },
+ {
+  "code": "9743",
+  "name": "RETA FIT",
+  "size": "",
+  "stock": -1,
+  "cost": 109.9,
+  "price": 219.9
+ },
+ {
+  "code": "9738",
+  "name": "RETA PLUS",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "38591",
+  "name": "SAIA ALFAIATARIA CONFORT",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 124.9
+ },
+ {
+  "code": "105289",
+  "name": "SAIA BOHEME DOCE TRAMA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "485",
+  "name": "SAIA COS ALTO COM BOLSO",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 129.9
+ },
+ {
+  "code": "2255",
+  "name": "SAIA COS ALTO COM BOLSO",
+  "size": "M/XG",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 129.9
+ },
+ {
+  "code": "51",
+  "name": "SAIA DE CIRRE",
+  "size": "M-GG",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "105622",
+  "name": "SAIA DOCE TRAMA",
+  "size": "",
+  "stock": 0,
+  "cost": 114.9,
+  "price": 229.9
+ },
+ {
+  "code": "106",
+  "name": "SAIA ENVELOPE",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "1291",
+  "name": "SAIA ENVELOPE PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "69158",
+  "name": "SAIA ENVELOPE PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 119.9
+ },
+ {
+  "code": "295",
+  "name": "SAIA FEM MEDIA CINTURA ALTA BOLSO FACA",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "332",
+  "name": "SAIA FENDI BOTANICO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 145.0,
+  "price": 289.9
+ },
+ {
+  "code": "69143",
+  "name": "SAIA INSPIRAÇÃO FARM",
+  "size": "",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 249.9
+ },
+ {
+  "code": "246",
+  "name": "SAIA LINHO CHARLOTTE",
+  "size": "36-46",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "68710004",
+  "name": "SAIA LONGA",
+  "size": "",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 179.9
+ },
+ {
+  "code": "20879",
+  "name": "SAIA LONGA ABERTA FRENTE",
+  "size": "",
+  "stock": -1,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "68710",
+  "name": "SAIA LONGA CREPE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 179.9
+ },
+ {
+  "code": "69150",
+  "name": "SAIA LONGA ELÁSTICO",
+  "size": "",
+  "stock": -31,
+  "cost": 55.0,
+  "price": 139.9
+ },
+ {
+  "code": "223",
+  "name": "SAIA MARIA ESTAMPADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "356",
+  "name": "SAIA MEDIA CINTURA ALTA LINHO",
+  "size": "36/48",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "69153",
+  "name": "SAIA MID ANA",
+  "size": "",
+  "stock": -1,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "69155",
+  "name": "SAIA MID MONICA",
+  "size": "",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 199.8
+ },
+ {
+  "code": "20883",
+  "name": "SAIA MIDI COURO FAKE",
+  "size": "",
+  "stock": -1,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "357",
+  "name": "SAIA MIDI EM CETIM LISAMOUR",
+  "size": "P/GG PLUS",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 229.9
+ },
+ {
+  "code": "4103",
+  "name": "SAIA MIDI MAITE",
+  "size": "",
+  "stock": -1,
+  "cost": 96.9,
+  "price": 199.9
+ },
+ {
+  "code": "451",
+  "name": "SAIA MIDI MOLETINHO",
+  "size": "G",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "73375",
+  "name": "SAIA MIDI MONTARIA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 34.36,
+  "price": 79.9
+ },
+ {
+  "code": "69142297",
+  "name": "SAIA RENDA DONA",
+  "size": "",
+  "stock": 7,
+  "cost": 65.0,
+  "price": 139.9
+ },
+ {
+  "code": "70003",
+  "name": "SAIA TULE",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 139.9
+ },
+ {
+  "code": "105179",
+  "name": "SAIA VERDE SALVIA FLORAL",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 112.5,
+  "price": 224.9
+ },
+ {
+  "code": "42616",
+  "name": "SAIA VISCOLYCRA LONGA",
+  "size": "",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 79.9
+ },
+ {
+  "code": "73394",
+  "name": "SAIA VISCOSE ESTAMPA DIGITAL P/GG",
+  "size": "",
+  "stock": 0,
+  "cost": 57.45,
+  "price": 114.9
+ },
+ {
+  "code": "46132",
+  "name": "SHOPPING BAG GRAND",
+  "size": "GRANDE",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.0
+ },
+ {
+  "code": "46186",
+  "name": "SHOPPING BAG GRANDE COM GRANDE PORTA NOTEBOOK",
+  "size": "",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.9
+ },
+ {
+  "code": "20970",
+  "name": "SHORTS FEM MEDIO SEMI HOT PANTS",
+  "size": "",
+  "stock": -1,
+  "cost": 112.9,
+  "price": 225.0
+ },
+ {
+  "code": "342",
+  "name": "SHORTS FEMININO JOGGER IZABEL",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "343",
+  "name": "SHORTS FEMININO JOGGER IZABEL PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "335",
+  "name": "SHORTS JOGGER LINHO AZALEIAP/PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "37670",
+  "name": "SHORTS LINHO",
+  "size": "",
+  "stock": -1,
+  "cost": 60.48,
+  "price": 159.9
+ },
+ {
+  "code": "70016",
+  "name": "SHORTS PLUS LINHO",
+  "size": "",
+  "stock": -1,
+  "cost": 36.0,
+  "price": 99.9
+ },
+ {
+  "code": "115",
+  "name": "SHORTS PLUS RIBANA CANELADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "300",
+  "name": "SHORTS SAIA FEM LINHO COM ELASTANO COR CRU",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "294",
+  "name": "SHORTS SAIA FEM LINHO COM ELASTANO PRETO",
+  "size": "",
+  "stock": -1,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "9771",
+  "name": "SHORTS SAIA LINHO",
+  "size": "",
+  "stock": 0,
+  "cost": 129.9,
+  "price": 259.9
+ },
+ {
+  "code": "311",
+  "name": "SHORTS TP VISCOSE ESTAMPADA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 62.5,
+  "price": 124.9
+ },
+ {
+  "code": "38717",
+  "name": "SHORTS VISCOLINHO",
+  "size": "",
+  "stock": 0,
+  "cost": 50.39,
+  "price": 129.9
+ },
+ {
+  "code": "70011",
+  "name": "SHORTS VISCOLYCRA",
+  "size": "",
+  "stock": 0,
+  "cost": 18.0,
+  "price": 49.9
+ },
+ {
+  "code": "9679",
+  "name": "SKINNY LARA PLS UP",
+  "size": "PLUS",
+  "stock": -2,
+  "cost": 139.9,
+  "price": 279.9
+ },
+ {
+  "code": "130",
+  "name": "SOBRETUDO RAFREE",
+  "size": "G",
+  "stock": 0,
+  "cost": 199.9,
+  "price": 399.9
+ },
+ {
+  "code": "105145",
+  "name": "T-SHIRT DOCE TRAMA",
+  "size": "",
+  "stock": -2,
+  "cost": 38.7,
+  "price": 89.9
+ },
+ {
+  "code": "70004",
+  "name": "T-SHIRT M/G",
+  "size": "",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 59.9
+ },
+ {
+  "code": "38610",
+  "name": "T-SHIRT MEIA MALHA",
+  "size": "",
+  "stock": 0,
+  "cost": 33.75,
+  "price": 69.9
+ },
+ {
+  "code": "70001",
+  "name": "T-SHIRT OVER SIZED",
+  "size": "",
+  "stock": -3,
+  "cost": 30.0,
+  "price": 79.9
+ },
+ {
+  "code": "113",
+  "name": "TEE SHIRT MEIA MALHA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 69.9
+ },
+ {
+  "code": "121",
+  "name": "TEE SHIRT MEIA MALHA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 30.0,
+  "price": 54.9
+ },
+ {
+  "code": "6129",
+  "name": "TERMICA",
+  "size": "",
+  "stock": -1,
+  "cost": 41.6,
+  "price": 89.9
+ },
+ {
+  "code": "6481",
+  "name": "TERMICA",
+  "size": "",
+  "stock": 0,
+  "cost": 44.9,
+  "price": 89.9
+ },
+ {
+  "code": "6484",
+  "name": "TERMICA",
+  "size": "",
+  "stock": 0,
+  "cost": 29.67,
+  "price": 79.9
+ },
+ {
+  "code": "69142037",
+  "name": "TERMICA",
+  "size": "",
+  "stock": 0,
+  "cost": 29.67,
+  "price": 79.9
+ },
+ {
+  "code": "6483",
+  "name": "TERMICA DECOTE REDONDO",
+  "size": "",
+  "stock": 0,
+  "cost": 29.67,
+  "price": 79.9
+ },
+ {
+  "code": "6539",
+  "name": "TERMICA PLUS",
+  "size": "",
+  "stock": -3,
+  "cost": 42.42,
+  "price": 89.9
+ },
+ {
+  "code": "6537",
+  "name": "TERMICA PLUS GOLA REDONDO",
+  "size": "",
+  "stock": -4,
+  "cost": 31.37,
+  "price": 79.9
+ },
+ {
+  "code": "4480813",
+  "name": "TOP LISAMOUR",
+  "size": "",
+  "stock": 0,
+  "cost": 24.9,
+  "price": 49.9
+ },
+ {
+  "code": "46101",
+  "name": "TRANSVERSAL G COM ALÇA",
+  "size": "GRANDE",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.0
+ },
+ {
+  "code": "69105",
+  "name": "TRECH COAT",
+  "size": "",
+  "stock": 0,
+  "cost": 239.9,
+  "price": 479.9
+ },
+ {
+  "code": "105506",
+  "name": "VESTIDO",
+  "size": "",
+  "stock": 0,
+  "cost": 219.9,
+  "price": 459.9
+ },
+ {
+  "code": "202095",
+  "name": "VESTIDO 2 NUANCES",
+  "size": "",
+  "stock": 0,
+  "cost": 101.75,
+  "price": 239.9
+ },
+ {
+  "code": "449",
+  "name": "VESTIDO 3 MARIAS NANCI",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "374",
+  "name": "VESTIDO ADELE",
+  "size": "GG/G1",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 169.9
+ },
+ {
+  "code": "40",
+  "name": "VESTIDO AIR LOW LISO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 199.9
+ },
+ {
+  "code": "69185",
+  "name": "VESTIDO ALÇA INSPIRAÇÃO",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 249.9
+ },
+ {
+  "code": "7129",
+  "name": "VESTIDO ALFAIATARIA",
+  "size": "",
+  "stock": -2,
+  "cost": 114.9,
+  "price": 229.9
+ },
+ {
+  "code": "25",
+  "name": "VESTIDO ALFAIATARIA RISCA DE PLUS GIZ",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "395",
+  "name": "VESTIDO ALINE",
+  "size": "GG/XGG",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "88",
+  "name": "VESTIDO AMARRAÇÃO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "105321",
+  "name": "VESTIDO AQUARELA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "105705",
+  "name": "VESTIDO ARABESCOS",
+  "size": "",
+  "stock": 0,
+  "cost": 252.1,
+  "price": 499.9
+ },
+ {
+  "code": "69142126",
+  "name": "VESTIDO BICOLOR",
+  "size": "",
+  "stock": 0,
+  "cost": 44.0,
+  "price": 139.9
+ },
+ {
+  "code": "87",
+  "name": "VESTIDO BICOLOR EM VISCOLYCRA PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "69175",
+  "name": "VESTIDO BICOLOR LISTRAS",
+  "size": "",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 149.9
+ },
+ {
+  "code": "3007",
+  "name": "VESTIDO BICOLOR MIDI",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 129.9
+ },
+ {
+  "code": "105288",
+  "name": "VESTIDO BOHEME",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 180.0,
+  "price": 319.9
+ },
+ {
+  "code": "69160",
+  "name": "VESTIDO BOTÃO VISCO",
+  "size": "",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 134.9
+ },
+ {
+  "code": "496",
+  "name": "VESTIDO BOTÕES JUSTINA",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "105419",
+  "name": "VESTIDO CAFÉ/VERDE",
+  "size": "",
+  "stock": 0,
+  "cost": 169.9,
+  "price": 349.9
+ },
+ {
+  "code": "201968",
+  "name": "VESTIDO CAMURÇA STRIPES",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "405",
+  "name": "VESTIDO CANELADO CURTO VISC COM ELASTANO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "29",
+  "name": "VESTIDO CANELADO DE VISCOSE COM ELASTANO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 115.9
+ },
+ {
+  "code": "386",
+  "name": "VESTIDO CARRA",
+  "size": "P/G",
+  "stock": 0,
+  "cost": 220.0,
+  "price": 419.9
+ },
+ {
+  "code": "376",
+  "name": "VESTIDO CELINE",
+  "size": "GG/G1",
+  "stock": -3,
+  "cost": 89.9,
+  "price": 169.9
+ },
+ {
+  "code": "69142114",
+  "name": "VESTIDO CHEMISE",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 239.9
+ },
+ {
+  "code": "1434",
+  "name": "VESTIDO CIGANINHA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 159.9
+ },
+ {
+  "code": "69192",
+  "name": "VESTIDO CIGANINHA",
+  "size": "",
+  "stock": -2,
+  "cost": 65.0,
+  "price": 169.9
+ },
+ {
+  "code": "69199",
+  "name": "VESTIDO CIGANINHA CURTO",
+  "size": "",
+  "stock": -6,
+  "cost": 60.0,
+  "price": 169.9
+ },
+ {
+  "code": "69198",
+  "name": "VESTIDO CIGANINHA LONGO",
+  "size": "",
+  "stock": -19,
+  "cost": 80.0,
+  "price": 219.9
+ },
+ {
+  "code": "90",
+  "name": "VESTIDO CIGANINHA PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "397",
+  "name": "VESTIDO CIGANINHA VISCOLIGHT",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "69172",
+  "name": "VESTIDO CIGANINHA VISCOLYCRA",
+  "size": "",
+  "stock": -2,
+  "cost": 45.0,
+  "price": 149.9
+ },
+ {
+  "code": "202026",
+  "name": "VESTIDO CLASSIC DYE BOHO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 173.0,
+  "price": 344.9
+ },
+ {
+  "code": "61062000",
+  "name": "VESTIDO CONHAQUE MOLETINHO",
+  "size": "",
+  "stock": 0,
+  "cost": 114.36,
+  "price": 259.9
+ },
+ {
+  "code": "202120",
+  "name": "VESTIDO CONHAQUE TECIDO",
+  "size": "",
+  "stock": -2,
+  "cost": 234.64,
+  "price": 469.9
+ },
+ {
+  "code": "3008",
+  "name": "VESTIDO COSTURA PESPONTA MIDI",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 129.9
+ },
+ {
+  "code": "62",
+  "name": "VESTIDO CREPE",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "48",
+  "name": "VESTIDO CREPE VICTORIA PRETO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "394",
+  "name": "VESTIDO CRISTINA",
+  "size": "M",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "202124",
+  "name": "VESTIDO CURTO 25/26",
+  "size": "",
+  "stock": 0,
+  "cost": 84.29,
+  "price": 199.9
+ },
+ {
+  "code": "400",
+  "name": "VESTIDO CURTO BABADOS",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "433",
+  "name": "VESTIDO CURTO CREPE CEREJA P/GG ROSA",
+  "size": "",
+  "stock": -1,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "439",
+  "name": "VESTIDO CURTO CREPE CEREJA P/GG ROSA",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "480",
+  "name": "VESTIDO CURTO DECOTE PRINCESA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "258",
+  "name": "VESTIDO CURTO DECOTE QUADRADO",
+  "size": "",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "379",
+  "name": "VESTIDO CURTO DECOTE V",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 89.99,
+  "price": 159.9
+ },
+ {
+  "code": "163",
+  "name": "VESTIDO CURTO DISMAEL",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "44",
+  "name": "VESTIDO CURTO EM VISCOSE",
+  "size": "P-GG",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "69204",
+  "name": "VESTIDO CURTO EM VISCOSE",
+  "size": "",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 129.9
+ },
+ {
+  "code": "42662",
+  "name": "VESTIDO CURTO ESTAMPADO VISCOSE",
+  "size": "",
+  "stock": 6,
+  "cost": 33.3,
+  "price": 99.9
+ },
+ {
+  "code": "70005",
+  "name": "VESTIDO CURTO INSPIRAÇÃO",
+  "size": "",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 199.9
+ },
+ {
+  "code": "467",
+  "name": "VESTIDO CURTO INSPIRAÇÃO FARM",
+  "size": "P/M",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "172",
+  "name": "VESTIDO CURTO M TRICOT",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 79.9,
+  "price": 144.6
+ },
+ {
+  "code": "309",
+  "name": "VESTIDO CURTO MALHA CREPE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 68.0,
+  "price": 134.9
+ },
+ {
+  "code": "432",
+  "name": "VESTIDO CURTO MALHA CREPE CEREJA ROSA",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "310",
+  "name": "VESTIDO CURTO MALHA LINHO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "165",
+  "name": "VESTIDO CURTO PLUS",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "105572",
+  "name": "VESTIDO CURTO REGATA",
+  "size": "",
+  "stock": -1,
+  "cost": 147.34,
+  "price": 349.9
+ },
+ {
+  "code": "440",
+  "name": "VESTIDO CURTO TP VISCOSE CEREJA ROSA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 129.9
+ },
+ {
+  "code": "257",
+  "name": "VESTIDO CURTO TRANSPASSADO BUSTO",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "424",
+  "name": "VESTIDO CURTO VISCOSE CREPE",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 69.9,
+  "price": 119.9
+ },
+ {
+  "code": "202089",
+  "name": "VESTIDO DEC V LONGO",
+  "size": "",
+  "stock": -1,
+  "cost": 145.4,
+  "price": 349.9
+ },
+ {
+  "code": "70007",
+  "name": "VESTIDO DEC V REGATA",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 159.9
+ },
+ {
+  "code": "447",
+  "name": "VESTIDO DECOTE PRINCESA NANCI",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "416",
+  "name": "VESTIDO DECOTE V COM BOTÕES",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "1900",
+  "name": "VESTIDO DECOTE V CURTO",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 60.0,
+  "price": 169.9
+ },
+ {
+  "code": "2176",
+  "name": "VESTIDO DECOTE V LONGO",
+  "size": "PLUS",
+  "stock": -8,
+  "cost": 75.0,
+  "price": 219.9
+ },
+ {
+  "code": "177",
+  "name": "VESTIDO DOCE TRABA VERDE BAMBU",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "41",
+  "name": "VESTIDO DUNA MULA MANCA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 162.5
+ },
+ {
+  "code": "42660",
+  "name": "VESTIDO ELANCA JUSTO",
+  "size": "",
+  "stock": 1,
+  "cost": 33.3,
+  "price": 89.9
+ },
+ {
+  "code": "431",
+  "name": "VESTIDO EM MALHA CREPE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "38720",
+  "name": "VESTIDO EM VISCOLINHO",
+  "size": "",
+  "stock": -1,
+  "cost": 90.24,
+  "price": 219.9
+ },
+ {
+  "code": "69",
+  "name": "VESTIDO EM VISCOLYCRA BALI CURTO",
+  "size": "GG",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "78",
+  "name": "VESTIDO EM VISCOLYCRA BALI LONGO",
+  "size": "M-G",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 129.9
+ },
+ {
+  "code": "77",
+  "name": "VESTIDO EM VISCOLYCRA BALI LONGO PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "36",
+  "name": "VESTIDO EM VISCOSE",
+  "size": "M",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "38708",
+  "name": "VESTIDO EM VISCOSE DIGITAL",
+  "size": "",
+  "stock": -1,
+  "cost": 95.79,
+  "price": 229.9
+ },
+ {
+  "code": "50",
+  "name": "VESTIDO EM VISCOSE LONGO",
+  "size": "M-GG",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "225",
+  "name": "VESTIDO EM VISCOSE LONGO REGATA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "262",
+  "name": "VESTIDO ENVELOPE CURTO",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "3009",
+  "name": "VESTIDO ESTAMPADO DEC RED",
+  "size": "",
+  "stock": -1,
+  "cost": 70.0,
+  "price": 129.9
+ },
+ {
+  "code": "381",
+  "name": "VESTIDO ESTILO FARM",
+  "size": "UNICO",
+  "stock": -1,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "480607",
+  "name": "VESTIDO ESTILO FARM COM MANGA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "460",
+  "name": "VESTIDO ESTILO FARM PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "353",
+  "name": "VESTIDO FARM ESTILO",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "408",
+  "name": "VESTIDO FEM LONGO ALÇA TRANSPASSE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 179.9,
+  "price": 319.91
+ },
+ {
+  "code": "410",
+  "name": "VESTIDO FEM LONGO ALÇA TRANSPASSE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 179.9,
+  "price": 319.9
+ },
+ {
+  "code": "409",
+  "name": "VESTIDO FEM MEDIO ALÇA ILHOS P/XG LINHO COR CRU",
+  "size": "",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "69173",
+  "name": "VESTIDO FESTA AMARELO",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 199.9
+ },
+ {
+  "code": "16",
+  "name": "VESTIDO FESTA CURTO",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "70017",
+  "name": "VESTIDO FESTA MARRANT CURTO",
+  "size": "",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 224.9
+ },
+ {
+  "code": "414",
+  "name": "VESTIDO FESTAS 2024",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 140.0,
+  "price": 279.9
+ },
+ {
+  "code": "365",
+  "name": "VESTIDO FIO TOMARA QUE CAIA UNICO",
+  "size": "",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 186.5
+ },
+ {
+  "code": "42658",
+  "name": "VESTIDO FLORAL MIDI",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 199.9
+ },
+ {
+  "code": "69174",
+  "name": "VESTIDO FLORES FESTA",
+  "size": "",
+  "stock": 0,
+  "cost": 55.0,
+  "price": 179.9
+ },
+ {
+  "code": "3010",
+  "name": "VESTIDO GEOMETRICO MIDI",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 129.9
+ },
+ {
+  "code": "278",
+  "name": "VESTIDO GIL VISCOSE SARJEADA",
+  "size": "",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "202111",
+  "name": "VESTIDO GIZ BOTANICAL",
+  "size": "",
+  "stock": 0,
+  "cost": 116.3,
+  "price": 239.9
+ },
+ {
+  "code": "202121",
+  "name": "VESTIDO GIZ BOTANICAL",
+  "size": "",
+  "stock": -2,
+  "cost": 179.35,
+  "price": 399.9
+ },
+ {
+  "code": "384",
+  "name": "VESTIDO GOLA ALTA CURTO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 89.99,
+  "price": 179.9
+ },
+ {
+  "code": "385",
+  "name": "VESTIDO GOLA ALTA LONGO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "2173",
+  "name": "VESTIDO GOLA ALTA LONGO",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "457",
+  "name": "VESTIDO INDIANO",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "468",
+  "name": "VESTIDO INSPIRAÇÃO FARM",
+  "size": "P/M",
+  "stock": 0,
+  "cost": 99.9,
+  "price": 179.9
+ },
+ {
+  "code": "69142",
+  "name": "VESTIDO INSPIRAÇÃO FARM",
+  "size": "",
+  "stock": 0,
+  "cost": 136.67,
+  "price": 379.9
+ },
+ {
+  "code": "69186",
+  "name": "VESTIDO INSPIRAÇÃO MANGA",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 249.9
+ },
+ {
+  "code": "41802",
+  "name": "VESTIDO JANAINA TANARA",
+  "size": "",
+  "stock": -1,
+  "cost": 119.9,
+  "price": 239.9
+ },
+ {
+  "code": "329",
+  "name": "VESTIDO JENS MARI",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "330",
+  "name": "VESTIDO JENS MIDI KATHERINE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 115.0,
+  "price": 229.9
+ },
+ {
+  "code": "463",
+  "name": "VESTIDO JUSTINA COM BOLSO",
+  "size": "M/GG",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 179.9
+ },
+ {
+  "code": "23",
+  "name": "VESTIDO KELLEN",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 140.0,
+  "price": 279.9
+ },
+ {
+  "code": "478",
+  "name": "VESTIDO KIMONO",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "69206",
+  "name": "VESTIDO LASTEX BUSTO",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 199.9
+ },
+ {
+  "code": "264",
+  "name": "VESTIDO LESE",
+  "size": "",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "70008",
+  "name": "VESTIDO LESE",
+  "size": "",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 259.9
+ },
+ {
+  "code": "331",
+  "name": "VESTIDO LIHNO GISELE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 115.0,
+  "price": 229.9
+ },
+ {
+  "code": "70014",
+  "name": "VESTIDO LINHÃO PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 88.0,
+  "price": 239.9
+ },
+ {
+  "code": "337",
+  "name": "VESTIDO LINHO ALDA",
+  "size": "G/GG",
+  "stock": 0,
+  "cost": 95.0,
+  "price": 189.9
+ },
+ {
+  "code": "418",
+  "name": "VESTIDO LINHO COSTAS ABERTAS",
+  "size": "P",
+  "stock": 0,
+  "cost": 199.9,
+  "price": 379.9
+ },
+ {
+  "code": "9956",
+  "name": "VESTIDO LINHO LIVIA",
+  "size": "",
+  "stock": 0,
+  "cost": 199.9,
+  "price": 399.9
+ },
+ {
+  "code": "413",
+  "name": "VESTIDO LINHO LONGO COM BOLSO",
+  "size": "G",
+  "stock": 0,
+  "cost": 220.0,
+  "price": 419.9
+ },
+ {
+  "code": "275",
+  "name": "VESTIDO LINHO MIDI",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "407",
+  "name": "VESTIDO LINHO MULA MANCA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 179.9,
+  "price": 319.9
+ },
+ {
+  "code": "105651",
+  "name": "VESTIDO LINHOVESTIDO LINHO",
+  "size": "",
+  "stock": -2,
+  "cost": 198.75,
+  "price": 399.9
+ },
+ {
+  "code": "15",
+  "name": "VESTIDO LIPO",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 199.9
+ },
+ {
+  "code": "69142117",
+  "name": "VESTIDO LISTRAS LAT. MOLETINHO",
+  "size": "",
+  "stock": 0,
+  "cost": 55.0,
+  "price": 169.9
+ },
+ {
+  "code": "69171",
+  "name": "VESTIDO LISTRAS LONGO",
+  "size": "",
+  "stock": 0,
+  "cost": 55.0,
+  "price": 159.9
+ },
+ {
+  "code": "378",
+  "name": "VESTIDO LONGO BOTÃO PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "27",
+  "name": "VESTIDO LONGO CANELADO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 162.9
+ },
+ {
+  "code": "3005",
+  "name": "VESTIDO LONGO CIGANINHA ELIS",
+  "size": "",
+  "stock": -5,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "69142115",
+  "name": "VESTIDO LONGO DEC V",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 239.9
+ },
+ {
+  "code": "42656",
+  "name": "VESTIDO LONGO DEC. PRINCESA",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 219.9
+ },
+ {
+  "code": "69196",
+  "name": "VESTIDO LONGO DEC. V",
+  "size": "",
+  "stock": -2,
+  "cost": 80.0,
+  "price": 239.9
+ },
+ {
+  "code": "382",
+  "name": "VESTIDO LONGO ESTILO FARM",
+  "size": "P/M",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "453",
+  "name": "VESTIDO LONGO ESTILO FARM",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 199.9,
+  "price": 289.9
+ },
+ {
+  "code": "387",
+  "name": "VESTIDO LONGO FLUIDO",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 169.9
+ },
+ {
+  "code": "42698",
+  "name": "VESTIDO LONGO GRAZI",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 239.9
+ },
+ {
+  "code": "42700",
+  "name": "VESTIDO LONGO GRAZI",
+  "size": "",
+  "stock": 6,
+  "cost": 89.9,
+  "price": 199.9
+ },
+ {
+  "code": "69148",
+  "name": "VESTIDO LONGO LYCRA",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 219.9
+ },
+ {
+  "code": "430",
+  "name": "VESTIDO LONGO MALHA CREPE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "375",
+  "name": "VESTIDO LONGO REGATA COM BABADO",
+  "size": "PLUS",
+  "stock": -2,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "464",
+  "name": "VESTIDO LONGO RETATA",
+  "size": "P/M",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 189.9
+ },
+ {
+  "code": "43",
+  "name": "VESTIDO LONGO TCCS",
+  "size": "P-G",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "437",
+  "name": "VESTIDO LONGO TP VISCOSE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 72.45,
+  "price": 144.9
+ },
+ {
+  "code": "69154",
+  "name": "VESTIDO LONGO TULE PLUS",
+  "size": "",
+  "stock": -4,
+  "cost": 80.0,
+  "price": 239.9
+ },
+ {
+  "code": "396",
+  "name": "VESTIDO LONGO VISCOSE REGATA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 194.9
+ },
+ {
+  "code": "71013",
+  "name": "VESTIDO LUREX REGATA",
+  "size": "",
+  "stock": 0,
+  "cost": 55.0,
+  "price": 149.9
+ },
+ {
+  "code": "46",
+  "name": "VESTIDO LUXO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 149.9
+ },
+ {
+  "code": "49",
+  "name": "VESTIDO LYCRA ANTONELLA",
+  "size": "P-G",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 189.9
+ },
+ {
+  "code": "54",
+  "name": "VESTIDO MALHA CANELADA",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 79.9,
+  "price": 139.9
+ },
+ {
+  "code": "67",
+  "name": "VESTIDO MALHA PARIS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "169",
+  "name": "VESTIDO MANGA MORCEGO",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "105606",
+  "name": "VESTIDO MANGA MORCEGO",
+  "size": "",
+  "stock": 0,
+  "cost": 93.02,
+  "price": 224.9
+ },
+ {
+  "code": "105645",
+  "name": "VESTIDO MARINHO/CONHEQUE",
+  "size": "",
+  "stock": -1,
+  "cost": 169.9,
+  "price": 339.9
+ },
+ {
+  "code": "105479",
+  "name": "VESTIDO MARINHO/GIZ",
+  "size": "",
+  "stock": 0,
+  "cost": 113.39,
+  "price": 259.9
+ },
+ {
+  "code": "411",
+  "name": "VESTIDO MIDI 3 MARIAS COM BOTÕES CLARO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "465",
+  "name": "VESTIDO MIDI BOTÕES",
+  "size": "M/GG",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "85602",
+  "name": "VESTIDO MIDI CANELADO",
+  "size": "",
+  "stock": 0,
+  "cost": 89.77,
+  "price": 179.9
+ },
+ {
+  "code": "316",
+  "name": "VESTIDO MIDI CANELADO COTTON",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 62.5,
+  "price": 124.9
+ },
+ {
+  "code": "28",
+  "name": "VESTIDO MIDI CANELADO DE VISCOSE COM ELASTANO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 115.9
+ },
+ {
+  "code": "30",
+  "name": "VESTIDO MIDI CANELADO PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 144.9
+ },
+ {
+  "code": "83",
+  "name": "VESTIDO MIDI COM BOLSOS",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "164",
+  "name": "VESTIDO MIDI DUNA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "57",
+  "name": "VESTIDO MIDI EM VISCOSE ESTAMPADA",
+  "size": "P-GG",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 234.9
+ },
+ {
+  "code": "473",
+  "name": "VESTIDO MIDI ESTAMPADO",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 95.0,
+  "price": 179.9
+ },
+ {
+  "code": "497",
+  "name": "VESTIDO MIDI JUSTINA",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "2212",
+  "name": "VESTIDO MIDI LAÇO OMBRO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "22",
+  "name": "VESTIDO MIDI M. TRICOT VISCOSE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 145.9
+ },
+ {
+  "code": "2177",
+  "name": "VESTIDO MIDI MARRANT",
+  "size": "",
+  "stock": 2,
+  "cost": 85.0,
+  "price": 199.9
+ },
+ {
+  "code": "69157",
+  "name": "VESTIDO MIDI NANCI",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 179.9
+ },
+ {
+  "code": "377",
+  "name": "VESTIDO MIDI PLUS DECOTE V",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "69156",
+  "name": "VESTIDO MIDI REGATA",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 179.9
+ },
+ {
+  "code": "178",
+  "name": "VESTIDO MIDI REGATA DOCE TRAMA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 174.9
+ },
+ {
+  "code": "31",
+  "name": "VESTIDO MIDI TCCS",
+  "size": "P-M",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "429",
+  "name": "VESTIDO MIDI TP VISCOSE ESTAMPADO",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 82.5,
+  "price": 164.9
+ },
+ {
+  "code": "438",
+  "name": "VESTIDO MIDI TP VISCOSE ESTAMPADO CEREJA ROSA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 169.9
+ },
+ {
+  "code": "42621",
+  "name": "VESTIDO MIDI TULE C/ FORRO",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 179.9
+ },
+ {
+  "code": "73384",
+  "name": "VESTIDO MIDI VISC",
+  "size": "P/GG",
+  "stock": -1,
+  "cost": 77.97,
+  "price": 155.9
+ },
+ {
+  "code": "69142105",
+  "name": "VESTIDO MIDI VISCO 2025",
+  "size": "",
+  "stock": -8,
+  "cost": 38.0,
+  "price": 139.9
+ },
+ {
+  "code": "428",
+  "name": "VESTIDO MIDI VISCOSE TRAB CEREJA ROSA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "366",
+  "name": "VESTIDO MIDI VISCOSE TRABALHADA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "436",
+  "name": "VESTIDO MIDI VISCOSE TRABALHADA",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "401",
+  "name": "VESTIDO MIDITIP VISCOSE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 169.9
+ },
+ {
+  "code": "273",
+  "name": "VESTIDO MIL FORMAS SOCIAL",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "202118",
+  "name": "VESTIDO MOLETINHO LISAMOUR",
+  "size": "",
+  "stock": 0,
+  "cost": 126.06,
+  "price": 269.9
+ },
+ {
+  "code": "56",
+  "name": "VESTIDO MOLETINHO ML",
+  "size": "M",
+  "stock": -1,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "85",
+  "name": "VESTIDO MORCEGO",
+  "size": "PLUS",
+  "stock": -3,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "45",
+  "name": "VESTIDO MORCEGO VISCOSE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "3031",
+  "name": "VESTIDO MULA MANCA COM MANGA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "477",
+  "name": "VESTIDO MULA MANCA DETALHE 38/46 OMBRO",
+  "size": "",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "2163",
+  "name": "VESTIDO MULA MANCA PLUS",
+  "size": "PLUS",
+  "stock": -1,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "69142106",
+  "name": "VESTIDO MULLET VISCO",
+  "size": "",
+  "stock": 0,
+  "cost": 35.0,
+  "price": 129.9
+ },
+ {
+  "code": "168",
+  "name": "VESTIDO NATALIA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "70000",
+  "name": "VESTIDO NULA MANGA CURTO",
+  "size": "",
+  "stock": 0,
+  "cost": 55.0,
+  "price": 159.9
+ },
+ {
+  "code": "105603",
+  "name": "VESTIDO ORGANIC",
+  "size": "",
+  "stock": 0,
+  "cost": 215.24,
+  "price": 449.9
+ },
+ {
+  "code": "24",
+  "name": "VESTIDO PAETE",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 149.9
+ },
+ {
+  "code": "470",
+  "name": "VESTIDO PIPOCA DECOTE LAÇO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "472",
+  "name": "VESTIDO PIPOCA DECOTE PRINCESA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "69151",
+  "name": "VESTIDO PLUS DEC V",
+  "size": "",
+  "stock": -3,
+  "cost": 75.0,
+  "price": 219.9
+ },
+ {
+  "code": "359",
+  "name": "VESTIDO PLUS DECOTE BOTOES PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "360",
+  "name": "VESTIDO PLUS GOLA PADRE DECOTE V",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "362",
+  "name": "VESTIDO PLUS HEVELIN",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "69142125",
+  "name": "VESTIDO PLUS PESPONTO",
+  "size": "",
+  "stock": 0,
+  "cost": 47.0,
+  "price": 149.9
+ },
+ {
+  "code": "69142123",
+  "name": "VESTIDO PLUS REGATA",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 199.9
+ },
+ {
+  "code": "105538",
+  "name": "VESTIDO PLUS REGATA RIBANA",
+  "size": "",
+  "stock": 0,
+  "cost": 126.01,
+  "price": 269.96
+ },
+ {
+  "code": "105584",
+  "name": "VESTIDO POA",
+  "size": "",
+  "stock": 0,
+  "cost": 132.79,
+  "price": 279.9
+ },
+ {
+  "code": "105473",
+  "name": "VESTIDO PRETO",
+  "size": "",
+  "stock": 0,
+  "cost": 155.1,
+  "price": 349.9
+ },
+ {
+  "code": "201985",
+  "name": "VESTIDO PRETO FLORES",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 100.0,
+  "price": 199.9
+ },
+ {
+  "code": "69142244",
+  "name": "VESTIDO PRETO UN",
+  "size": "",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 49.9
+ },
+ {
+  "code": "444",
+  "name": "VESTIDO PRIMAVERA VISCOLINHO",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "69180",
+  "name": "VESTIDO REGATA LINHO EST.",
+  "size": "",
+  "stock": 0,
+  "cost": 88.0,
+  "price": 249.9
+ },
+ {
+  "code": "69142127",
+  "name": "VESTIDO REGATA BICOLOR",
+  "size": "",
+  "stock": 0,
+  "cost": 43.0,
+  "price": 129.9
+ },
+ {
+  "code": "452",
+  "name": "VESTIDO REGATA CORSELETE COSTAS",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "105593",
+  "name": "VESTIDO REGATA CURTO",
+  "size": "",
+  "stock": -1,
+  "cost": 70.71,
+  "price": 169.9
+ },
+ {
+  "code": "347",
+  "name": "VESTIDO REGATA EM VISCOLINHO",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "69142113",
+  "name": "VESTIDO REGATA EST. 2025",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 229.9
+ },
+ {
+  "code": "69146",
+  "name": "VESTIDO REGATA FLORES",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 219.9
+ },
+ {
+  "code": "263",
+  "name": "VESTIDO REGATA GOLA ALTA LONGO",
+  "size": "",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "69203",
+  "name": "VESTIDO REGATA LONGO TULE",
+  "size": "",
+  "stock": -6,
+  "cost": 80.0,
+  "price": 219.9
+ },
+ {
+  "code": "37666",
+  "name": "VESTIDO REGATA MIDI",
+  "size": "",
+  "stock": 0,
+  "cost": 113.95,
+  "price": 269.9
+ },
+ {
+  "code": "42604",
+  "name": "VESTIDO REGATA MIDI FLORAL",
+  "size": "",
+  "stock": -1,
+  "cost": 75.0,
+  "price": 219.9
+ },
+ {
+  "code": "466",
+  "name": "VESTIDO REGATA MIDI PONTAS UNICO",
+  "size": "",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 189.9
+ },
+ {
+  "code": "42667",
+  "name": "VESTIDO REGATA PLUS FLORAL",
+  "size": "",
+  "stock": 1,
+  "cost": 65.0,
+  "price": 169.9
+ },
+ {
+  "code": "349",
+  "name": "VESTIDO REGATA RIBANA",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 44.0,
+  "price": 86.9
+ },
+ {
+  "code": "350",
+  "name": "VESTIDO REGATA RIBANA",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "42666",
+  "name": "VESTIDO REGATA SLIM FLORAL",
+  "size": "",
+  "stock": -2,
+  "cost": 60.0,
+  "price": 169.9
+ },
+ {
+  "code": "69161",
+  "name": "VESTIDO REGATA VISCO CURTO",
+  "size": "",
+  "stock": -1,
+  "cost": 35.0,
+  "price": 99.9
+ },
+ {
+  "code": "70015",
+  "name": "VESTIDO REGATA VISCOLINHO",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 199.9
+ },
+ {
+  "code": "65",
+  "name": "VESTIDO REGATA VISCOLYCRA UNICO LONGO",
+  "size": "",
+  "stock": 0,
+  "cost": 69.9,
+  "price": 124.9
+ },
+ {
+  "code": "86",
+  "name": "VESTIDO REGATA VISCOLYCRA PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "3012",
+  "name": "VESTIDO REGATA VISCOSE",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 95.0,
+  "price": 219.9
+ },
+ {
+  "code": "69181",
+  "name": "VESTIDO REGATA VISCOSE",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 199.9
+ },
+ {
+  "code": "17",
+  "name": "VESTIDO REGATA VISCOSE CURTO",
+  "size": "M-GG",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "42619",
+  "name": "VESTIDO REGATA VISCOSE MAQ.",
+  "size": "",
+  "stock": -1,
+  "cost": 65.0,
+  "price": 179.9
+ },
+ {
+  "code": "69205",
+  "name": "VESTIDO REGATÃO VISCOSE",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 149.9
+ },
+ {
+  "code": "462",
+  "name": "VESTIDO REGTA ESTAMPADO",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "71005",
+  "name": "VESTIDO RIBANA CURTO",
+  "size": "",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 119.9
+ },
+ {
+  "code": "104811",
+  "name": "VESTIDO RIBANA MIDI",
+  "size": "",
+  "stock": -1,
+  "cost": 72.65,
+  "price": 159.9
+ },
+ {
+  "code": "351",
+  "name": "VESTIDO RIBANA POLO",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 54.0,
+  "price": 98.0
+ },
+ {
+  "code": "166",
+  "name": "VESTIDO SAIA PLISSADA",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "47",
+  "name": "VESTIDO SALOPETE LISTRAS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "288",
+  "name": "VESTIDO SEDA PELE DE PESSEGO",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 259.9
+ },
+ {
+  "code": "105559",
+  "name": "VESTIDO SELVA",
+  "size": "",
+  "stock": -1,
+  "cost": 84.29,
+  "price": 199.9
+ },
+ {
+  "code": "105573",
+  "name": "VESTIDO SELVA",
+  "size": "",
+  "stock": 0,
+  "cost": 93.02,
+  "price": 219.9
+ },
+ {
+  "code": "80",
+  "name": "VESTIDO SENHORINHA PLUS",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "79",
+  "name": "VESTIDO SENHORINHA SP",
+  "size": "P-G",
+  "stock": 0,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "383",
+  "name": "VESTIDO SENORITA",
+  "size": "UNICO",
+  "stock": -1,
+  "cost": 40.0,
+  "price": 79.9
+ },
+ {
+  "code": "292",
+  "name": "VESTIDO SERENA EM VISCOLINHO",
+  "size": "46-50",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "73372",
+  "name": "VESTIDO SKIN EST DIGITAL",
+  "size": "P/G",
+  "stock": 0,
+  "cost": 57.45,
+  "price": 114.9
+ },
+ {
+  "code": "268",
+  "name": "VESTIDO TECIDO NOBRE",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "480613",
+  "name": "VESTIDO TIE DYE",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "266",
+  "name": "VESTIDO TRAMADO BUSTO",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "267",
+  "name": "VESTIDO TRAMADO CINTURA",
+  "size": "",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 249.9
+ },
+ {
+  "code": "81",
+  "name": "VESTIDO TRANSPASSADO BUSTO",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 45.0,
+  "price": 89.9
+ },
+ {
+  "code": "270",
+  "name": "VESTIDO TULE",
+  "size": "",
+  "stock": -1,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "71011",
+  "name": "VESTIDO TULE COM FORRO CURTO",
+  "size": "",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 149.9
+ },
+ {
+  "code": "43639",
+  "name": "VESTIDO TULE DEC. QUADRADO",
+  "size": "",
+  "stock": -1,
+  "cost": 78.0,
+  "price": 219.9
+ },
+ {
+  "code": "42602",
+  "name": "VESTIDO TULE ELISA DEC QUAD",
+  "size": "",
+  "stock": 0,
+  "cost": 78.0,
+  "price": 219.9
+ },
+ {
+  "code": "71012",
+  "name": "VESTIDO TULE MANGA LONGA",
+  "size": "",
+  "stock": 0,
+  "cost": 95.0,
+  "price": 239.9
+ },
+ {
+  "code": "65000",
+  "name": "VESTIDO TULE MANGA LONGA PLUS",
+  "size": "",
+  "stock": -1,
+  "cost": 90.0,
+  "price": 239.9
+ },
+ {
+  "code": "71009",
+  "name": "VESTIDO TULE NULA MANGA",
+  "size": "",
+  "stock": 0,
+  "cost": 75.0,
+  "price": 199.9
+ },
+ {
+  "code": "69142121",
+  "name": "VESTIDO TULE PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 85.0,
+  "price": 259.9
+ },
+ {
+  "code": "461",
+  "name": "VESTIDO VALENTINA",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "480612",
+  "name": "VESTIDO VALENTINA PLUS",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 150.0,
+  "price": 299.9
+ },
+ {
+  "code": "327",
+  "name": "VESTIDO VENUS LISAMOUR",
+  "size": "PP/GG",
+  "stock": 0,
+  "cost": 200.0,
+  "price": 399.9
+ },
+ {
+  "code": "69147",
+  "name": "VESTIDO VERDE FLORES",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 219.9
+ },
+ {
+  "code": "105435",
+  "name": "VESTIDO VERDE PALM TREE",
+  "size": "",
+  "stock": -1,
+  "cost": 145.4,
+  "price": 349.9
+ },
+ {
+  "code": "480611",
+  "name": "VESTIDO VISC SARGEADO",
+  "size": "M/G",
+  "stock": 0,
+  "cost": 99.99,
+  "price": 199.9
+ },
+ {
+  "code": "70013",
+  "name": "VESTIDO VISCOLINHO PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 70.0,
+  "price": 199.9
+ },
+ {
+  "code": "13990",
+  "name": "VESTIDO VISCOLYCRA",
+  "size": "",
+  "stock": -2,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "55",
+  "name": "VESTIDO VISCOLYCRA BICOLOR UNICO",
+  "size": "",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "42612",
+  "name": "VESTIDO VISCOLYCRA LISTRAS G3",
+  "size": "",
+  "stock": -3,
+  "cost": 65.0,
+  "price": 169.9
+ },
+ {
+  "code": "3006",
+  "name": "VESTIDO VISCOLYCRA MIDI DEC V",
+  "size": "",
+  "stock": 0,
+  "cost": 65.0,
+  "price": 129.9
+ },
+ {
+  "code": "84",
+  "name": "VESTIDO VISCOLYCRA REGATA LONGO",
+  "size": "M-GG",
+  "stock": 0,
+  "cost": 50.0,
+  "price": 99.9
+ },
+ {
+  "code": "162",
+  "name": "VESTIDO VISCOSE",
+  "size": "UNICO",
+  "stock": -1,
+  "cost": 90.0,
+  "price": 169.9
+ },
+ {
+  "code": "167",
+  "name": "VESTIDO VISCOSE",
+  "size": "UNICO",
+  "stock": 0,
+  "cost": 125.0,
+  "price": 250.0
+ },
+ {
+  "code": "352",
+  "name": "VESTIDO VISCOSE",
+  "size": "ÚNICO",
+  "stock": 0,
+  "cost": 89.9,
+  "price": 169.9
+ },
+ {
+  "code": "69201",
+  "name": "VESTIDO VISCOSE ALÇA CURTO",
+  "size": "",
+  "stock": -1,
+  "cost": 50.0,
+  "price": 199.9
+ },
+ {
+  "code": "274",
+  "name": "VESTIDO VISCOSE BASICO",
+  "size": "",
+  "stock": 0,
+  "cost": 90.0,
+  "price": 179.9
+ },
+ {
+  "code": "53",
+  "name": "VESTIDO VISCOSE CIGANINHA",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "42603",
+  "name": "VESTIDO VISCOSE DEC V ML",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 219.9
+ },
+ {
+  "code": "404",
+  "name": "VESTIDO VISCOSE ESTAMPADA E CREPE",
+  "size": "P/GG",
+  "stock": 0,
+  "cost": 60.0,
+  "price": 119.9
+ },
+ {
+  "code": "399",
+  "name": "VESTIDO VISCOSE ESTAMPADO CREPE",
+  "size": "PLUS",
+  "stock": -2,
+  "cost": 70.0,
+  "price": 139.9
+ },
+ {
+  "code": "361",
+  "name": "VESTIDO VISCOSE GOLA V",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 120.0,
+  "price": 239.9
+ },
+ {
+  "code": "37623",
+  "name": "VESTIDO VISCOSE KYARA",
+  "size": "",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "272",
+  "name": "VESTIDO VISCOSE REGATA PLUS",
+  "size": "",
+  "stock": 0,
+  "cost": 80.0,
+  "price": 159.9
+ },
+ {
+  "code": "280",
+  "name": "VESTIDO VISCOSE SARJEADA",
+  "size": "",
+  "stock": 0,
+  "cost": 110.0,
+  "price": 219.9
+ },
+ {
+  "code": "315",
+  "name": "VESTIDO VISCOSE SOCIAL",
+  "size": "PLUS",
+  "stock": 0,
+  "cost": 105.0,
+  "price": 209.9
+ },
+ {
+  "code": "42618",
+  "name": "VESTIDOS PLUS GRAZI",
+  "size": "",
+  "stock": -26,
+  "cost": 80.0,
+  "price": 219.9
+ },
+ {
+  "code": "303",
+  "name": "VESTIDOS PROMOÇÃO",
+  "size": "P/G3",
+  "stock": 0,
+  "cost": 20.0,
+  "price": 40.0
+ },
+ {
+  "code": "326",
+  "name": "VESTIDOS PROMOÇÃO 50,00",
+  "size": "M/PLUS",
+  "stock": -1,
+  "cost": 25.0,
+  "price": 50.0
+ },
+ {
+  "code": "9762",
+  "name": "WIDE LEG",
+  "size": "",
+  "stock": 0,
+  "cost": 124.9,
+  "price": 249.9
+ },
+ {
+  "code": "9660",
+  "name": "WIDE LEG ALFAIATARIA",
+  "size": "",
+  "stock": -1,
+  "cost": 114.9,
+  "price": 229.9
+ },
+ {
+  "code": "4005",
+  "name": "WIDE LEG LINHO BIANCA",
+  "size": "",
+  "stock": 0,
+  "cost": 109.7,
+  "price": 219.9
+ },
+ {
+  "code": "4015",
+  "name": "WIDE LEG MALU",
+  "size": "",
+  "stock": -2,
+  "cost": 119.7,
+  "price": 239.9
+ },
+ {
+  "code": "9730",
+  "name": "WIDE LEG SLIM",
+  "size": "",
+  "stock": 0,
+  "cost": 129.9,
+  "price": 259.9
+ }
+]

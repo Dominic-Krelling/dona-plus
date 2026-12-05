@@ -8,7 +8,8 @@
     "dev": "nodemon ./bin/www",
     "seed": "node scripts/seed.js",
     "set-admin": "node scripts/setAdmin.js",
-    "fake-mp": "node scripts/fakeMercadoPago.js"
+    "fake-mp": "node scripts/fakeMercadoPago.js",
+    "import-estoque": "node scripts/importEstoque.js"
   },
   "license": "ISC",
   "type": "commonjs",

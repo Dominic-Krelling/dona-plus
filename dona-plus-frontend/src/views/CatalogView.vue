@@ -24,7 +24,11 @@ const query = computed(() => ({
 
 watch(query, (value) => list.load(value), { immediate: true })
 
-const titles = { vestidos: 'Vestidos', blusas: 'Blusas', calcas: 'Calças', acessorios: 'Acessórios' }
+const titles = {
+  vestidos: 'Vestidos', blusas: 'Blusas', calcas: 'Calças', conjuntos: 'Conjuntos', macacoes: 'Macacões',
+  saias: 'Saias', 'shorts-bermudas': 'Shorts e Bermudas', 'casacos-jaquetas': 'Casacos e Jaquetas',
+  acessorios: 'Acessórios', outros: 'Outros'
+}
 
 const title = computed(() => {
   const q = route.query

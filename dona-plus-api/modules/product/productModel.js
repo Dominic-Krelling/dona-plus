@@ -4,6 +4,8 @@ const { PRODUCT } = require('../../config/constants')
 
 const Product = sequelize.define('Product', {
   id: { type: DataTypes.INTEGER, autoIncrement: true, primaryKey: true },
+  // código do produto no sistema da loja (listagem de estoque); null nos produtos de demonstração
+  sku: { type: DataTypes.STRING(30), allowNull: true, unique: true },
   name: { type: DataTypes.STRING(150), allowNull: false },
   description: { type: DataTypes.TEXT, allowNull: true },
   // preço de venda atual
