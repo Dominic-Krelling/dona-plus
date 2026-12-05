@@ -28,7 +28,10 @@ require('./modules/store/newsletterModel')
 
 const app = express()
 
-app.use(cors({ origin: process.env.CORS_ORIGIN || 'http://localhost:5173' }))
+// CORS_ORIGIN aceita vários endereços separados por vírgula (ex.: https://www.site.com,https://site.com)
+const allowedOrigins = (process.env.CORS_ORIGIN || 'http://localhost:5173')
+  .split(',').map((o) => o.trim().replace(/\/$/, '')).filter(Boolean)
+app.use(cors({ origin: allowedOrigins.length === 1 ? allowedOrigins[0] : allowedOrigins }))
 app.use(logger('dev'))
 app.use(express.json())
 app.use(express.urlencoded({ extended: false }))
