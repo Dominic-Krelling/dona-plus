@@ -111,3 +111,11 @@ npm run import-estoque -- --simular    # só mostra o resumo
 USE donaplus_db;
 ALTER TABLE products ADD COLUMN IF NOT EXISTS sku VARCHAR(30) NULL, ADD UNIQUE INDEX IF NOT EXISTS sku (sku);
 ```
+
+## Administradores e catálogo (painel)
+
+- `GET /api/admin/users?search=&role=admin` lista usuários; `POST /api/admin/users` cria um administrador novo (nome, e-mail, senha); `PATCH /api/admin/users/:id/admin` com `{ "isAdmin": true|false }` promove ou remove o acesso de quem já tem conta.
+- Regras: ninguém altera o próprio acesso, sempre deve restar ao menos um administrador ativo, conta bloqueada não vira administradora, e-mail repetido retorna 409.
+- `GET /api/admin/products` lista TODOS os produtos (visíveis, ocultos e sem estoque) com `?search=` (nome ou código), `status=active|inactive`, `stock=out|in`, `category=` e devolve `summary` (total/visíveis/ocultos/sem estoque).
+- Para publicar uma peça oculta: Painel → Produtos → "Mostrar" (ou ajuste o estoque direto na linha). Não precisa de ALTER no banco.
+- O primeiro administrador continua sendo criado por `npm run seed` (SEED_ADMIN_EMAIL/PASSWORD) ou `npm run set-admin`.

@@ -6,7 +6,7 @@ import ProductImage from '../../components/ProductImage.vue'
 import { useAsyncData } from '../../composables/useAsyncData'
 import { useDebouncedValue } from '../../composables/useDebouncedValue'
 import { useToast } from '../../composables/useToast'
-import { createProduct, deleteProduct, listAdminProducts, updateProduct } from '../../services/adminService'
+import { createProduct, deleteProduct, listAdminProducts, patchProduct, updateProduct } from '../../services/adminService'
 import { getCategories } from '../../services/catalogService'
 import { formatCurrency } from '../../utils/format'
 
@@ -14,13 +14,24 @@ const toast = useToast()
 const search = ref('')
 const debounced = useDebouncedValue(search, 400)
 const page = ref(1)
+// filtros: o painel mostra TODOS os produtos, inclusive os ocultos e os sem estoque
+const status = ref('')
+const stockFilter = ref('')
+const categoryFilter = ref('')
 
-const list = useAsyncData(async () => (await listAdminProducts({ search: debounced.value || undefined, page: page.value, limit: 10 })).data, null)
+const list = useAsyncData(async () => (await listAdminProducts({
+  search: debounced.value || undefined,
+  status: status.value || undefined,
+  stock: stockFilter.value || undefined,
+  category: categoryFilter.value || undefined,
+  page: page.value,
+  limit: 20
+})).data, null)
 const categories = ref([])
 
 const reload = () => list.load()
 
-watch(debounced, () => { page.value = 1; reload() })
+watch([debounced, status, stockFilter, categoryFilter], () => { page.value = 1; reload() })
 watch(page, reload)
 onMounted(async () => {
   reload()
@@ -88,6 +99,35 @@ async function save() {
   }
 }
 
+// ações rápidas na lista: mostrar/ocultar e ajustar estoque sem abrir o formulário
+const busyId = ref(null)
+
+async function quick(p, patch) {
+  busyId.value = p.id
+  try {
+    const res = await patchProduct(p.id, patch)
+    Object.assign(p, res.data)
+    await reload()
+  } catch (err) {
+    toast.error(err.message)
+    await reload()
+  } finally {
+    busyId.value = null
+  }
+}
+
+const toggleActive = (p) => quick(p, { isActive: !p.isActive })
+
+function saveStock(p, event) {
+  const value = Number(event.target.value)
+  if (!Number.isInteger(value) || value < 0) {
+    event.target.value = p.stock
+    toast.error('Estoque deve ser um número inteiro maior ou igual a zero.')
+    return
+  }
+  if (value !== p.stock) quick(p, { stock: value })
+}
+
 // exclusão
 const toDelete = ref(null)
 const deleting = ref(false)
@@ -117,9 +157,28 @@ async function confirmDelete() {
       <button type="button" class="btn btn-primary" @click="openCreate">Novo produto</button>
     </header>
 
-    <div class="field" style="max-width: 360px">
-      <label for="a-busca">Buscar por nome</label>
-      <input id="a-busca" v-model="search" class="input" type="search" maxlength="100" />
+    <ul v-if="list.data.value?.summary" class="summary" aria-label="Resumo do catálogo">
+      <li><strong>{{ list.data.value.summary.total }}</strong> cadastrados</li>
+      <li><strong>{{ list.data.value.summary.active }}</strong> visíveis na loja</li>
+      <li><strong>{{ list.data.value.summary.inactive }}</strong> ocultos</li>
+      <li><strong>{{ list.data.value.summary.outOfStock }}</strong> sem estoque</li>
+    </ul>
+
+    <div class="filters">
+      <div class="field"><label for="a-busca">Buscar por nome ou código</label>
+        <input id="a-busca" v-model="search" class="input" type="search" maxlength="100" /></div>
+      <div class="field"><label for="a-status">Situação</label>
+        <select id="a-status" v-model="status" class="select">
+          <option value="">Todos (visíveis e ocultos)</option><option value="active">Só visíveis</option><option value="inactive">Só ocultos</option>
+        </select></div>
+      <div class="field"><label for="a-estoque">Estoque</label>
+        <select id="a-estoque" v-model="stockFilter" class="select">
+          <option value="">Qualquer</option><option value="in">Com estoque</option><option value="out">Sem estoque</option>
+        </select></div>
+      <div class="field"><label for="a-cat">Categoria</label>
+        <select id="a-cat" v-model="categoryFilter" class="select">
+          <option value="">Todas</option><option v-for="c in categories" :key="c.id" :value="c.id">{{ c.name }}</option>
+        </select></div>
     </div>
 
     <div v-if="list.loading.value && !list.data.value" class="state-box">Carregando…</div>
@@ -131,16 +190,18 @@ async function confirmDelete() {
 
     <div v-else-if="list.data.value" class="card tablewrap">
       <table class="table">
-        <thead><tr><th>Foto</th><th>Produto</th><th>Categoria</th><th>Preço</th><th>Estoque</th><th>Situação</th><th><span class="sr-only">Ações</span></th></tr></thead>
+        <thead><tr><th>Foto</th><th>Código</th><th>Produto</th><th>Categoria</th><th>Preço</th><th>Estoque</th><th>Situação</th><th><span class="sr-only">Ações</span></th></tr></thead>
         <tbody>
           <tr v-for="p in list.data.value.items" :key="p.id">
             <td class="thumb"><ProductImage :image="p.image" :name="p.name" :id="p.id" /></td>
+            <td class="sku">{{ p.sku || '—' }}</td>
             <td><strong>{{ p.name }}</strong><br /><span v-if="p.isPlusSize" class="badge badge-new">Plus Size</span></td>
             <td>{{ p.category?.name }}</td>
             <td>{{ formatCurrency(p.price) }}<span v-if="p.isPromotion" class="price-old">{{ formatCurrency(p.originalPrice) }}</span></td>
-            <td>{{ p.stock }}</td>
-            <td>{{ p.isActive ? 'Ativo' : 'Inativo' }}</td>
+            <td><input class="input stock-in" type="number" min="0" :value="p.stock" :disabled="busyId === p.id" :aria-label="`Estoque de ${p.name}`" @change="saveStock(p, $event)" /></td>
+            <td><span class="pill" :class="p.isActive ? 'pill-on' : 'pill-off'">{{ p.isActive ? 'Visível' : 'Oculto' }}</span></td>
             <td class="acts">
+              <button type="button" class="btn btn-outline btn-sm" :disabled="busyId === p.id" @click="toggleActive(p)">{{ p.isActive ? 'Ocultar' : 'Mostrar' }}</button>
               <button type="button" class="btn btn-outline btn-sm" @click="openEdit(p)">Editar</button>
               <button type="button" class="btn btn-danger btn-sm" @click="toDelete = p">Excluir</button>
             </td>
@@ -188,11 +249,20 @@ async function confirmDelete() {
 </template>
 
 <style scoped>
+.summary { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px; padding: 0; margin: 14px 0; color: var(--muted); }
+.summary strong { color: var(--navy); }
+.filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.sku { font-size: 85%; color: var(--muted); white-space: nowrap; }
+.stock-in { width: 80px; padding: 6px 8px; }
+.pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 85%; font-weight: 600; }
+.pill-on { background: #e3f3e4; color: var(--ok); }
+.pill-off { background: #f0eee9; color: var(--muted); }
 .head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
 .tablewrap { overflow-x: auto; padding: 12px; }
 .thumb { width: 64px; }
-.acts { display: flex; gap: 8px; }
+.acts { display: flex; gap: 8px; flex-wrap: wrap; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .pager { display: flex; justify-content: center; align-items: center; gap: 16px; padding-top: 14px; }
-@media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
+@media (max-width: 800px) { .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .two, .filters { grid-template-columns: 1fr; } }
 </style>

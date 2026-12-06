@@ -10,6 +10,7 @@ function toProductDTO(product, favoriteIds = null) {
 
   return {
     id: p.id,
+    sku: p.sku || null,
     name: p.name,
     description: p.description,
     price,

@@ -102,24 +102,44 @@ async function parseProductInput(body, { partial }) {
   return data
 }
 
-// RF12 – listagem administrativa (inclui inativos)
+// RF12 – listagem administrativa: mostra TAMBÉM os produtos ocultos (inativos) e os sem estoque.
+// Filtros: search (nome ou código), status=active|inactive, stock=out|in, category=<id>
 async function list(query) {
   const { page, limit } = parsePagination(query)
   const where = {}
 
   const search = typeof query.search === 'string' ? query.search.trim() : ''
-  if (search) where.name = { [Op.like]: `%${escapeLike(search)}%` }
+  if (search) {
+    const like = `%${escapeLike(search)}%`
+    where[Op.or] = [{ name: { [Op.like]: like } }, { sku: { [Op.like]: like } }]
+  }
 
-  const { rows, count } = await Product.findAndCountAll({
-    where,
-    include: [categoryInclude],
-    order: [['id', 'DESC']],
-    limit,
-    offset: (page - 1) * limit
-  })
+  if (query.status === 'active') where.isActive = true
+  else if (query.status === 'inactive') where.isActive = false
+
+  if (query.stock === 'out') where.stock = 0
+  else if (query.stock === 'in') where.stock = { [Op.gt]: 0 }
+
+  const categoryId = Number(query.category)
+  if (Number.isInteger(categoryId) && categoryId > 0) where.categoryId = categoryId
+
+  const [{ rows, count }, total, active, outOfStock] = await Promise.all([
+    Product.findAndCountAll({
+      where,
+      include: [categoryInclude],
+      order: [['id', 'DESC']],
+      limit,
+      offset: (page - 1) * limit
+    }),
+    Product.count(),
+    Product.count({ where: { isActive: true } }),
+    Product.count({ where: { stock: 0 } })
+  ])
 
   return {
     items: rows.map((p) => toProductDTO(p)),
+    // números gerais da loja (não mudam com os filtros)
+    summary: { total, active, inactive: total - active, outOfStock },
     pagination: { page, limit, total: count, totalPages: Math.max(1, Math.ceil(count / limit)), hasMore: page * limit < count }
   }
 }
