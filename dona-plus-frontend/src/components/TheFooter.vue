@@ -53,7 +53,7 @@ const institutional = [
         <div class="footer-social" aria-label="Redes sociais">
           <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
           <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
-          <a href="https://wa.me" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://wa.me/5547997822660" target="_blank" rel="noopener noreferrer">WhatsApp</a>
         </div>
       </div>
 

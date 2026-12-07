@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router'
 import TheNavbar from './components/TheNavbar.vue'
 import TheFooter from './components/TheFooter.vue'
 import ToastContainer from './components/ToastContainer.vue'
+import WhatsAppFloat from './components/WhatsAppFloat.vue'
 import { useAuthStore } from './stores/auth'
 import { useCartStore } from './stores/cart'
 import { useFavoritesStore } from './stores/favorites'
@@ -41,5 +42,6 @@ watch(() => route.fullPath, () => {
     <RouterView />
   </main>
   <TheFooter />
+  <WhatsAppFloat />
   <ToastContainer />
 </template>
