@@ -76,6 +76,7 @@ function isActive(item) {
           </button>
           <div v-if="accountOpen" class="nav-dropdown">
             <RouterLink :to="{ name: 'orders' }">Meus pedidos</RouterLink>
+            <RouterLink :to="{ name: 'favorites' }">Meus favoritos</RouterLink>
             <RouterLink v-if="auth.isAdmin" :to="{ name: 'admin-products' }">Administração</RouterLink>
             <button type="button" @click="logout">Sair</button>
           </div>
