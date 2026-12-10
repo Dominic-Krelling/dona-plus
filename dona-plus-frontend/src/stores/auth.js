@@ -51,5 +51,16 @@ export const useAuthStore = defineStore('auth', () => {
     user.value = readUser()
   }
 
-  return { token, user, isLoggedIn, isAdmin, login, register, logout, clearSession, syncFromStorage }
+  // O usuário salvo no navegador pode estar desatualizado (ex.: virou administrador depois do login).
+  async function refreshUser() {
+    if (!token.value) return
+    try {
+      const fresh = (await authService.me()).data
+      if (!localStorage.getItem(STORAGE_KEYS.TOKEN)) return // sessão caiu (401) durante a chamada
+      user.value = fresh
+      localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(fresh))
+    } catch { /* sem rede: mantém o que já estava */ }
+  }
+
+  return { token, user, refreshUser, isLoggedIn, isAdmin, login, register, logout, clearSession, syncFromStorage }
 })

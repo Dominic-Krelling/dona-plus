@@ -19,6 +19,7 @@ watch(
   () => auth.isLoggedIn,
   (logged) => {
     if (logged) {
+      auth.refreshUser()
       cart.load()
       favorites.load()
     } else {
