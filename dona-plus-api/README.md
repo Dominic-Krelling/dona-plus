@@ -119,3 +119,6 @@ ALTER TABLE products ADD COLUMN IF NOT EXISTS sku VARCHAR(30) NULL, ADD UNIQUE I
 - `GET /api/admin/products` lista TODOS os produtos (visíveis, ocultos e sem estoque) com `?search=` (nome ou código), `status=active|inactive`, `stock=out|in`, `category=` e devolve `summary` (total/visíveis/ocultos/sem estoque).
 - Para publicar uma peça oculta: Painel → Produtos → "Mostrar" (ou ajuste o estoque direto na linha). Não precisa de ALTER no banco.
 - O primeiro administrador continua sendo criado por `npm run seed` (SEED_ADMIN_EMAIL/PASSWORD) ou `npm run set-admin`.
+
+### Criar administrador no Railway (sem terminal)
+No serviço da API → Variables, adicione `ADMIN_NAME`, `ADMIN_EMAIL` e `ADMIN_PASSWORD`. No próximo deploy a API cria (ou promove) esse administrador; o log mostra "Administrador criado: ...". Depois pode apagar as variáveis. Não altera a senha de contas existentes.

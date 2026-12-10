@@ -56,6 +56,13 @@ app.use(errorHandler)
 sequelize
   .sync()
   .then(() => console.log('Banco de dados sincronizado.'))
+  .then(async () => {
+    // Railway: com ADMIN_EMAIL, ADMIN_NAME e ADMIN_PASSWORD definidos, garante o administrador ao iniciar.
+    const { ADMIN_EMAIL, ADMIN_NAME, ADMIN_PASSWORD } = process.env
+    if (!ADMIN_EMAIL || !ADMIN_PASSWORD) return
+    const r = await require('./utils/ensureAdmin')({ fullName: ADMIN_NAME || 'Administradora Dona Plus', email: ADMIN_EMAIL, password: ADMIN_PASSWORD })
+    console.log(r.created ? `Administrador criado: ${r.email}` : `Administrador garantido: ${r.email}`)
+  })
   .catch((err) => console.error('Erro ao sincronizar o banco:', err))
 
 module.exports = app
