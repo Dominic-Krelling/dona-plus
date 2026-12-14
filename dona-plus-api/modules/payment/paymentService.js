@@ -21,7 +21,7 @@ function splitName(fullName) {
 }
 
 // Corpo do POST /v1/orders (Orders API – Checkout Transparente, modo automático)
-function buildChargeBody(order, user, { cardToken, cardBrand, addr = {} } = {}) {
+function buildChargeBody(order, user, { cardToken, cardBrand, addr = {}, items = [] } = {}) {
   const { first, last } = splitName(user.fullName)
   const payer = {
     email: user.email,
@@ -52,12 +52,35 @@ function buildChargeBody(order, user, { cardToken, cardBrand, addr = {} } = {}) 
     paymentMethod = { id: cardBrand, type: 'credit_card', token: cardToken, installments: order.installments }
   }
 
+  // Itens e endereço de entrega: ajudam o Mercado Pago na análise antifraude e aparecem no detalhe da venda.
+  // O valor cobrado (total_amount) já inclui o frete calculado pelo CEP e o desconto do cupom.
+  const mpItems = items.map((i) => ({
+    title: String(i.productName).slice(0, 150),
+    unit_price: money(i.unitPrice),
+    quantity: i.quantity,
+    external_code: i.productId ? String(i.productId) : undefined,
+    category_id: 'fashion'
+  }))
+  const shipment = addr.street ? {
+    address: {
+      zip_code: order.cep,
+      street_name: addr.street,
+      street_number: addr.number,
+      neighborhood: addr.neighborhood,
+      city: addr.city,
+      state: order.shippingUf,
+      ...(addr.complement ? { complement: addr.complement } : {})
+    }
+  } : undefined
+
   return {
     type: 'online',
     processing_mode: 'automatic',
     external_reference: String(order.id),
     total_amount: money(order.total),
-    description: `Pedido #${order.id} - Dona Plus`,
+    description: `Pedido #${order.id} - Dona Plus (frete ${money(order.shipping || 0)})`,
+    ...(mpItems.length ? { items: mpItems } : {}),
+    ...(shipment ? { shipment } : {}),
     payer,
     transactions: {
       payments: [{
@@ -195,7 +218,8 @@ async function applyOutcome(orderId, outcome, fields = {}) {
 // Chamada logo depois de o pedido (e a reserva de estoque) serem gravados.
 // Devolve { ok:true } ou lança { declined | unavailable } já com o pedido resolvido.
 async function charge(order, user, cardData) {
-  const body = buildChargeBody(order, user, cardData)
+  const items = await OrderItem.findAll({ where: { orderId: order.id } })
+  const body = buildChargeBody(order, user, { ...cardData, items })
 
   let mpOrder
   try {

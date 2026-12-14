@@ -28,10 +28,27 @@ require('./modules/store/newsletterModel')
 
 const app = express()
 
-// CORS_ORIGIN aceita vários endereços separados por vírgula (ex.: https://www.site.com,https://site.com)
-const allowedOrigins = (process.env.CORS_ORIGIN || 'http://localhost:5173')
-  .split(',').map((o) => o.trim().replace(/\/$/, '')).filter(Boolean)
-app.use(cors({ origin: allowedOrigins.length === 1 ? allowedOrigins[0] : allowedOrigins }))
+// CORS_ORIGIN aceita vários endereços separados por vírgula (ex.: https://www.site.com,https://site.com).
+// Para cada endereço, também aceitamos a versão com/sem "www" e http/https, para que o site funcione
+// em qualquer dispositivo, não importa como o cliente digitou o endereço.
+function expandOrigins(list) {
+  const out = new Set()
+  for (const raw of list) {
+    out.add(raw)
+    let u
+    try { u = new URL(raw) } catch { continue }
+    if (u.hostname === 'localhost' || /^[\d.]+$/.test(u.hostname)) continue
+    const bare = u.hostname.replace(/^www\./, '')
+    for (const proto of ['https:', 'http:']) {
+      for (const host of [bare, `www.${bare}`]) out.add(`${proto}//${host}${u.port ? `:${u.port}` : ''}`)
+    }
+  }
+  return [...out]
+}
+const allowedOrigins = expandOrigins(
+  (process.env.CORS_ORIGIN || 'http://localhost:5173').split(',').map((o) => o.trim().replace(/\/$/, '')).filter(Boolean)
+)
+app.use(cors({ origin: allowedOrigins }))
 app.use(logger('dev'))
 app.use(express.json())
 app.use(express.urlencoded({ extended: false }))

@@ -156,7 +156,8 @@ async function createOrder(userId, input) {
       street: addressFields.street,
       number: addressFields.number,
       neighborhood: addressFields.neighborhood,
-      city: addressFields.city
+      city: addressFields.city,
+      complement: addressFields.complement
     }
   })
 
